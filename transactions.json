@@ -12,7 +12,7 @@
       "Victor Ramos",
       "Victor Sanchez"
     ],
-    "last_updated": "2026-11-29T15:53:31.012Z",
+    "last_updated": "2026-11-30T07:01:56.697Z",
     "notes": [
       "Clausula con seller explícito genera dos registros: comprador (−) y vendedor (+).",
       "Prima = bonus de jornada (ingreso). En jornadas aplazadas Biwenger publica la prima acumulada; se registra solo la diferencia con lo ya cobrado en partes anteriores.",
@@ -20,9 +20,60 @@
       "Ajuste = bonus manual del administrador (+ o −).",
       "Importes en euros (enteros, sin puntos ni símbolo €)."
     ],
-    "last_fetched": "2026-11-29"
+    "last_fetched": "2026-11-30"
   },
   "transactions": [
+    {
+      "date": "2026-11-30",
+      "type": "Venta",
+      "player": "Óskarsson",
+      "amount": 4304200,
+      "participant": "Cristian",
+      "balance_effect": "+",
+      "note": "Vendido a ?"
+    },
+    {
+      "date": "2026-11-30",
+      "type": "Compra",
+      "player": "Pablo Campos",
+      "amount": 400003,
+      "participant": "Victor Ramos",
+      "balance_effect": "-"
+    },
+    {
+      "date": "2026-11-30",
+      "type": "Compra",
+      "player": "Pepelu",
+      "amount": 3966480,
+      "participant": "Pedro",
+      "balance_effect": "-"
+    },
+    {
+      "date": "2026-11-30",
+      "type": "Compra",
+      "player": "Grimaldo",
+      "amount": 11559690,
+      "participant": "Pedro",
+      "balance_effect": "-"
+    },
+    {
+      "date": "2026-11-29",
+      "type": "Clausula",
+      "player": "Copete",
+      "amount": 2480000,
+      "participant": "Pedro",
+      "balance_effect": "-",
+      "note": "Comprador — pagó cláusula a Cristian"
+    },
+    {
+      "date": "2026-11-29",
+      "type": "Clausula",
+      "player": "Copete",
+      "amount": 2480000,
+      "participant": "Cristian",
+      "balance_effect": "+",
+      "note": "Vendedor — cobró cláusula de Pedro"
+    },
     {
       "date": "2026-11-29",
       "type": "Compra",
