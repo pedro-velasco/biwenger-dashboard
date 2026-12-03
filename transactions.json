@@ -12,7 +12,7 @@
       "Victor Ramos",
       "Victor Sanchez"
     ],
-    "last_updated": "2026-12-02T06:29:16.056Z",
+    "last_updated": "2026-12-03T21:28:47.617Z",
     "notes": [
       "Clausula con seller explícito genera dos registros: comprador (−) y vendedor (+).",
       "Prima = bonus de jornada (ingreso). En jornadas aplazadas Biwenger publica la prima acumulada; se registra solo la diferencia con lo ya cobrado en partes anteriores.",
@@ -20,9 +20,86 @@
       "Ajuste = bonus manual del administrador (+ o −).",
       "Importes en euros (enteros, sin puntos ni símbolo €)."
     ],
-    "last_fetched": "2026-12-02"
+    "last_fetched": "2026-12-03"
   },
   "transactions": [
+    {
+      "date": "2026-12-03",
+      "type": "Prima",
+      "player": null,
+      "amount": 50000,
+      "participant": "Victor Ramos",
+      "balance_effect": "+",
+      "note": "Jornada 23"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "Prima",
+      "player": null,
+      "amount": 50000,
+      "participant": "Cristian",
+      "balance_effect": "+",
+      "note": "Jornada 23"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "Prima",
+      "player": null,
+      "amount": 50000,
+      "participant": "Victor Sanchez",
+      "balance_effect": "+",
+      "note": "Jornada 23"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "Prima",
+      "player": null,
+      "amount": 50000,
+      "participant": "Jordi",
+      "balance_effect": "+",
+      "note": "Jornada 23"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "Venta",
+      "player": "Konaté",
+      "amount": 6368900,
+      "participant": "Cristian",
+      "balance_effect": "+",
+      "note": "Vendido a ?"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "Compra",
+      "player": "Yusi",
+      "amount": 520000,
+      "participant": "Cristian",
+      "balance_effect": "-"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "Compra",
+      "player": "Pape Gueye",
+      "amount": 7105000,
+      "participant": "Cristian",
+      "balance_effect": "-"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "Compra",
+      "player": "Galán",
+      "amount": 1235000,
+      "participant": "Victor Sanchez",
+      "balance_effect": "-"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "Compra",
+      "player": "Aimar",
+      "amount": 2730000,
+      "participant": "Víctor Peña",
+      "balance_effect": "-"
+    },
     {
       "date": "2026-12-02",
       "type": "Venta",
