@@ -12,7 +12,7 @@
       "Victor Ramos",
       "Victor Sanchez"
     ],
-    "last_updated": "2026-12-04T06:23:35.078Z",
+    "last_updated": "2026-12-06T07:55:13.536Z",
     "notes": [
       "Clausula con seller explícito genera dos registros: comprador (−) y vendedor (+).",
       "Prima = bonus de jornada (ingreso). En jornadas aplazadas Biwenger publica la prima acumulada; se registra solo la diferencia con lo ya cobrado en partes anteriores.",
@@ -20,9 +20,33 @@
       "Ajuste = bonus manual del administrador (+ o −).",
       "Importes en euros (enteros, sin puntos ni símbolo €)."
     ],
-    "last_fetched": "2026-12-04"
+    "last_fetched": "2026-12-06"
   },
   "transactions": [
+    {
+      "date": "2026-12-06",
+      "type": "Compra",
+      "player": "Adeyemi",
+      "amount": 6301000,
+      "participant": "Victor Ramos",
+      "balance_effect": "-"
+    },
+    {
+      "date": "2026-12-05",
+      "type": "Compra",
+      "player": "Oyarzabal",
+      "amount": 10771000,
+      "participant": "Victor Ramos",
+      "balance_effect": "-"
+    },
+    {
+      "date": "2026-12-05",
+      "type": "Compra",
+      "player": "Marc Santos",
+      "amount": 581750,
+      "participant": "Victor Ramos",
+      "balance_effect": "-"
+    },
     {
       "date": "2026-12-04",
       "type": "Venta",
