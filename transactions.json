@@ -12,7 +12,7 @@
       "Victor Ramos",
       "Victor Sanchez"
     ],
-    "last_updated": "2026-12-09T06:40:49.233Z",
+    "last_updated": "2026-12-10T06:38:21.598Z",
     "notes": [
       "Clausula con seller explícito genera dos registros: comprador (−) y vendedor (+).",
       "Prima = bonus de jornada (ingreso). En jornadas aplazadas Biwenger publica la prima acumulada; se registra solo la diferencia con lo ya cobrado en partes anteriores.",
@@ -20,9 +20,86 @@
       "Ajuste = bonus manual del administrador (+ o −).",
       "Importes en euros (enteros, sin puntos ni símbolo €)."
     ],
-    "last_fetched": "2026-12-09"
+    "last_fetched": "2026-12-10"
   },
   "transactions": [
+    {
+      "date": "2026-12-10",
+      "type": "Venta",
+      "player": "Hartman",
+      "amount": 1153000,
+      "participant": "carlos Heredia",
+      "balance_effect": "+",
+      "note": "Vendido a ?"
+    },
+    {
+      "date": "2026-12-10",
+      "type": "Venta",
+      "player": "Pedri",
+      "amount": 17095000,
+      "participant": "Victor Sanchez",
+      "balance_effect": "+",
+      "note": "Vendido a ?"
+    },
+    {
+      "date": "2026-12-10",
+      "type": "Venta",
+      "player": "Mbappé",
+      "amount": 26928400,
+      "participant": "Cristian",
+      "balance_effect": "+",
+      "note": "Vendido a ?"
+    },
+    {
+      "date": "2026-12-10",
+      "type": "Venta",
+      "player": "Aznou",
+      "amount": 182400,
+      "participant": "Cristian",
+      "balance_effect": "+",
+      "note": "Vendido a ?"
+    },
+    {
+      "date": "2026-12-10",
+      "type": "Venta",
+      "player": "Alejandro Santiago",
+      "amount": 2766300,
+      "participant": "Victor Ramos",
+      "balance_effect": "+",
+      "note": "Vendido a ?"
+    },
+    {
+      "date": "2026-12-10",
+      "type": "Compra",
+      "player": "Leo Román",
+      "amount": 2855000,
+      "participant": "Victor Sanchez",
+      "balance_effect": "-"
+    },
+    {
+      "date": "2026-12-10",
+      "type": "Compra",
+      "player": "Bartra",
+      "amount": 5566000,
+      "participant": "Victor Sanchez",
+      "balance_effect": "-"
+    },
+    {
+      "date": "2026-12-10",
+      "type": "Compra",
+      "player": "Mangala",
+      "amount": 1010000,
+      "participant": "Cristian",
+      "balance_effect": "-"
+    },
+    {
+      "date": "2026-12-10",
+      "type": "Compra",
+      "player": "Paredes",
+      "amount": 2114000,
+      "participant": "Victor Ramos",
+      "balance_effect": "-"
+    },
     {
       "date": "2026-12-09",
       "type": "Venta",
