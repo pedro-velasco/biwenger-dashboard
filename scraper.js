@@ -16,6 +16,8 @@ const path = require('path');
 
 const DATA_FILE   = path.join(__dirname, 'transactions.json');
 const CONFIG_FILE = path.join(__dirname, 'league_config.json');
+const PLAYERS_FILE = path.join(__dirname, 'players.json');
+const HISTORY_FILE = path.join(__dirname, 'player_history.json');
 const LEAGUE_ID   = 92166;
 const SEASON_START = '2026-07-20';
 
@@ -160,14 +162,97 @@ async function getPlayerNames() {
   const url = 'https://cf.biwenger.com/api/v2/competitions/la-liga/data?lang=es&score=2&fields=id,slug,name';
   try {
     const res = await fetch(url);
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
     const data = await res.json();
     const map = {};
     const players = data.data?.players ?? {};
     for (const [id, p] of Object.entries(players)) map[id] = p.name ?? p.slug;
+    if (!Object.keys(map).length) throw new Error('lista de jugadores vacía');
     return map;
   } catch (e) {
-    console.warn('[scraper] could not fetch player names:', e.message);
-    return {};
+    // Sin nombres no se debe regenerar transactions.json (saldrían como "#id"): abortar
+    throw new Error(`no se pudieron obtener los nombres de jugadores (${e.message}); no se modifica ningún dato`);
+  }
+}
+
+// Histórico de LaLiga (partidos y puntos con la puntuación de la liga) de la última temporada cerrada.
+// Las temporadas pasadas no cambian: se descarga una sola vez por jugador y se cachea en player_history.json
+// Solo se piden los jugadores que pueden salir en el ranking (con dueño o en el mercado) para no saturar la API
+const HISTORY_SEASONS = ['2026'];   // id de temporada: 2025/26
+const SCORE_ID = '2';
+
+async function loadPlayerHistory(playerIds) {
+  let cache = {};
+  try { cache = JSON.parse(fs.readFileSync(HISTORY_FILE, 'utf8')); } catch { /* primera ejecución */ }
+  const missing = playerIds.filter(id => !cache[id]);
+  if (!missing.length) return cache;
+
+  console.log(`[scraper] downloading season history for ${missing.length} players…`);
+  // La API pública limita las peticiones (429): ritmo lento, y se para al primer 429 sin cachear fallos
+  let rateLimited = false, failed = 0, done = 0;
+  for (const id of missing) {
+    if (rateLimited) break;
+    try {
+      const res = await fetch(`https://cf.biwenger.com/api/v2/players/la-liga/${id}?lang=es&fields=seasons`);
+      if (res.status === 429) { rateLimited = true; break; }
+      const seasons = (await res.json()).data?.seasons;
+      if (!res.ok || !Array.isArray(seasons)) { failed++; continue; }
+      cache[id] = seasons
+        .filter(s => !s.competition && HISTORY_SEASONS.includes(s.id))   // solo LaLiga, sin copas ni Champions
+        .map(s => ({ season: s.id, games: s.games ?? 0, points: s.points?.[SCORE_ID] ?? 0 }));
+      done++;
+    } catch { failed++; }
+    await new Promise(r => setTimeout(r, 500));
+  }
+  if (rateLimited) console.warn(`[scraper] 429 de la API: histórico parcial (${done} nuevos); se completará en la próxima ejecución`);
+  if (failed) console.warn(`[scraper] history failed for ${failed} players (se reintentará)`);
+  fs.writeFileSync(HISTORY_FILE, JSON.stringify(cache), 'utf8');
+  return cache;
+}
+
+// Guarda en players.json una foto de las estadísticas de cada jugador (puntos, valor, forma)
+// Incluye dueño y cláusula reales (plantillas de la liga) y el mercado actual
+async function savePlayerStats(headers) {
+  const url = 'https://cf.biwenger.com/api/v2/competitions/la-liga/data?lang=es&score=2';
+  try {
+    const res = await fetch(url);
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    const data = (await res.json()).data ?? {};
+    if (!Object.keys(data.players ?? {}).length) throw new Error('lista de jugadores vacía');
+    // Jornadas que quedan por jugar (sin contar las partes aplazadas, que son la misma jornada)
+    const roundsRemaining = (data.season?.rounds ?? []).filter(r => !r.part && r.status !== 'finished').length;
+    const teams = {};
+    for (const [id, t] of Object.entries(data.teams ?? {})) teams[id] = t.name ?? t.slug;
+
+    // Plantillas reales: dueño y cláusula de cada jugador no libre
+    const squadsRes = await fetch(`https://biwenger.as.com/api/v2/league/${LEAGUE_ID}?fields=users(id,name,players(id,owner(clause,price,date)))`, { headers });
+    const owners = {};
+    for (const u of (await squadsRes.json()).data?.users ?? [])
+      for (const p of u.players ?? []) owners[p.id] = { owner: u.name, clause: p.owner?.clause ?? null };
+
+    // Mercado actual: user === null → jugador libre del mercado diario; si no, venta de un participante
+    const marketRes = await fetch('https://biwenger.as.com/api/v2/market', { headers });
+    const market = ((await marketRes.json()).data?.sales ?? []).map(s => ({
+      id: s.player.id, price: s.price, until: s.until, seller: s.user?.name ?? null,
+      clause: s.player.owner?.clause ?? null
+    }));
+
+    const relevantIds = new Set([...Object.keys(owners), ...market.map(m => String(m.id))]);
+    const history = await loadPlayerHistory([...relevantIds]);
+
+    const players = Object.values(data.players ?? {}).map(p => ({
+      id: p.id, name: p.name, team: teams[p.teamID] ?? p.teamID, position: p.position,
+      value: p.price, priceIncrement: p.priceIncrement, status: p.status, fitness: p.fitness,
+      points: p.points, playedHome: p.playedHome, playedAway: p.playedAway,
+      pointsHome: p.pointsHome, pointsAway: p.pointsAway, pointsLastSeason: p.pointsLastSeason,
+      owner: owners[p.id]?.owner ?? null, clause: owners[p.id]?.clause ?? null,
+      history: history[p.id] ?? []
+    }));
+
+    fs.writeFileSync(PLAYERS_FILE, JSON.stringify({ fetched: new Date().toISOString(), rounds_remaining: roundsRemaining, players, market }, null, 2), 'utf8');
+    console.log(`[scraper] ✓ saved ${players.length} player stats, ${Object.keys(owners).length} owned, ${market.length} on market`);
+  } catch (e) {
+    console.warn('[scraper] could not save player stats:', e.message);
   }
 }
 
@@ -395,6 +480,7 @@ async function main() {
   const playerNames = await getPlayerNames();
   await fillMissingPlayerNames(playerNames, boardItems);
   console.log(`[scraper] player names loaded: ${Object.keys(playerNames).length}`);
+  await savePlayerStats(headers);
 
   // 5. Convert board items (oldest first) to transactions
   const primasPaid = {};

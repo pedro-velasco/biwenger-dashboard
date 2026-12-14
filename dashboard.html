@@ -93,6 +93,12 @@ h2 { font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacin
 .tx-Ajuste           { background:#2a2a2a; color:#e5e7eb; }
 .tx-total td { background: var(--bg3); font-weight: 600; }
 
+/* ── Puntos por euro ── */
+.ppe-table tr:hover td { cursor: default; }
+.ppe-table td.num, .ppe-table th.num { text-align: right; }
+.inj { font-size: 11px; color: var(--red); margin-left: 6px; white-space: nowrap; }
+.ppe-note { font-size: 11px; color: var(--muted); margin-top: 8px; }
+
 footer { text-align: center; padding: 24px; color: var(--muted); font-size: 12px; border-top: 1px solid var(--border); margin-top: 32px; }
 
 @media (max-width: 768px) {
@@ -129,6 +135,10 @@ footer { text-align: center; padding: 24px; color: var(--muted); font-size: 12px
 
   <h2>Detalle por participante</h2>
   <div class="detail-grid" id="detail-grid"></div>
+
+  <h2>Top 20 fichajes — puntos extra por M€ (mercado y no libres)</h2>
+  <div class="table-scroll"><table class="rankings ppe-table" id="ppe-table"></table></div>
+  <div class="ppe-note" id="ppe-note"></div>
 
   <h2>Análisis</h2>
   <div class="p-selector" id="p-selector"></div>
@@ -503,6 +513,91 @@ function renderDetails(transactions) {
   });
 }
 
+// ── Fichajes: puntos extra sobre un jugador de reemplazo por cada M€ de coste ──────
+const SALARY_FIXED = 10000, SALARY_VAR_PCT = 1;
+// Pesos por temporada para la media de puntos por partido: actual 1, temporada pasada 0,5
+const SEASON_WEIGHTS = { '2027': 1, '2026': 0.5 };
+const STATUS_TAGS = { injured: '🩹 Lesionado', doubt: '❓ Duda', sanctioned: '🟥 Sancionado' };
+const MIN_CUR_PJ = 3;   // partidos jugados esta temporada: evita que entre quien solo tiene el histórico
+const MIN_PJ = 5;       // partidos ponderados (esta temporada + pasada)
+
+// Puntos por partido ponderados con la temporada pasada
+function blendedPpg(p) {
+  const pj = (p.playedHome || 0) + (p.playedAway || 0);
+  let num = p.points * SEASON_WEIGHTS['2027'], den = pj * SEASON_WEIGHTS['2027'];
+  for (const s of p.history || []) {
+    const w = SEASON_WEIGHTS[s.season] || 0;
+    num += s.points * w; den += s.games * w;
+  }
+  return { pj, eff: den, ppg: den ? num / den : 0 };
+}
+
+// Jugador de reemplazo por posición: mediana de puntos por partido de los libres (los que se consiguen sin robar)
+function replacementLevels(players) {
+  const out = {};
+  for (const pos of [1, 2, 3, 4]) {
+    const v = players.filter(p => p.position === pos && !p.owner).map(blendedPpg)
+      .filter(x => x.pj >= MIN_CUR_PJ && x.eff >= MIN_PJ).map(x => x.ppg).sort((x, y) => x - y);
+    out[pos] = v.length ? v[Math.floor(v.length / 2)] : 0;
+  }
+  return out;
+}
+
+// cost = lo que cuesta ficharlo (cláusula si tiene dueño, precio del mercado si es libre)
+function ppeRow(p, cost, repl, rounds) {
+  const { pj, eff, ppg } = blendedPpg(p);
+  const salary = SALARY_FIXED + p.value * SALARY_VAR_PCT / 100;
+  const totalCost = cost + salary * rounds;                       // fichaje + salarios que quedan de temporada
+  const extraPts = (ppg - (repl[p.position] || 0)) * rounds;      // puntos de más que un reemplazo libre hasta final de temporada
+  return { name: p.name, pj, eff, ppg, cost, free: !p.owner, status: p.status,
+           score: totalCost ? extraPts / (totalCost / 1e6) : 0 };
+}
+
+function renderPpeTable(id, rows) {
+  const table = document.getElementById(id);
+  table.innerHTML = '<thead><tr><th>Jugador</th><th class="num">Pts/PJ</th><th class="num">Coste</th><th class="num">Pts extra por M€</th><th>Libre</th></tr></thead>';
+  const body = document.createElement('tbody');
+  rows.forEach(r => {
+    const tr = document.createElement('tr');
+    tr.innerHTML = `<td>${r.name}${STATUS_TAGS[r.status] ? ` <span class="inj">${STATUS_TAGS[r.status]}</span>` : ''}</td>` +
+      `<td class="num">${r.ppg.toFixed(2)}</td><td class="num">${fmtM(r.cost)}</td>` +
+      `<td class="num"><b>${r.score.toFixed(1)}</b></td><td>${r.free ? 'Libre' : 'No libre'}</td>`;
+    body.appendChild(tr);
+  });
+  table.appendChild(body);
+}
+
+async function initPpe() {
+  let data;
+  try { data = await (await fetch('./players.json')).json(); }
+  catch { document.getElementById('ppe-note').textContent = 'players.json no disponible (ejecuta npm run scrape).'; return; }
+  const rounds = data.rounds_remaining || 0;
+  const repl = replacementLevels(data.players);
+  const byId = Object.fromEntries(data.players.map(p => [p.id, p]));
+
+  // Candidatos: todos los jugadores con dueño (incluidos los míos, coste = cláusula) + los libres del mercado (coste = precio)
+  const rows = new Map();
+  // Solo jugadores de campo (posición 1-4); los entrenadores (5) puntúan de otra forma y no tienen reemplazo comparable
+  const isPlayer = p => p && p.position >= 1 && p.position <= 4;
+  for (const p of data.players) if (isPlayer(p) && p.owner && p.clause) rows.set(p.id, ppeRow(p, p.clause, repl, rounds));
+  for (const m of data.market || []) {
+    if (!m.seller && isPlayer(byId[m.id])) rows.set(m.id, ppeRow(byId[m.id], m.price, repl, rounds));
+  }
+  const top = [...rows.values()]
+    .filter(r => r.pj >= MIN_CUR_PJ && r.eff >= MIN_PJ && r.score > 0)
+    .sort((x, y) => y.score - x.score).slice(0, 20);
+  renderPpeTable('ppe-table', top);
+
+  const R = {1: 'POR', 2: 'DEF', 3: 'MED', 4: 'DEL'};
+  document.getElementById('ppe-note').textContent =
+    `Datos al ${new Date(data.fetched).toLocaleString('es-ES')} (el mercado se renueva a las 7:00). ` +
+    `Pts extra por M€ = (pts/partido − reemplazo) × ${rounds} jornadas restantes ÷ (coste + salarios restantes) en M€. ` +
+    `Coste = cláusula si tiene dueño, precio de mercado si es libre. ` +
+    `Reemplazo (mediana de libres): ${[1,2,3,4].map(k => R[k] + ' ' + repl[k].toFixed(2)).join(', ')}. ` +
+    `Pts/partido mezcla esta temporada (peso 1) y la pasada (0,5). Supone que juega todas las jornadas, así que no descuenta lesiones. ` +
+    `Mínimo ${MIN_CUR_PJ} partidos esta temporada.`;
+}
+
 // ── Bootstrap ─────────────────────────────────────────────────────────────────
 async function load() {
   let txns, config;
@@ -538,6 +633,7 @@ async function load() {
   renderSelector();
   initSaldo(txns.transactions);
   renderDetails(txns.transactions);
+  initPpe();
 
   document.getElementById('footer').textContent =
     `Saldo inicial: ${fmt(INITIAL)} · Actualizado: ${updated}`;
