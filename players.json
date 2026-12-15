@@ -1,6 +1,6 @@
 {
-  "fetched": "2026-12-15T06:36:01.113Z",
-  "rounds_remaining": 22,
+  "fetched": "2026-12-15T16:22:29.498Z",
+  "rounds_remaining": 21,
   "players": [
     {
       "id": 11,
@@ -13,9 +13,9 @@
       "fitness": [
         6,
         -2,
+        null,
         10,
-        9,
-        11
+        9
       ],
       "points": 83,
       "playedHome": 8,
@@ -62,8 +62,8 @@
       "status": "ok",
       "fitness": [
         4,
-        3,
         11,
+        null,
         3,
         2
       ],
@@ -95,8 +95,8 @@
         2,
         null,
         null,
-        3,
-        null
+        null,
+        3
       ],
       "points": 11,
       "playedHome": 3,
@@ -144,9 +144,9 @@
       "fitness": [
         4,
         "sanctioned",
+        "sanctioned",
         8,
-        6,
-        2
+        6
       ],
       "points": 65,
       "playedHome": 7,
@@ -171,7 +171,7 @@
         8,
         7,
         8,
-        "doubt"
+        "injured"
       ],
       "points": 114,
       "playedHome": 8,
@@ -243,10 +243,10 @@
       "status": "doubt",
       "fitness": [
         "doubt",
-        "doubt",
         null,
-        3,
-        2
+        null,
+        null,
+        3
       ],
       "points": 11,
       "playedHome": 4,
@@ -268,8 +268,8 @@
       "status": "ok",
       "fitness": [
         3,
-        17,
         3,
+        null,
         7,
         3
       ],
@@ -300,9 +300,9 @@
       "fitness": [
         3,
         15,
+        null,
         4,
-        7,
-        5
+        7
       ],
       "points": 73,
       "playedHome": 8,
@@ -324,8 +324,8 @@
       "status": "ok",
       "fitness": [
         8,
-        4,
         3,
+        "doubt",
         6,
         4
       ],
@@ -381,9 +381,9 @@
       "fitness": [
         7,
         -4,
+        null,
         4,
-        4,
-        15
+        4
       ],
       "points": 85,
       "playedHome": 5,
@@ -412,9 +412,9 @@
       "fitness": [
         16,
         13,
+        null,
         11,
-        9,
-        10
+        9
       ],
       "points": 116,
       "playedHome": 7,
@@ -442,10 +442,10 @@
       "status": "doubt",
       "fitness": [
         "doubt",
-        "doubt",
+        null,
+        null,
         3,
-        8,
-        4
+        8
       ],
       "points": 57,
       "playedHome": 5,
@@ -468,7 +468,7 @@
       "fitness": [
         "injured",
         3,
-        2,
+        null,
         2,
         2
       ],
@@ -493,9 +493,9 @@
       "fitness": [
         3,
         2,
+        null,
         4,
-        7,
-        3
+        7
       ],
       "points": 44,
       "playedHome": 6,
@@ -518,9 +518,9 @@
       "fitness": [
         null,
         3,
+        null,
         11,
-        5,
-        6
+        5
       ],
       "points": 69,
       "playedHome": 8,
@@ -543,9 +543,9 @@
       "fitness": [
         0,
         2,
+        null,
         3,
-        8,
-        5
+        8
       ],
       "points": 56,
       "playedHome": 8,
@@ -573,8 +573,8 @@
       "status": "ok",
       "fitness": [
         3,
-        15,
         16,
+        null,
         2,
         3
       ],
@@ -605,9 +605,9 @@
       "fitness": [
         10,
         7,
+        null,
         -2,
-        4,
-        6
+        4
       ],
       "points": 64,
       "playedHome": 7,
@@ -653,11 +653,11 @@
       "priceIncrement": -20000,
       "status": "doubt",
       "fitness": [
-        "doubt",
         "injured",
-        "doubt",
         "injured",
-        3
+        "injured",
+        "injured",
+        null
       ],
       "points": 8,
       "playedHome": 2,
@@ -681,8 +681,8 @@
         "injured",
         "injured",
         "injured",
-        4,
-        "doubt"
+        "injured",
+        4
       ],
       "points": 39,
       "playedHome": 5,
@@ -736,9 +736,9 @@
       "fitness": [
         5,
         7,
+        null,
         8,
-        5,
-        4
+        5
       ],
       "points": 78,
       "playedHome": 8,
@@ -769,7 +769,7 @@
         3,
         null,
         null,
-        "doubt"
+        null
       ],
       "points": 3,
       "playedHome": 0,
@@ -792,9 +792,9 @@
       "fitness": [
         1,
         5,
+        null,
         6,
-        "sanctioned",
-        -3
+        "sanctioned"
       ],
       "points": 37,
       "playedHome": 7,
@@ -842,9 +842,9 @@
       "fitness": [
         2,
         3,
+        null,
         5,
-        12,
-        null
+        12
       ],
       "points": 63,
       "playedHome": 8,
@@ -904,9 +904,9 @@
       "fitness": [
         2,
         3,
+        null,
         2,
-        "doubt",
-        "doubt"
+        "injured"
       ],
       "points": 56,
       "playedHome": 7,
@@ -959,8 +959,8 @@
       "status": "ok",
       "fitness": [
         "sanctioned",
-        3,
         5,
+        null,
         4,
         6
       ],
@@ -990,8 +990,8 @@
       "status": "ok",
       "fitness": [
         1,
-        5,
         1,
+        null,
         7,
         4
       ],
@@ -1022,9 +1022,9 @@
       "fitness": [
         2,
         9,
+        null,
         3,
-        2,
-        7
+        2
       ],
       "points": 63,
       "playedHome": 8,
@@ -1047,9 +1047,9 @@
       "fitness": [
         null,
         null,
+        null,
         2,
-        "injured",
-        "doubt"
+        "injured"
       ],
       "points": 8,
       "playedHome": 2,
@@ -1072,9 +1072,9 @@
       "fitness": [
         "injured",
         5,
-        "doubt",
-        "doubt",
-        9
+        null,
+        "injured",
+        "injured"
       ],
       "points": 47,
       "playedHome": 4,
@@ -1096,7 +1096,7 @@
       "status": "ok",
       "fitness": [
         10,
-        9,
+        "sanctioned",
         "sanctioned",
         6,
         4
@@ -1149,7 +1149,7 @@
         null,
         null,
         null,
-        -1
+        null
       ],
       "points": 10,
       "playedHome": 4,
@@ -1172,9 +1172,9 @@
       "fitness": [
         -3,
         3,
+        null,
         4,
-        3,
-        14
+        3
       ],
       "points": 73,
       "playedHome": 8,
@@ -1203,9 +1203,9 @@
       "fitness": [
         4,
         1,
+        null,
         5,
-        2,
-        9
+        2
       ],
       "points": 42,
       "playedHome": 8,
@@ -1259,9 +1259,9 @@
       "fitness": [
         4,
         0,
+        "doubt",
         3,
-        3,
-        2
+        3
       ],
       "points": 24,
       "playedHome": 5,
@@ -1283,8 +1283,8 @@
       "status": "doubt",
       "fitness": [
         1,
-        -2,
         5,
+        null,
         8,
         8
       ],
@@ -1315,9 +1315,9 @@
       "fitness": [
         2,
         4,
+        null,
         1,
-        5,
-        9
+        5
       ],
       "points": 56,
       "playedHome": 7,
@@ -1340,9 +1340,9 @@
       "fitness": [
         "injured",
         9,
+        null,
         6,
-        4,
-        8
+        4
       ],
       "points": 80,
       "playedHome": 6,
@@ -1446,9 +1446,9 @@
       "fitness": [
         5,
         null,
+        null,
         9,
-        -1,
-        null
+        -1
       ],
       "points": 50,
       "playedHome": 7,
@@ -1470,10 +1470,10 @@
       "status": "ok",
       "fitness": [
         null,
-        "doubt",
+        "injured",
         "doubt",
         "injured",
-        "doubt"
+        "injured"
       ],
       "points": 49,
       "playedHome": 4,
@@ -1498,7 +1498,7 @@
         null,
         null,
         null,
-        0
+        null
       ],
       "points": 28,
       "playedHome": 4,
@@ -1521,9 +1521,9 @@
       "fitness": [
         3,
         0,
+        null,
         1,
-        6,
-        2
+        6
       ],
       "points": 47,
       "playedHome": 7,
@@ -1546,8 +1546,8 @@
       "fitness": [
         "injured",
         "injured",
-        "injured",
         "doubt",
+        "injured",
         "injured"
       ],
       "points": 24,
@@ -1570,8 +1570,8 @@
       "status": "ok",
       "fitness": [
         2,
-        2,
         8,
+        null,
         6,
         1
       ],
@@ -1596,9 +1596,9 @@
       "fitness": [
         5,
         0,
+        null,
         2,
-        2,
-        7
+        2
       ],
       "points": 49,
       "playedHome": 7,
@@ -1620,10 +1620,10 @@
       "status": "ok",
       "fitness": [
         3,
-        null,
         3,
+        null,
         2,
-        "doubt"
+        "injured"
       ],
       "points": 41,
       "playedHome": 5,
@@ -1646,8 +1646,8 @@
       "fitness": [
         null,
         2,
-        2,
         null,
+        2,
         null
       ],
       "points": 14,
@@ -1696,9 +1696,9 @@
       "fitness": [
         -6,
         5,
+        null,
         7,
-        5,
-        null
+        5
       ],
       "points": 17,
       "playedHome": 4,
@@ -1721,8 +1721,8 @@
       "fitness": [
         1,
         3,
+        null,
         7,
-        2,
         2
       ],
       "points": 85,
@@ -1745,7 +1745,7 @@
       "status": "ok",
       "fitness": [
         null,
-        4,
+        null,
         null,
         null,
         5
@@ -1771,8 +1771,8 @@
       "fitness": [
         4,
         4,
+        null,
         7,
-        3,
         3
       ],
       "points": 71,
@@ -1797,8 +1797,8 @@
         3,
         5,
         null,
-        "doubt",
-        2
+        null,
+        "doubt"
       ],
       "points": 8,
       "playedHome": 3,
@@ -1821,9 +1821,9 @@
       "fitness": [
         -1,
         2,
+        null,
         11,
-        2,
-        null
+        2
       ],
       "points": 35,
       "playedHome": 7,
@@ -1846,8 +1846,8 @@
       "fitness": [
         0,
         1,
-        3,
         null,
+        3,
         null
       ],
       "points": 24,
@@ -1867,7 +1867,7 @@
       "position": 3,
       "value": 4100000,
       "priceIncrement": 20000,
-      "status": "ok",
+      "status": "doubt",
       "fitness": [
         15,
         null,
@@ -1947,7 +1947,7 @@
         "sanctioned",
         0,
         -1,
-        "injured",
+        null,
         2
       ],
       "points": 28,
@@ -1978,7 +1978,8 @@
         null,
         0,
         null,
-        11
+        11,
+        null
       ],
       "points": 11,
       "playedHome": 1,
@@ -2052,8 +2053,8 @@
         7,
         null,
         null,
-        2,
-        10
+        null,
+        2
       ],
       "points": 61,
       "playedHome": 7,
@@ -2075,8 +2076,8 @@
       "status": "ok",
       "fitness": [
         1,
-        4,
         3,
+        null,
         null,
         null
       ],
@@ -2101,7 +2102,7 @@
       "fitness": [
         4,
         5,
-        4,
+        null,
         4,
         4
       ],
@@ -2126,9 +2127,9 @@
       "fitness": [
         6,
         2,
+        null,
         5,
-        1,
-        4
+        1
       ],
       "points": 56,
       "playedHome": 8,
@@ -2152,8 +2153,8 @@
         null,
         4,
         null,
-        3,
-        8
+        null,
+        3
       ],
       "points": 30,
       "playedHome": 4,
@@ -2177,8 +2178,8 @@
         null,
         0,
         null,
-        1,
-        null
+        null,
+        1
       ],
       "points": 17,
       "playedHome": 5,
@@ -2282,9 +2283,9 @@
       "fitness": [
         5,
         3,
+        null,
         5,
-        2,
-        4
+        2
       ],
       "points": 48,
       "playedHome": 7,
@@ -2307,9 +2308,9 @@
       "fitness": [
         -3,
         3,
+        null,
         9,
-        4,
-        9
+        4
       ],
       "points": 70,
       "playedHome": 8,
@@ -2331,10 +2332,10 @@
       "status": "doubt",
       "fitness": [
         "doubt",
-        "doubt",
+        null,
+        null,
         "sanctioned",
-        0,
-        4
+        0
       ],
       "points": 28,
       "playedHome": 7,
@@ -2358,8 +2359,8 @@
         4,
         4,
         null,
-        7,
-        -2
+        null,
+        7
       ],
       "points": 39,
       "playedHome": 7,
@@ -2433,8 +2434,8 @@
         null,
         null,
         null,
-        4,
-        null
+        null,
+        4
       ],
       "points": 28,
       "playedHome": 5,
@@ -2481,10 +2482,10 @@
       "status": "ok",
       "fitness": [
         3,
-        "doubt",
+        null,
+        null,
         1,
-        4,
-        null
+        4
       ],
       "points": 27,
       "playedHome": 5,
@@ -2532,9 +2533,9 @@
       "fitness": [
         -1,
         3,
+        null,
         4,
-        3,
-        4
+        3
       ],
       "points": 44,
       "playedHome": 7,
@@ -2557,9 +2558,9 @@
       "fitness": [
         0,
         11,
+        null,
         2,
-        0,
-        "doubt"
+        0
       ],
       "points": 52,
       "playedHome": 7,
@@ -2614,8 +2615,8 @@
         5,
         3,
         null,
-        5,
-        7
+        null,
+        5
       ],
       "points": 70,
       "playedHome": 7,
@@ -2694,9 +2695,9 @@
       "fitness": [
         null,
         1,
+        null,
         4,
-        3,
-        null
+        3
       ],
       "points": 24,
       "playedHome": 3,
@@ -2720,8 +2721,8 @@
         null,
         null,
         null,
-        "doubt",
-        5
+        null,
+        null
       ],
       "points": 18,
       "playedHome": 3,
@@ -2745,8 +2746,8 @@
         "injured",
         4,
         "doubt",
-        3,
-        "doubt"
+        "injured",
+        3
       ],
       "points": 63,
       "playedHome": 4,
@@ -2769,9 +2770,9 @@
       "fitness": [
         2,
         null,
+        null,
         5,
-        2,
-        null
+        2
       ],
       "points": 29,
       "playedHome": 3,
@@ -2794,9 +2795,9 @@
       "fitness": [
         -1,
         6,
+        null,
         7,
-        7,
-        8
+        7
       ],
       "points": 67,
       "playedHome": 8,
@@ -2825,8 +2826,8 @@
       "fitness": [
         "injured",
         "injured",
-        "doubt",
-        null,
+        "injured",
+        "injured",
         null
       ],
       "points": 9,
@@ -2856,9 +2857,9 @@
       "fitness": [
         1,
         null,
+        null,
         7,
-        2,
-        7
+        2
       ],
       "points": 57,
       "playedHome": 6,
@@ -2906,9 +2907,9 @@
       "fitness": [
         3,
         10,
+        null,
         5,
-        6,
-        0
+        6
       ],
       "points": 77,
       "playedHome": 8,
@@ -2938,7 +2939,7 @@
         null,
         "doubt",
         "doubt",
-        "doubt",
+        "injured",
         "injured"
       ],
       "points": 23,
@@ -2962,9 +2963,9 @@
       "fitness": [
         3,
         5,
+        null,
         5,
-        2,
-        -1
+        2
       ],
       "points": 62,
       "playedHome": 7,
@@ -3044,8 +3045,8 @@
         "doubt",
         7,
         null,
-        16,
-        2
+        null,
+        16
       ],
       "points": 79,
       "playedHome": 7,
@@ -3074,9 +3075,9 @@
       "fitness": [
         null,
         null,
+        null,
         3,
-        0,
-        null
+        0
       ],
       "points": 15,
       "playedHome": 2,
@@ -3099,8 +3100,8 @@
       "fitness": [
         3,
         2,
+        null,
         4,
-        5,
         5
       ],
       "points": 52,
@@ -3149,9 +3150,9 @@
       "fitness": [
         3,
         "injured",
+        null,
         6,
-        2,
-        "sanctioned"
+        2
       ],
       "points": 43,
       "playedHome": 7,
@@ -3199,9 +3200,9 @@
       "fitness": [
         1,
         0,
+        null,
         0,
-        0,
-        1
+        0
       ],
       "points": 14,
       "playedHome": 8,
@@ -3224,9 +3225,9 @@
       "fitness": [
         6,
         7,
+        null,
         3,
-        6,
-        11
+        6
       ],
       "points": 80,
       "playedHome": 8,
@@ -3255,9 +3256,9 @@
       "fitness": [
         null,
         2,
+        null,
         4,
-        -1,
-        6
+        -1
       ],
       "points": 59,
       "playedHome": 8,
@@ -3311,9 +3312,9 @@
       "fitness": [
         3,
         2,
+        null,
         2,
-        2,
-        3
+        2
       ],
       "points": 72,
       "playedHome": 8,
@@ -3412,8 +3413,8 @@
         null,
         null,
         null,
-        5,
-        null
+        null,
+        5
       ],
       "points": 14,
       "playedHome": 3,
@@ -3518,8 +3519,8 @@
         3,
         "doubt",
         "injured",
-        "doubt",
-        "doubt"
+        "injured",
+        "injured"
       ],
       "points": 53,
       "playedHome": 3,
@@ -3542,9 +3543,9 @@
       "fitness": [
         -2,
         null,
+        null,
         1,
-        2,
-        null
+        2
       ],
       "points": 9,
       "playedHome": 3,
@@ -3566,10 +3567,10 @@
       "status": "doubt",
       "fitness": [
         "doubt",
-        "doubt",
         "injured",
         "injured",
-        7
+        "injured",
+        "injured"
       ],
       "points": 23,
       "playedHome": 3,
@@ -3616,8 +3617,8 @@
       "status": "ok",
       "fitness": [
         3,
-        0,
         3,
+        null,
         4,
         3
       ],
@@ -3641,8 +3642,8 @@
       "status": "ok",
       "fitness": [
         1,
-        12,
         6,
+        null,
         -2,
         3
       ],
@@ -3691,8 +3692,8 @@
       "status": "ok",
       "fitness": [
         3,
-        16,
         3,
+        null,
         9,
         5
       ],
@@ -3723,9 +3724,9 @@
       "fitness": [
         1,
         0,
-        2,
         null,
-        4
+        2,
+        null
       ],
       "points": 29,
       "playedHome": 7,
@@ -3748,8 +3749,8 @@
       "fitness": [
         2,
         4,
+        null,
         5,
-        4,
         4
       ],
       "points": 40,
@@ -3829,9 +3830,9 @@
       "fitness": [
         0,
         3,
+        null,
         2,
-        1,
-        4
+        1
       ],
       "points": 27,
       "playedHome": 5,
@@ -3860,9 +3861,9 @@
       "fitness": [
         3,
         3,
+        null,
         4,
-        4,
-        1
+        4
       ],
       "points": 47,
       "playedHome": 6,
@@ -3891,9 +3892,9 @@
       "fitness": [
         8,
         4,
+        null,
         -3,
-        3,
-        12
+        3
       ],
       "points": 71,
       "playedHome": 8,
@@ -3922,9 +3923,9 @@
       "fitness": [
         6,
         -5,
+        null,
         4,
-        2,
-        4
+        2
       ],
       "points": 44,
       "playedHome": 6,
@@ -3978,9 +3979,9 @@
       "fitness": [
         1,
         7,
+        null,
         "sanctioned",
-        2,
-        14
+        2
       ],
       "points": 63,
       "playedHome": 8,
@@ -4008,7 +4009,7 @@
       "status": "ok",
       "fitness": [
         3,
-        5,
+        "sanctioned",
         "sanctioned",
         2,
         0
@@ -4040,9 +4041,9 @@
       "fitness": [
         4,
         3,
+        null,
         10,
-        5,
-        0
+        5
       ],
       "points": 86,
       "playedHome": 8,
@@ -4065,9 +4066,9 @@
       "fitness": [
         null,
         5,
+        null,
         3,
-        2,
-        4
+        2
       ],
       "points": 45,
       "playedHome": 8,
@@ -4171,9 +4172,9 @@
       "fitness": [
         0,
         8,
+        null,
         4,
-        3,
-        null
+        3
       ],
       "points": 43,
       "playedHome": 5,
@@ -4197,7 +4198,7 @@
         null,
         3,
         null,
-        3,
+        null,
         3
       ],
       "points": 30,
@@ -4227,9 +4228,9 @@
       "fitness": [
         4,
         2,
+        null,
         2,
-        3,
-        2
+        3
       ],
       "points": 44,
       "playedHome": 8,
@@ -4251,8 +4252,8 @@
       "status": "ok",
       "fitness": [
         4,
-        3,
         14,
+        null,
         12,
         4
       ],
@@ -4283,9 +4284,9 @@
       "fitness": [
         2,
         7,
+        null,
         4,
-        10,
-        0
+        10
       ],
       "points": 113,
       "playedHome": 8,
@@ -4314,9 +4315,9 @@
       "fitness": [
         10,
         6,
+        null,
         10,
-        11,
-        3
+        11
       ],
       "points": 114,
       "playedHome": 8,
@@ -4339,9 +4340,9 @@
       "fitness": [
         5,
         0,
+        null,
         2,
-        4,
-        3
+        4
       ],
       "points": 38,
       "playedHome": 8,
@@ -4364,9 +4365,9 @@
       "fitness": [
         4,
         0,
+        null,
         5,
-        "sanctioned",
-        4
+        "sanctioned"
       ],
       "points": 30,
       "playedHome": 6,
@@ -4420,9 +4421,9 @@
       "fitness": [
         11,
         null,
+        null,
         5,
-        1,
-        5
+        1
       ],
       "points": 25,
       "playedHome": 3,
@@ -4451,9 +4452,9 @@
       "fitness": [
         6,
         2,
+        null,
         6,
-        -2,
-        11
+        -2
       ],
       "points": 64,
       "playedHome": 8,
@@ -4524,7 +4525,7 @@
       "priceIncrement": 30000,
       "status": "doubt",
       "fitness": [
-        "doubt",
+        "injured",
         2,
         4,
         11,
@@ -4551,8 +4552,8 @@
       "fitness": [
         2,
         3,
+        null,
         2,
-        4,
         4
       ],
       "points": 37,
@@ -4607,8 +4608,8 @@
       "fitness": [
         0,
         0,
+        null,
         1,
-        0,
         0
       ],
       "points": 13,
@@ -4638,9 +4639,9 @@
       "fitness": [
         0,
         3,
+        null,
         1,
-        3,
-        1
+        3
       ],
       "points": 11,
       "playedHome": 4,
@@ -4663,9 +4664,9 @@
       "fitness": [
         1,
         3,
+        null,
         0,
-        1,
-        3
+        1
       ],
       "points": 31,
       "playedHome": 8,
@@ -4744,8 +4745,8 @@
       "fitness": [
         "injured",
         -3,
+        null,
         4,
-        5,
         5
       ],
       "points": 72,
@@ -4769,9 +4770,9 @@
       "fitness": [
         null,
         2,
+        null,
         2,
-        2,
-        3
+        2
       ],
       "points": 39,
       "playedHome": 6,
@@ -4790,13 +4791,13 @@
       "position": 3,
       "value": 1070000,
       "priceIncrement": -30000,
-      "status": "ok",
+      "status": "sanctioned",
       "fitness": [
         1,
         null,
         null,
-        2,
-        null
+        null,
+        2
       ],
       "points": 21,
       "playedHome": 3,
@@ -4819,9 +4820,9 @@
       "fitness": [
         4,
         8,
+        null,
         6,
-        "injured",
-        5
+        "injured"
       ],
       "points": 94,
       "playedHome": 8,
@@ -4869,9 +4870,9 @@
       "fitness": [
         6,
         6,
+        null,
         6,
-        4,
-        3
+        4
       ],
       "points": 78,
       "playedHome": 8,
@@ -4899,8 +4900,8 @@
       "status": "ok",
       "fitness": [
         4,
-        2,
         1,
+        null,
         12,
         8
       ],
@@ -4924,8 +4925,8 @@
       "status": "ok",
       "fitness": [
         2,
-        4,
         2,
+        null,
         4,
         4
       ],
@@ -4949,7 +4950,7 @@
       "status": "ok",
       "fitness": [
         null,
-        1,
+        null,
         null,
         null,
         null
@@ -4975,9 +4976,9 @@
       "fitness": [
         12,
         4,
+        null,
         5,
-        5,
-        6
+        5
       ],
       "points": 77,
       "playedHome": 8,
@@ -5000,9 +5001,9 @@
       "fitness": [
         3,
         2,
+        null,
         2,
-        3,
-        2
+        3
       ],
       "points": 82,
       "playedHome": 8,
@@ -5025,8 +5026,8 @@
       "fitness": [
         1,
         3,
+        null,
         3,
-        1,
         1
       ],
       "points": 26,
@@ -5056,8 +5057,8 @@
       "fitness": [
         3,
         5,
-        4,
         null,
+        4,
         null
       ],
       "points": 24,
@@ -5082,7 +5083,7 @@
         10,
         null,
         null,
-        2,
+        null,
         2
       ],
       "points": 46,
@@ -5107,7 +5108,7 @@
         "doubt",
         "injured",
         "doubt",
-        "injured",
+        "doubt",
         "injured"
       ],
       "points": 21,
@@ -5130,10 +5131,10 @@
       "status": "ok",
       "fitness": [
         4,
+        "injured",
         "doubt",
         "doubt",
-        "doubt",
-        "doubt"
+        "injured"
       ],
       "points": 36,
       "playedHome": 2,
@@ -5213,8 +5214,8 @@
         2,
         4,
         null,
-        2,
-        3
+        null,
+        2
       ],
       "points": 29,
       "playedHome": 2,
@@ -5233,13 +5234,13 @@
       "position": 2,
       "value": 350000,
       "priceIncrement": -10000,
-      "status": "injured",
+      "status": "doubt",
       "fitness": [
         "injured",
+        "injured",
         "doubt",
-        "doubt",
-        "doubt",
-        4
+        "injured",
+        null
       ],
       "points": 28,
       "playedHome": 4,
@@ -5262,9 +5263,9 @@
       "fitness": [
         8,
         7,
+        null,
         7,
-        4,
-        5
+        4
       ],
       "points": 86,
       "playedHome": 8,
@@ -5289,7 +5290,7 @@
         "injured",
         "injured",
         "injured",
-        2
+        "injured"
       ],
       "points": 10,
       "playedHome": 3,
@@ -5312,9 +5313,9 @@
       "fitness": [
         null,
         0,
-        3,
         null,
-        5
+        3,
+        null
       ],
       "points": 9,
       "playedHome": 3,
@@ -5362,7 +5363,7 @@
       "fitness": [
         7,
         4,
-        4,
+        null,
         8,
         7
       ],
@@ -5386,8 +5387,8 @@
       "status": "ok",
       "fitness": [
         2,
-        2,
         -1,
+        null,
         1,
         2
       ],
@@ -5411,8 +5412,8 @@
       "status": "ok",
       "fitness": [
         4,
-        5,
         4,
+        null,
         2,
         2
       ],
@@ -5437,9 +5438,9 @@
       "fitness": [
         8,
         18,
-        3,
         null,
-        3
+        3,
+        null
       ],
       "points": 84,
       "playedHome": 8,
@@ -5466,7 +5467,7 @@
       "priceIncrement": 0,
       "status": "doubt",
       "fitness": [
-        "doubt",
+        "injured",
         "injured",
         "injured",
         "injured",
@@ -5514,13 +5515,13 @@
       "position": 2,
       "value": 340000,
       "priceIncrement": 0,
-      "status": "doubt",
+      "status": "ok",
       "fitness": [
+        "injured",
         "doubt",
         "doubt",
         "doubt",
-        "doubt",
-        4
+        "injured"
       ],
       "points": 25,
       "playedHome": 6,
@@ -5542,7 +5543,7 @@
       "status": "ok",
       "fitness": [
         null,
-        6,
+        null,
         null,
         null,
         null
@@ -5593,9 +5594,9 @@
       "fitness": [
         1,
         1,
+        null,
         3,
-        3,
-        1
+        3
       ],
       "points": 21,
       "playedHome": 8,
@@ -5618,9 +5619,9 @@
       "fitness": [
         3,
         18,
+        null,
         3,
-        5,
-        4
+        5
       ],
       "points": 91,
       "playedHome": 6,
@@ -5642,10 +5643,10 @@
       "status": "ok",
       "fitness": [
         0,
-        "doubt",
-        "doubt",
         "injured",
-        "doubt"
+        "doubt",
+        "doubt",
+        "injured"
       ],
       "points": 37,
       "playedHome": 4,
@@ -5674,9 +5675,9 @@
       "fitness": [
         13,
         8,
+        null,
         2,
-        2,
-        3
+        2
       ],
       "points": 61,
       "playedHome": 8,
@@ -5724,9 +5725,9 @@
       "fitness": [
         2,
         7,
+        null,
         6,
-        -1,
-        6
+        -1
       ],
       "points": 63,
       "playedHome": 8,
@@ -5749,9 +5750,9 @@
       "fitness": [
         2,
         3,
-        2,
         null,
-        "injured"
+        2,
+        null
       ],
       "points": 10,
       "playedHome": 4,
@@ -5776,7 +5777,7 @@
         12,
         "sanctioned",
         1,
-        "doubt"
+        "injured"
       ],
       "points": 72,
       "playedHome": 7,
@@ -5801,7 +5802,7 @@
         null,
         null,
         null,
-        2
+        null
       ],
       "points": 14,
       "playedHome": 3,
@@ -5824,9 +5825,9 @@
       "fitness": [
         5,
         3,
+        null,
         4,
-        3,
-        null
+        3
       ],
       "points": 59,
       "playedHome": 7,
@@ -5849,9 +5850,9 @@
       "fitness": [
         0,
         null,
+        null,
         4,
-        4,
-        3
+        4
       ],
       "points": 43,
       "playedHome": 6,
@@ -5874,9 +5875,9 @@
       "fitness": [
         1,
         12,
+        null,
         10,
-        1,
-        3
+        1
       ],
       "points": 100,
       "playedHome": 7,
@@ -5899,9 +5900,9 @@
       "fitness": [
         2,
         2,
+        null,
         2,
-        2,
-        4
+        2
       ],
       "points": 60,
       "playedHome": 8,
@@ -5924,9 +5925,9 @@
       "fitness": [
         4,
         2,
+        null,
         4,
-        1,
-        6
+        1
       ],
       "points": 56,
       "playedHome": 8,
@@ -5949,9 +5950,9 @@
       "fitness": [
         1,
         3,
+        null,
         1,
-        3,
-        0
+        3
       ],
       "points": 13,
       "playedHome": 4,
@@ -6005,9 +6006,9 @@
       "fitness": [
         9,
         3,
+        null,
         3,
-        -3,
-        2
+        -3
       ],
       "points": 38,
       "playedHome": 4,
@@ -6030,9 +6031,9 @@
       "fitness": [
         3,
         3,
+        null,
         4,
-        3,
-        2
+        3
       ],
       "points": 68,
       "playedHome": 8,
@@ -6055,9 +6056,9 @@
       "fitness": [
         8,
         7,
+        null,
         2,
-        8,
-        3
+        8
       ],
       "points": 44,
       "playedHome": 4,
@@ -6080,9 +6081,9 @@
       "fitness": [
         0,
         4,
+        null,
         5,
-        3,
-        1
+        3
       ],
       "points": 50,
       "playedHome": 7,
@@ -6135,8 +6136,8 @@
       "status": "ok",
       "fitness": [
         7,
-        -1,
         6,
+        null,
         7,
         3
       ],
@@ -6169,7 +6170,7 @@
         null,
         null,
         null,
-        "sanctioned"
+        null
       ],
       "points": 22,
       "playedHome": 2,
@@ -6192,9 +6193,9 @@
       "fitness": [
         -1,
         11,
+        null,
         6,
-        16,
-        "doubt"
+        16
       ],
       "points": 32,
       "playedHome": 1,
@@ -6223,9 +6224,9 @@
       "fitness": [
         3,
         null,
-        3,
         null,
-        2
+        3,
+        null
       ],
       "points": 31,
       "playedHome": 6,
@@ -6248,9 +6249,9 @@
       "fitness": [
         4,
         12,
+        null,
         3,
-        0,
-        16
+        0
       ],
       "points": 55,
       "playedHome": 5,
@@ -6279,9 +6280,9 @@
       "fitness": [
         3,
         6,
+        null,
         4,
-        11,
-        2
+        11
       ],
       "points": 65,
       "playedHome": 7,
@@ -6333,8 +6334,8 @@
       "priceIncrement": -10000,
       "status": "doubt",
       "fitness": [
-        "doubt",
-        "doubt",
+        "injured",
+        "injured",
         1,
         4,
         "doubt"
@@ -6366,9 +6367,9 @@
       "fitness": [
         3,
         3,
+        null,
         3,
-        0,
-        3
+        0
       ],
       "points": 24,
       "playedHome": 8,
@@ -6391,8 +6392,8 @@
       "fitness": [
         null,
         "doubt",
-        "injured",
         "doubt",
+        "injured",
         "injured"
       ],
       "points": 0,
@@ -6416,9 +6417,9 @@
       "fitness": [
         4,
         11,
+        null,
         4,
-        8,
-        3
+        8
       ],
       "points": 62,
       "playedHome": 8,
@@ -6498,8 +6499,8 @@
         null,
         null,
         null,
-        2,
-        null
+        null,
+        2
       ],
       "points": 6,
       "playedHome": 0,
@@ -6522,9 +6523,9 @@
       "fitness": [
         1,
         14,
+        null,
         2,
-        2,
-        "injured"
+        2
       ],
       "points": 28,
       "playedHome": 4,
@@ -6553,9 +6554,9 @@
       "fitness": [
         5,
         6,
+        null,
         6,
-        4,
-        5
+        4
       ],
       "points": 52,
       "playedHome": 6,
@@ -6580,7 +6581,7 @@
         "injured",
         "injured",
         "injured",
-        null
+        "injured"
       ],
       "points": 12,
       "playedHome": 2,
@@ -6633,8 +6634,8 @@
       "status": "ok",
       "fitness": [
         null,
-        2,
         3,
+        null,
         null,
         null
       ],
@@ -6658,8 +6659,8 @@
       "status": "ok",
       "fitness": [
         2,
-        6,
         4,
+        null,
         4,
         null
       ],
@@ -6690,9 +6691,9 @@
       "fitness": [
         6,
         0,
+        null,
         3,
-        3,
-        10
+        3
       ],
       "points": 61,
       "playedHome": 6,
@@ -6715,9 +6716,9 @@
       "fitness": [
         "sanctioned",
         3,
+        null,
         5,
-        7,
-        11
+        7
       ],
       "points": 84,
       "playedHome": 6,
@@ -6740,9 +6741,9 @@
       "fitness": [
         6,
         3,
+        null,
         5,
-        18,
-        6
+        18
       ],
       "points": 86,
       "playedHome": 7,
@@ -6771,9 +6772,9 @@
       "fitness": [
         1,
         3,
+        null,
         3,
-        3,
-        "doubt"
+        3
       ],
       "points": 31,
       "playedHome": 5,
@@ -6852,9 +6853,9 @@
       "fitness": [
         1,
         2,
+        null,
         2,
-        9,
-        3
+        9
       ],
       "points": 44,
       "playedHome": 5,
@@ -6902,9 +6903,9 @@
       "fitness": [
         1,
         3,
+        null,
         11,
-        5,
-        6
+        5
       ],
       "points": 77,
       "playedHome": 8,
@@ -6933,9 +6934,9 @@
       "fitness": [
         12,
         14,
+        null,
         4,
-        7,
-        10
+        7
       ],
       "points": 112,
       "playedHome": 7,
@@ -6964,9 +6965,9 @@
       "fitness": [
         2,
         13,
+        null,
         4,
-        5,
-        3
+        5
       ],
       "points": 63,
       "playedHome": 8,
@@ -6989,9 +6990,9 @@
       "fitness": [
         -1,
         null,
-        3,
         null,
-        "injured"
+        3,
+        null
       ],
       "points": 12,
       "playedHome": 2,
@@ -7013,7 +7014,7 @@
       "status": "ok",
       "fitness": [
         null,
-        3,
+        null,
         null,
         null,
         null
@@ -7039,9 +7040,9 @@
       "fitness": [
         1,
         5,
+        null,
         7,
-        14,
-        9
+        14
       ],
       "points": 70,
       "playedHome": 4,
@@ -7089,9 +7090,9 @@
       "fitness": [
         8,
         -1,
+        null,
         5,
-        2,
-        6
+        2
       ],
       "points": 117,
       "playedHome": 8,
@@ -7114,9 +7115,9 @@
       "fitness": [
         3,
         4,
+        null,
         4,
-        4,
-        null
+        4
       ],
       "points": 44,
       "playedHome": 6,
@@ -7139,7 +7140,7 @@
       "fitness": [
         6,
         8,
-        3,
+        null,
         3,
         3
       ],
@@ -7164,9 +7165,9 @@
       "fitness": [
         5,
         null,
-        2,
         null,
-        3
+        2,
+        null
       ],
       "points": 53,
       "playedHome": 6,
@@ -7189,8 +7190,8 @@
       "fitness": [
         4,
         null,
-        "doubt",
         null,
+        "doubt",
         null
       ],
       "points": 11,
@@ -7214,9 +7215,9 @@
       "fitness": [
         null,
         null,
+        "doubt",
         "injured",
-        null,
-        2
+        null
       ],
       "points": 14,
       "playedHome": 2,
@@ -7245,9 +7246,9 @@
       "fitness": [
         3,
         4,
+        null,
         3,
-        4,
-        3
+        4
       ],
       "points": 47,
       "playedHome": 8,
@@ -7320,9 +7321,9 @@
       "fitness": [
         8,
         5,
+        null,
         5,
-        4,
-        7
+        4
       ],
       "points": 56,
       "playedHome": 6,
@@ -7406,10 +7407,10 @@
       "status": "injured",
       "fitness": [
         "injured",
-        "injured",
+        "doubt",
         null,
-        3,
-        11
+        null,
+        3
       ],
       "points": 60,
       "playedHome": 6,
@@ -7507,9 +7508,9 @@
       "fitness": [
         null,
         null,
+        null,
         "doubt",
-        "injured",
-        "doubt"
+        "injured"
       ],
       "points": 20,
       "playedHome": 2,
@@ -7531,10 +7532,10 @@
       "status": "ok",
       "fitness": [
         3,
-        "doubt",
         "injured",
-        null,
-        2
+        "injured",
+        "injured",
+        null
       ],
       "points": 36,
       "playedHome": 5,
@@ -7584,7 +7585,7 @@
         "injured",
         "injured",
         "injured",
-        "doubt"
+        "injured"
       ],
       "points": 0,
       "playedHome": 0,
@@ -7632,9 +7633,9 @@
       "fitness": [
         7,
         8,
-        -1,
         null,
-        10
+        -1,
+        null
       ],
       "points": 55,
       "playedHome": 7,
@@ -7738,9 +7739,9 @@
       "fitness": [
         6,
         2,
+        null,
         3,
-        1,
-        7
+        1
       ],
       "points": 48,
       "playedHome": 8,
@@ -7763,9 +7764,9 @@
       "fitness": [
         8,
         8,
+        null,
         8,
-        5,
-        8
+        5
       ],
       "points": 89,
       "playedHome": 8,
@@ -7794,9 +7795,9 @@
       "fitness": [
         2,
         8,
+        null,
         10,
-        4,
-        2
+        4
       ],
       "points": 71,
       "playedHome": 8,
@@ -7819,9 +7820,9 @@
       "fitness": [
         4,
         11,
+        null,
         2,
-        2,
-        0
+        2
       ],
       "points": 36,
       "playedHome": 6,
@@ -7925,9 +7926,9 @@
       "fitness": [
         4,
         4,
+        null,
         3,
-        4,
-        3
+        4
       ],
       "points": 30,
       "playedHome": 3,
@@ -8000,9 +8001,9 @@
       "fitness": [
         3,
         6,
+        null,
         2,
-        1,
-        3
+        1
       ],
       "points": 47,
       "playedHome": 8,
@@ -8025,9 +8026,9 @@
       "fitness": [
         4,
         null,
+        null,
         "sanctioned",
-        3,
-        null
+        3
       ],
       "points": 56,
       "playedHome": 6,
@@ -8075,9 +8076,9 @@
       "fitness": [
         2,
         12,
+        null,
         2,
-        6,
-        4
+        6
       ],
       "points": 63,
       "playedHome": 8,
@@ -8125,9 +8126,9 @@
       "fitness": [
         1,
         4,
+        null,
         3,
-        7,
-        4
+        7
       ],
       "points": 39,
       "playedHome": 5,
@@ -8150,8 +8151,8 @@
       "fitness": [
         4,
         6,
+        null,
         6,
-        3,
         3
       ],
       "points": 43,
@@ -8226,8 +8227,8 @@
         1,
         0,
         null,
-        3,
-        6
+        null,
+        3
       ],
       "points": 49,
       "playedHome": 5,
@@ -8250,8 +8251,8 @@
       "fitness": [
         6,
         2,
+        null,
         2,
-        4,
         4
       ],
       "points": 26,
@@ -8274,9 +8275,9 @@
       "status": "ok",
       "fitness": [
         2,
-        "injured",
-        "injured",
         "doubt",
+        "doubt",
+        "injured",
         "injured"
       ],
       "points": 16,
@@ -8300,9 +8301,9 @@
       "fitness": [
         -1,
         8,
+        null,
         4,
-        10,
-        6
+        10
       ],
       "points": 39,
       "playedHome": 4,
@@ -8324,10 +8325,10 @@
       "status": "doubt",
       "fitness": [
         "doubt",
-        "doubt",
         "injured",
         "injured",
-        4
+        "injured",
+        "injured"
       ],
       "points": 27,
       "playedHome": 6,
@@ -8349,9 +8350,9 @@
       "status": "ok",
       "fitness": [
         4,
-        "doubt",
         "injured",
-        "doubt",
+        "injured",
+        null,
         3
       ],
       "points": 50,
@@ -8425,9 +8426,9 @@
       "fitness": [
         2,
         11,
+        null,
         6,
-        1,
-        "injured"
+        1
       ],
       "points": 33,
       "playedHome": 4,
@@ -8501,8 +8502,8 @@
         "doubt",
         "injured",
         "injured",
-        3,
-        null
+        "injured",
+        3
       ],
       "points": 26,
       "playedHome": 2,
@@ -8557,8 +8558,8 @@
         15,
         null,
         null,
-        2,
-        4
+        null,
+        2
       ],
       "points": 63,
       "playedHome": 6,
@@ -8580,8 +8581,8 @@
       "status": "sanctioned",
       "fitness": [
         6,
-        3,
         0,
+        null,
         3,
         4
       ],
@@ -8662,9 +8663,9 @@
       "fitness": [
         null,
         null,
+        null,
         7,
-        "doubt",
-        "injured"
+        "doubt"
       ],
       "points": 50,
       "playedHome": 6,
@@ -8737,9 +8738,9 @@
       "fitness": [
         8,
         6,
-        8,
         null,
-        11
+        8,
+        null
       ],
       "points": 44,
       "playedHome": 5,
@@ -8762,9 +8763,9 @@
       "fitness": [
         23,
         9,
+        null,
         10,
-        1,
-        2
+        1
       ],
       "points": 74,
       "playedHome": 7,
@@ -8837,9 +8838,9 @@
       "fitness": [
         null,
         null,
+        null,
         2,
-        "injured",
-        2
+        "injured"
       ],
       "points": 15,
       "playedHome": 2,
@@ -8862,9 +8863,9 @@
       "fitness": [
         null,
         null,
+        null,
         "sanctioned",
-        -1,
-        null
+        -1
       ],
       "points": 23,
       "playedHome": 3,
@@ -8886,8 +8887,8 @@
       "status": "ok",
       "fitness": [
         4,
-        3,
         4,
+        null,
         4,
         3
       ],
@@ -8962,8 +8963,8 @@
       "fitness": [
         "injured",
         4,
+        null,
         4,
-        10,
         10
       ],
       "points": 56,
@@ -8983,12 +8984,12 @@
       "position": 2,
       "value": 950000,
       "priceIncrement": -40000,
-      "status": "injured",
+      "status": "doubt",
       "fitness": [
         "sanctioned",
         1,
+        null,
         4,
-        6,
         6
       ],
       "points": 49,
@@ -9037,9 +9038,9 @@
       "fitness": [
         null,
         null,
-        2,
         null,
-        "doubt"
+        2,
+        null
       ],
       "points": 6,
       "playedHome": 2,
@@ -9062,9 +9063,9 @@
       "fitness": [
         4,
         18,
+        null,
         10,
-        2,
-        5
+        2
       ],
       "points": 47,
       "playedHome": 5,
@@ -9087,9 +9088,9 @@
       "fitness": [
         7,
         12,
+        null,
         4,
-        11,
-        1
+        11
       ],
       "points": 102,
       "playedHome": 8,
@@ -9118,8 +9119,8 @@
       "fitness": [
         2,
         4,
+        null,
         16,
-        1,
         1
       ],
       "points": 78,
@@ -9139,13 +9140,13 @@
       "position": 4,
       "value": 2330000,
       "priceIncrement": -30000,
-      "status": "injured",
+      "status": "doubt",
       "fitness": [
         "injured",
         "injured",
+        "doubt",
         18,
-        3,
-        4
+        3
       ],
       "points": 60,
       "playedHome": 6,
@@ -9193,9 +9194,9 @@
       "fitness": [
         "injured",
         4,
+        null,
         4,
-        14,
-        4
+        14
       ],
       "points": 72,
       "playedHome": 6,
@@ -9219,8 +9220,8 @@
         null,
         null,
         null,
-        "sanctioned",
-        -3
+        null,
+        "sanctioned"
       ],
       "points": 3,
       "playedHome": 3,
@@ -9293,9 +9294,9 @@
       "fitness": [
         8,
         15,
+        null,
         4,
-        2,
-        3
+        2
       ],
       "points": 74,
       "playedHome": 8,
@@ -9317,8 +9318,8 @@
       "status": "ok",
       "fitness": [
         null,
-        null,
         2,
+        null,
         null,
         2
       ],
@@ -9343,9 +9344,9 @@
       "fitness": [
         1,
         1,
+        null,
         4,
-        13,
-        2
+        13
       ],
       "points": 55,
       "playedHome": 7,
@@ -9424,9 +9425,9 @@
       "fitness": [
         0,
         1,
+        null,
         3,
-        4,
-        5
+        4
       ],
       "points": 39,
       "playedHome": 7,
@@ -9480,9 +9481,9 @@
       "fitness": [
         5,
         -1,
+        null,
         -1,
-        4,
-        2
+        4
       ],
       "points": 76,
       "playedHome": 8,
@@ -9511,9 +9512,9 @@
       "fitness": [
         2,
         2,
-        3,
         null,
-        1
+        3,
+        null
       ],
       "points": 42,
       "playedHome": 7,
@@ -9535,10 +9536,10 @@
       "status": "ok",
       "fitness": [
         null,
+        "injured",
         "doubt",
         "doubt",
-        "doubt",
-        null
+        "injured"
       ],
       "points": 0,
       "playedHome": 0,
@@ -9637,7 +9638,7 @@
         5,
         3,
         null,
-        "injured",
+        null,
         "injured"
       ],
       "points": 32,
@@ -9667,9 +9668,9 @@
       "fitness": [
         "injured",
         1,
-        2,
         null,
-        "doubt"
+        2,
+        null
       ],
       "points": 24,
       "playedHome": 3,
@@ -9688,13 +9689,13 @@
       "position": 4,
       "value": 150000,
       "priceIncrement": 0,
-      "status": "doubt",
+      "status": "injured",
       "fitness": [
+        "injured",
         "injured",
         "doubt",
         "doubt",
-        "doubt",
-        "doubt"
+        "injured"
       ],
       "points": 0,
       "playedHome": 0,
@@ -9717,9 +9718,9 @@
       "fitness": [
         null,
         -1,
+        null,
         0,
-        3,
-        4
+        3
       ],
       "points": 24,
       "playedHome": 5,
@@ -9767,8 +9768,8 @@
       "fitness": [
         "injured",
         "injured",
+        "injured",
         5,
-        3,
         3
       ],
       "points": 43,
@@ -9798,9 +9799,9 @@
       "fitness": [
         4,
         9,
+        null,
         2,
-        5,
-        null
+        5
       ],
       "points": 44,
       "playedHome": 5,
@@ -9823,9 +9824,9 @@
       "fitness": [
         7,
         8,
+        null,
         3,
-        7,
-        4
+        7
       ],
       "points": 85,
       "playedHome": 7,
@@ -9879,8 +9880,8 @@
       "fitness": [
         null,
         null,
-        2,
         null,
+        2,
         null
       ],
       "points": 11,
@@ -9965,8 +9966,8 @@
       "status": "ok",
       "fitness": [
         null,
-        null,
         1,
+        null,
         10,
         2
       ],
@@ -9991,7 +9992,7 @@
       "fitness": [
         null,
         "injured",
-        "doubt",
+        null,
         null,
         null
       ],
@@ -10016,8 +10017,8 @@
       "fitness": [
         9,
         4,
+        null,
         2,
-        5,
         5
       ],
       "points": 57,
@@ -10042,8 +10043,8 @@
         3,
         3,
         null,
-        1,
-        null
+        null,
+        1
       ],
       "points": 18,
       "playedHome": 5,
@@ -10064,11 +10065,11 @@
       "priceIncrement": 0,
       "status": "injured",
       "fitness": [
-        "doubt",
         "injured",
         "injured",
-        4,
-        5
+        "injured",
+        "injured",
+        4
       ],
       "points": 31,
       "playedHome": 6,
@@ -10116,9 +10117,9 @@
       "fitness": [
         5,
         16,
+        null,
         6,
-        6,
-        10
+        6
       ],
       "points": 88,
       "playedHome": 8,
@@ -10172,9 +10173,9 @@
       "fitness": [
         1,
         1,
+        null,
         1,
-        3,
-        1
+        3
       ],
       "points": 10,
       "playedHome": 3,
@@ -10222,9 +10223,9 @@
       "fitness": [
         2,
         -1,
+        null,
         3,
-        4,
-        5
+        4
       ],
       "points": 38,
       "playedHome": 7,
@@ -10272,9 +10273,9 @@
       "fitness": [
         2,
         3,
+        null,
         12,
-        3,
-        4
+        3
       ],
       "points": 40,
       "playedHome": 6,
@@ -10298,8 +10299,8 @@
         2,
         4,
         null,
-        3,
-        2
+        null,
+        3
       ],
       "points": 42,
       "playedHome": 7,
@@ -10353,9 +10354,9 @@
       "fitness": [
         6,
         2,
+        null,
         2,
-        2,
-        6
+        2
       ],
       "points": 55,
       "playedHome": 8,
@@ -10378,9 +10379,9 @@
       "fitness": [
         5,
         5,
+        null,
         -4,
-        8,
-        1
+        8
       ],
       "points": 43,
       "playedHome": 6,
@@ -10409,9 +10410,9 @@
       "fitness": [
         null,
         1,
+        null,
         2,
-        7,
-        5
+        7
       ],
       "points": 50,
       "playedHome": 6,
@@ -10433,7 +10434,7 @@
       "status": "ok",
       "fitness": [
         4,
-        8,
+        null,
         null,
         2,
         2
@@ -10459,9 +10460,9 @@
       "fitness": [
         null,
         null,
+        null,
         2,
-        "doubt",
-        4
+        "doubt"
       ],
       "points": 6,
       "playedHome": 3,
@@ -10482,11 +10483,11 @@
       "priceIncrement": -40000,
       "status": "doubt",
       "fitness": [
+        "injured",
         "doubt",
         "doubt",
         3,
-        -1,
-        8
+        -1
       ],
       "points": 62,
       "playedHome": 5,
@@ -10515,9 +10516,9 @@
       "fitness": [
         5,
         12,
+        null,
         "sanctioned",
-        6,
-        null
+        6
       ],
       "points": 47,
       "playedHome": 6,
@@ -10538,11 +10539,11 @@
       "priceIncrement": -80000,
       "status": "ok",
       "fitness": [
-        "doubt",
+        null,
         -1,
+        null,
         4,
-        8,
-        3
+        8
       ],
       "points": 30,
       "playedHome": 6,
@@ -10565,9 +10566,9 @@
       "fitness": [
         2,
         4,
+        null,
         3,
-        0,
-        5
+        0
       ],
       "points": 17,
       "playedHome": 4,
@@ -10615,9 +10616,9 @@
       "fitness": [
         4,
         13,
+        null,
         16,
-        3,
-        2
+        3
       ],
       "points": 94,
       "playedHome": 8,
@@ -10715,9 +10716,9 @@
       "fitness": [
         5,
         3,
+        null,
         2,
-        2,
-        5
+        2
       ],
       "points": 44,
       "playedHome": 6,
@@ -10746,9 +10747,9 @@
       "fitness": [
         2,
         null,
-        1,
         null,
-        2
+        1,
+        null
       ],
       "points": 28,
       "playedHome": 5,
@@ -10777,8 +10778,8 @@
       "fitness": [
         1,
         0,
+        null,
         0,
-        1,
         1
       ],
       "points": 13,
@@ -10827,9 +10828,9 @@
       "fitness": [
         4,
         7,
+        null,
         3,
-        1,
-        3
+        1
       ],
       "points": 59,
       "playedHome": 7,
@@ -10914,9 +10915,9 @@
       "fitness": [
         3,
         2,
+        null,
         0,
-        1,
-        2
+        1
       ],
       "points": 63,
       "playedHome": 8,
@@ -10945,9 +10946,9 @@
       "fitness": [
         "sanctioned",
         0,
+        null,
         8,
-        "doubt",
-        4
+        null
       ],
       "points": 34,
       "playedHome": 6,
@@ -10970,9 +10971,9 @@
       "fitness": [
         2,
         2,
+        null,
         8,
-        4,
-        "doubt"
+        4
       ],
       "points": 41,
       "playedHome": 5,
@@ -10995,9 +10996,9 @@
       "fitness": [
         3,
         4,
+        null,
         4,
-        4,
-        3
+        4
       ],
       "points": 34,
       "playedHome": 6,
@@ -11020,9 +11021,9 @@
       "fitness": [
         null,
         3,
+        null,
         3,
-        3,
-        5
+        3
       ],
       "points": 58,
       "playedHome": 7,
@@ -11051,9 +11052,9 @@
       "fitness": [
         4,
         8,
+        null,
         14,
-        17,
-        2
+        17
       ],
       "points": 97,
       "playedHome": 8,
@@ -11082,9 +11083,9 @@
       "fitness": [
         10,
         4,
+        null,
         4,
-        2,
-        4
+        2
       ],
       "points": 80,
       "playedHome": 8,
@@ -11107,9 +11108,9 @@
       "fitness": [
         2,
         3,
+        null,
         6,
-        2,
-        4
+        2
       ],
       "points": 57,
       "playedHome": 8,
@@ -11213,9 +11214,9 @@
       "fitness": [
         9,
         3,
+        null,
         14,
-        4,
-        "doubt"
+        4
       ],
       "points": 63,
       "playedHome": 6,
@@ -11261,7 +11262,7 @@
       "priceIncrement": 120000,
       "status": "ok",
       "fitness": [
-        "doubt",
+        "injured",
         "injured",
         "injured",
         "injured",
@@ -11288,9 +11289,9 @@
       "fitness": [
         7,
         5,
+        null,
         0,
-        5,
-        10
+        5
       ],
       "points": 37,
       "playedHome": 5,
@@ -11313,9 +11314,9 @@
       "fitness": [
         null,
         2,
-        0,
         null,
-        1
+        0,
+        null
       ],
       "points": 7,
       "playedHome": 4,
@@ -11338,9 +11339,9 @@
       "fitness": [
         10,
         4,
+        null,
         5,
-        3,
-        4
+        3
       ],
       "points": 75,
       "playedHome": 8,
@@ -11363,7 +11364,7 @@
       "fitness": [
         "injured",
         "injured",
-        null,
+        "injured",
         null,
         null
       ],
@@ -11388,9 +11389,9 @@
       "fitness": [
         2,
         16,
+        null,
         0,
-        1,
-        4
+        1
       ],
       "points": 46,
       "playedHome": 8,
@@ -11438,9 +11439,9 @@
       "fitness": [
         7,
         5,
+        null,
         -2,
-        2,
-        9
+        2
       ],
       "points": 49,
       "playedHome": 6,
@@ -11463,9 +11464,9 @@
       "fitness": [
         4,
         6,
+        null,
         1,
-        5,
-        6
+        5
       ],
       "points": 93,
       "playedHome": 8,
@@ -11488,8 +11489,8 @@
       "fitness": [
         null,
         null,
+        null,
         4,
-        "doubt",
         "injured"
       ],
       "points": 20,
@@ -11513,9 +11514,9 @@
       "fitness": [
         2,
         3,
-        2,
         null,
-        5
+        2,
+        null
       ],
       "points": 39,
       "playedHome": 5,
@@ -11538,9 +11539,9 @@
       "fitness": [
         4,
         6,
-        1,
         null,
-        3
+        1,
+        null
       ],
       "points": 24,
       "playedHome": 5,
@@ -11589,8 +11590,8 @@
         0,
         0,
         null,
-        2,
-        0
+        null,
+        2
       ],
       "points": 18,
       "playedHome": 6,
@@ -11613,8 +11614,8 @@
       "fitness": [
         4,
         2,
+        null,
         0,
-        2,
         2
       ],
       "points": 64,
@@ -11639,8 +11640,8 @@
         null,
         null,
         null,
-        -2,
-        null
+        null,
+        -2
       ],
       "points": 14,
       "playedHome": 2,
@@ -11687,7 +11688,7 @@
       "status": "warned",
       "fitness": [
         null,
-        "doubt",
+        "injured",
         "injured",
         2,
         7
@@ -11712,8 +11713,8 @@
       "status": "ok",
       "fitness": [
         0,
-        0,
         3,
+        null,
         3,
         0
       ],
@@ -11763,9 +11764,9 @@
       "fitness": [
         2,
         null,
+        null,
         1,
-        3,
-        5
+        3
       ],
       "points": 30,
       "playedHome": 5,
@@ -11790,7 +11791,7 @@
         "injured",
         "injured",
         "injured",
-        3
+        "injured"
       ],
       "points": 38,
       "playedHome": 6,
@@ -11863,8 +11864,8 @@
       "fitness": [
         2,
         2,
-        2,
         null,
+        2,
         null
       ],
       "points": 29,
@@ -11889,8 +11890,8 @@
         null,
         null,
         null,
-        3,
-        0
+        null,
+        3
       ],
       "points": 3,
       "playedHome": 1,
@@ -11913,9 +11914,9 @@
       "fitness": [
         -6,
         -6,
+        null,
         8,
-        0,
-        4
+        0
       ],
       "points": 48,
       "playedHome": 8,
@@ -12040,7 +12041,7 @@
         null,
         null,
         null,
-        2
+        null
       ],
       "points": 12,
       "playedHome": 3,
@@ -12140,7 +12141,7 @@
         null,
         null,
         null,
-        4
+        null
       ],
       "points": 14,
       "playedHome": 1,
@@ -12165,7 +12166,7 @@
         "injured",
         "injured",
         "injured",
-        null
+        "injured"
       ],
       "points": 26,
       "playedHome": 5,
@@ -12213,9 +12214,9 @@
       "fitness": [
         3,
         3,
+        null,
         5,
-        1,
-        3
+        1
       ],
       "points": 44,
       "playedHome": 7,
@@ -12239,8 +12240,8 @@
         4,
         null,
         null,
-        0,
-        null
+        null,
+        0
       ],
       "points": 10,
       "playedHome": 3,
@@ -12263,9 +12264,9 @@
       "fitness": [
         6,
         3,
-        2,
         null,
-        "doubt"
+        2,
+        null
       ],
       "points": 39,
       "playedHome": 4,
@@ -12338,9 +12339,9 @@
       "fitness": [
         null,
         2,
+        null,
         3,
-        4,
-        7
+        4
       ],
       "points": 51,
       "playedHome": 6,
@@ -12363,9 +12364,9 @@
       "fitness": [
         3,
         1,
+        null,
         4,
-        2,
-        8
+        2
       ],
       "points": 56,
       "playedHome": 8,
@@ -12386,11 +12387,11 @@
       "priceIncrement": -20000,
       "status": "doubt",
       "fitness": [
-        "doubt",
+        "injured",
         -4,
+        null,
         7,
-        6,
-        "doubt"
+        6
       ],
       "points": 9,
       "playedHome": 1,
@@ -12413,9 +12414,9 @@
       "fitness": [
         -5,
         1,
+        null,
         2,
-        5,
-        "doubt"
+        5
       ],
       "points": 44,
       "playedHome": 7,
@@ -12438,9 +12439,9 @@
       "fitness": [
         0,
         2,
+        null,
         1,
-        3,
-        5
+        3
       ],
       "points": 51,
       "playedHome": 8,
@@ -12463,9 +12464,9 @@
       "fitness": [
         2,
         -2,
+        null,
         -1,
-        3,
-        null
+        3
       ],
       "points": 34,
       "playedHome": 7,
@@ -12488,9 +12489,9 @@
       "fitness": [
         4,
         4,
+        null,
         1,
-        3,
-        6
+        3
       ],
       "points": 40,
       "playedHome": 8,
@@ -12515,7 +12516,7 @@
         null,
         null,
         null,
-        "discarded"
+        null
       ],
       "points": 8,
       "playedHome": 2,
@@ -12538,8 +12539,8 @@
       "fitness": [
         null,
         null,
-        1,
         null,
+        1,
         null
       ],
       "points": 1,
@@ -12563,9 +12564,9 @@
       "fitness": [
         3,
         null,
+        null,
         2,
-        3,
-        2
+        3
       ],
       "points": 33,
       "playedHome": 7,
@@ -12587,8 +12588,8 @@
       "status": "ok",
       "fitness": [
         "sanctioned",
-        15,
         5,
+        null,
         5,
         2
       ],
@@ -12711,11 +12712,11 @@
       "priceIncrement": -70000,
       "status": "injured",
       "fitness": [
-        "injured",
+        null,
         0,
+        null,
         5,
-        -1,
-        3
+        -1
       ],
       "points": 38,
       "playedHome": 7,
@@ -12740,7 +12741,7 @@
         "sanctioned",
         null,
         null,
-        3
+        null
       ],
       "points": 21,
       "playedHome": 5,
@@ -12763,9 +12764,9 @@
       "fitness": [
         0,
         null,
-        4,
         null,
-        9
+        4,
+        null
       ],
       "points": 39,
       "playedHome": 3,
@@ -12839,8 +12840,8 @@
         null,
         2,
         null,
-        1,
-        2
+        null,
+        1
       ],
       "points": 36,
       "playedHome": 8,
@@ -12864,7 +12865,7 @@
         0,
         "injured",
         "injured",
-        "doubt",
+        "injured",
         null
       ],
       "points": 8,
@@ -12887,8 +12888,8 @@
       "status": "ok",
       "fitness": [
         7,
-        3,
         2,
+        null,
         3,
         3
       ],
@@ -12940,7 +12941,7 @@
         5,
         null,
         null,
-        0
+        null
       ],
       "points": 38,
       "playedHome": 4,
@@ -12965,7 +12966,7 @@
         4,
         null,
         null,
-        "injured"
+        null
       ],
       "points": 11,
       "playedHome": 2,
@@ -13040,7 +13041,7 @@
         null,
         null,
         null,
-        -1
+        null
       ],
       "points": 23,
       "playedHome": 5,
@@ -13063,9 +13064,9 @@
       "fitness": [
         1,
         5,
+        null,
         5,
-        1,
-        3
+        1
       ],
       "points": 21,
       "playedHome": 4,
@@ -13090,7 +13091,7 @@
         "injured",
         "injured",
         "injured",
-        1
+        "injured"
       ],
       "points": 37,
       "playedHome": 6,
@@ -13114,7 +13115,7 @@
         null,
         null,
         null,
-        "injured",
+        null,
         "injured"
       ],
       "points": 0,
@@ -13165,7 +13166,7 @@
         null,
         null,
         null,
-        "sanctioned"
+        null
       ],
       "points": 24,
       "playedHome": 4,
@@ -13213,9 +13214,9 @@
       "fitness": [
         5,
         0,
+        null,
         4,
-        8,
-        5
+        8
       ],
       "points": 39,
       "playedHome": 5,
@@ -13237,10 +13238,10 @@
       "status": "ok",
       "fitness": [
         null,
-        "doubt",
         null,
-        0,
-        null
+        null,
+        null,
+        0
       ],
       "points": 6,
       "playedHome": 3,
@@ -13262,9 +13263,9 @@
       "status": "doubt",
       "fitness": [
         "doubt",
+        "injured",
         "doubt",
-        "doubt",
-        "doubt",
+        "injured",
         "injured"
       ],
       "points": 21,
@@ -13289,8 +13290,8 @@
         "injured",
         "injured",
         null,
-        3,
-        null
+        null,
+        3
       ],
       "points": 24,
       "playedHome": 3,
@@ -13314,7 +13315,7 @@
         "injured",
         4,
         null,
-        3,
+        null,
         3
       ],
       "points": 23,
@@ -13338,9 +13339,9 @@
       "fitness": [
         5,
         6,
+        null,
         3,
-        2,
-        7
+        2
       ],
       "points": 64,
       "playedHome": 6,
@@ -13389,8 +13390,8 @@
         null,
         null,
         null,
-        2,
-        null
+        null,
+        2
       ],
       "points": 20,
       "playedHome": 5,
@@ -13463,9 +13464,9 @@
       "fitness": [
         1,
         3,
+        null,
         0,
-        0,
-        1
+        0
       ],
       "points": 19,
       "playedHome": 8,
@@ -13488,7 +13489,7 @@
       "fitness": [
         1,
         0,
-        3,
+        null,
         3,
         3
       ],
@@ -13537,8 +13538,8 @@
       "status": "ok",
       "fitness": [
         1,
-        3,
         1,
+        null,
         3,
         0
       ],
@@ -13588,9 +13589,9 @@
       "fitness": [
         10,
         -2,
+        "doubt",
         9,
-        18,
-        11
+        18
       ],
       "points": 121,
       "playedHome": 8,
@@ -13638,9 +13639,9 @@
       "fitness": [
         3,
         2,
+        null,
         2,
-        0,
-        1
+        0
       ],
       "points": 38,
       "playedHome": 7,
@@ -13688,9 +13689,9 @@
       "fitness": [
         1,
         9,
+        null,
         1,
-        3,
-        1
+        3
       ],
       "points": 40,
       "playedHome": 7,
@@ -13715,7 +13716,7 @@
         null,
         null,
         null,
-        5
+        null
       ],
       "points": 37,
       "playedHome": 4,
@@ -13734,7 +13735,7 @@
       "position": 1,
       "value": 200000,
       "priceIncrement": 0,
-      "status": "doubt",
+      "status": "ok",
       "fitness": [
         "doubt",
         null,
@@ -13764,8 +13765,8 @@
         "injured",
         "injured",
         "injured",
-        null,
-        3
+        "injured",
+        null
       ],
       "points": 27,
       "playedHome": 5,
@@ -13789,8 +13790,8 @@
         2,
         4,
         null,
-        2,
-        3
+        null,
+        2
       ],
       "points": 30,
       "playedHome": 3,
@@ -13813,9 +13814,9 @@
       "fitness": [
         3,
         2,
+        null,
         2,
-        2,
-        8
+        2
       ],
       "points": 42,
       "playedHome": 7,
@@ -13837,7 +13838,7 @@
       "status": "ok",
       "fitness": [
         null,
-        5,
+        null,
         null,
         4,
         null
@@ -13862,8 +13863,8 @@
       "status": "ok",
       "fitness": [
         3,
-        4,
         5,
+        null,
         4,
         4
       ],
@@ -13938,9 +13939,9 @@
       "fitness": [
         0,
         5,
+        null,
         6,
-        9,
-        7
+        9
       ],
       "points": 45,
       "playedHome": 6,
@@ -13988,9 +13989,9 @@
       "fitness": [
         3,
         2,
+        null,
         4,
-        3,
-        4
+        3
       ],
       "points": 40,
       "playedHome": 6,
@@ -14013,9 +14014,9 @@
       "fitness": [
         2,
         1,
+        null,
         11,
-        3,
-        10
+        3
       ],
       "points": 65,
       "playedHome": 6,
@@ -14063,9 +14064,9 @@
       "fitness": [
         4,
         4,
+        null,
         -1,
-        2,
-        0
+        2
       ],
       "points": 32,
       "playedHome": 5,
@@ -14087,8 +14088,8 @@
       "status": "ok",
       "fitness": [
         1,
-        4,
-        "doubt",
+        null,
+        null,
         null,
         5
       ],
@@ -14113,9 +14114,9 @@
       "fitness": [
         5,
         -1,
+        null,
         0,
-        16,
-        5
+        16
       ],
       "points": 59,
       "playedHome": 7,
@@ -14136,11 +14137,11 @@
       "priceIncrement": -20000,
       "status": "injured",
       "fitness": [
-        "injured",
+        "doubt",
         0,
-        2,
         null,
-        6
+        2,
+        null
       ],
       "points": 29,
       "playedHome": 5,
@@ -14163,9 +14164,9 @@
       "fitness": [
         23,
         2,
+        "doubt",
         "injured",
-        2,
-        null
+        2
       ],
       "points": 44,
       "playedHome": 6,
@@ -14188,8 +14189,8 @@
       "fitness": [
         2,
         9,
-        12,
         null,
+        12,
         null
       ],
       "points": 30,
@@ -14213,9 +14214,9 @@
       "fitness": [
         3,
         12,
+        null,
         11,
-        3,
-        2
+        3
       ],
       "points": 79,
       "playedHome": 6,
@@ -14262,8 +14263,8 @@
       "status": "ok",
       "fitness": [
         7,
-        -4,
         5,
+        null,
         11,
         5
       ],
@@ -14339,8 +14340,8 @@
         null,
         null,
         null,
-        3,
-        null
+        null,
+        3
       ],
       "points": 6,
       "playedHome": 2,
@@ -14363,8 +14364,8 @@
       "fitness": [
         4,
         5,
+        null,
         3,
-        5,
         5
       ],
       "points": 27,
@@ -14388,7 +14389,9 @@
       "fitness": [
         0,
         4,
-        3
+        null,
+        3,
+        null
       ],
       "points": 7,
       "playedHome": 1,
@@ -14409,7 +14412,11 @@
       "priceIncrement": 0,
       "status": "ok",
       "fitness": [
-        1
+        1,
+        null,
+        null,
+        null,
+        null
       ],
       "points": 1,
       "playedHome": 1,
@@ -14430,7 +14437,11 @@
       "priceIncrement": -20000,
       "status": "ok",
       "fitness": [
-        0
+        0,
+        null,
+        null,
+        null,
+        null
       ],
       "points": 0,
       "playedHome": 1,
@@ -14451,7 +14462,11 @@
       "priceIncrement": 0,
       "status": "ok",
       "fitness": [
-        -4
+        -4,
+        null,
+        null,
+        null,
+        null
       ],
       "points": -4,
       "playedHome": 1,
@@ -14539,22 +14554,15 @@
       "id": 429,
       "price": 15515670,
       "until": 1797461456,
-      "seller": null,
+      "seller": "Pedro",
       "clause": 30580000
     },
     {
       "id": 12494,
       "price": 6885000,
       "until": 1797461471,
-      "seller": null,
+      "seller": "Pedro",
       "clause": 16080000
-    },
-    {
-      "id": 10276,
-      "price": 5600000,
-      "until": 1797403169,
-      "seller": "Victor Ramos",
-      "clause": 11200000
     }
   ]
 }
