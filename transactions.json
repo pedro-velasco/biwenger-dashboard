@@ -12,7 +12,7 @@
       "Victor Ramos",
       "Victor Sanchez"
     ],
-    "last_updated": "2026-12-20T08:54:06.844Z",
+    "last_updated": "2026-12-21T06:33:10.517Z",
     "notes": [
       "Clausula con seller explícito genera dos registros: comprador (−) y vendedor (+).",
       "Prima = bonus de jornada (ingreso). En jornadas aplazadas Biwenger publica la prima acumulada; se registra solo la diferencia con lo ya cobrado en partes anteriores.",
@@ -20,9 +20,69 @@
       "Ajuste = bonus manual del administrador (+ o −).",
       "Importes en euros (enteros, sin puntos ni símbolo €)."
     ],
-    "last_fetched": "2026-12-20"
+    "last_fetched": "2026-12-21"
   },
   "transactions": [
+    {
+      "date": "2026-12-21",
+      "type": "Venta",
+      "player": "Yusi",
+      "amount": 469500,
+      "participant": "Cristian",
+      "balance_effect": "+",
+      "note": "Vendido a ?"
+    },
+    {
+      "date": "2026-12-21",
+      "type": "Venta",
+      "player": "Copete",
+      "amount": 3115200,
+      "participant": "Pedro",
+      "balance_effect": "+",
+      "note": "Vendido a ?"
+    },
+    {
+      "date": "2026-12-21",
+      "type": "Venta",
+      "player": "Pepelu",
+      "amount": 3910400,
+      "participant": "Pedro",
+      "balance_effect": "+",
+      "note": "Vendido a ?"
+    },
+    {
+      "date": "2026-12-21",
+      "type": "Venta",
+      "player": "Thiago Fernández",
+      "amount": 1278000,
+      "participant": "Pedro",
+      "balance_effect": "+",
+      "note": "Vendido a ?"
+    },
+    {
+      "date": "2026-12-21",
+      "type": "Compra",
+      "player": "Guridi",
+      "amount": 1011000,
+      "participant": "Cristian",
+      "balance_effect": "-"
+    },
+    {
+      "date": "2026-12-21",
+      "type": "Compra",
+      "player": "Andrés Martín",
+      "amount": 1221000,
+      "participant": "Victor Ramos",
+      "balance_effect": "-"
+    },
+    {
+      "date": "2026-12-21",
+      "type": "Compra",
+      "player": "Pedri",
+      "amount": 16512000,
+      "participant": "Victor Ramos",
+      "balance_effect": "-"
+    },
     {
       "date": "2026-12-20",
       "type": "Venta",
