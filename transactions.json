@@ -12,7 +12,7 @@
       "Victor Ramos",
       "Victor Sanchez"
     ],
-    "last_updated": "2026-12-22T06:37:45.374Z",
+    "last_updated": "2026-12-22T17:51:46.205Z",
     "notes": [
       "Clausula con seller explícito genera dos registros: comprador (−) y vendedor (+).",
       "Prima = bonus de jornada (ingreso). En jornadas aplazadas Biwenger publica la prima acumulada; se registra solo la diferencia con lo ya cobrado en partes anteriores.",
@@ -23,6 +23,125 @@
     "last_fetched": "2026-12-22"
   },
   "transactions": [
+    {
+      "date": "2026-12-22",
+      "type": "Salario",
+      "player": null,
+      "amount": 600400,
+      "participant": "Jordi",
+      "balance_effect": "-"
+    },
+    {
+      "date": "2026-12-22",
+      "type": "Salario",
+      "player": null,
+      "amount": 784900,
+      "participant": "carlos Heredia",
+      "balance_effect": "-"
+    },
+    {
+      "date": "2026-12-22",
+      "type": "Salario",
+      "player": null,
+      "amount": 806300,
+      "participant": "Pedro",
+      "balance_effect": "-"
+    },
+    {
+      "date": "2026-12-22",
+      "type": "Salario",
+      "player": null,
+      "amount": 844500,
+      "participant": "Victor Sanchez",
+      "balance_effect": "-"
+    },
+    {
+      "date": "2026-12-22",
+      "type": "Salario",
+      "player": null,
+      "amount": 894900,
+      "participant": "Cristian",
+      "balance_effect": "-"
+    },
+    {
+      "date": "2026-12-22",
+      "type": "Salario",
+      "player": null,
+      "amount": 1043500,
+      "participant": "Victor Ramos",
+      "balance_effect": "-"
+    },
+    {
+      "date": "2026-12-22",
+      "type": "Salario",
+      "player": null,
+      "amount": 1229100,
+      "participant": "Víctor Peña",
+      "balance_effect": "-"
+    },
+    {
+      "date": "2026-12-22",
+      "type": "Prima",
+      "player": null,
+      "amount": 1600000,
+      "participant": "Cristian",
+      "balance_effect": "+",
+      "note": "Jornada 17"
+    },
+    {
+      "date": "2026-12-22",
+      "type": "Prima",
+      "player": null,
+      "amount": 1400000,
+      "participant": "Victor Sanchez",
+      "balance_effect": "+",
+      "note": "Jornada 17"
+    },
+    {
+      "date": "2026-12-22",
+      "type": "Prima",
+      "player": null,
+      "amount": 1250000,
+      "participant": "carlos Heredia",
+      "balance_effect": "+",
+      "note": "Jornada 17"
+    },
+    {
+      "date": "2026-12-22",
+      "type": "Prima",
+      "player": null,
+      "amount": 1250000,
+      "participant": "Jordi",
+      "balance_effect": "+",
+      "note": "Jornada 17"
+    },
+    {
+      "date": "2026-12-22",
+      "type": "Prima",
+      "player": null,
+      "amount": 1050000,
+      "participant": "Pedro",
+      "balance_effect": "+",
+      "note": "Jornada 17"
+    },
+    {
+      "date": "2026-12-22",
+      "type": "Prima",
+      "player": null,
+      "amount": 900000,
+      "participant": "Victor Ramos",
+      "balance_effect": "+",
+      "note": "Jornada 17"
+    },
+    {
+      "date": "2026-12-22",
+      "type": "Prima",
+      "player": null,
+      "amount": 850000,
+      "participant": "Víctor Peña",
+      "balance_effect": "+",
+      "note": "Jornada 17"
+    },
     {
       "date": "2026-12-22",
       "type": "Venta",

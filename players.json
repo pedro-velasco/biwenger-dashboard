@@ -1,6 +1,6 @@
 {
-  "fetched": "2026-12-22T06:37:45.342Z",
-  "rounds_remaining": 21,
+  "fetched": "2026-12-22T17:51:45.945Z",
+  "rounds_remaining": 20,
   "players": [
     {
       "id": 11,
@@ -987,7 +987,7 @@
       "position": 4,
       "value": 4960000,
       "priceIncrement": -170000,
-      "status": "ok",
+      "status": "sanctioned",
       "fitness": [
         -4,
         1,
@@ -1068,7 +1068,7 @@
       "position": 3,
       "value": 2050000,
       "priceIncrement": -20000,
-      "status": "injured",
+      "status": "doubt",
       "fitness": [
         "injured",
         "injured",
@@ -1093,7 +1093,7 @@
       "position": 3,
       "value": 3240000,
       "priceIncrement": 40000,
-      "status": "ok",
+      "status": "doubt",
       "fitness": [
         -1,
         10,
@@ -1342,7 +1342,7 @@
       "position": 3,
       "value": 5470000,
       "priceIncrement": -100000,
-      "status": "injured",
+      "status": "doubt",
       "fitness": [
         "injured",
         "injured",
@@ -1748,7 +1748,7 @@
       "position": 2,
       "value": 440000,
       "priceIncrement": -10000,
-      "status": "injured",
+      "status": "doubt",
       "fitness": [
         "injured",
         null,
@@ -3113,7 +3113,7 @@
       "position": 2,
       "value": 180000,
       "priceIncrement": 0,
-      "status": "ok",
+      "status": "warned",
       "fitness": [
         6,
         null,
@@ -4734,11 +4734,7 @@
       "priceIncrement": -10000,
       "status": "ok",
       "fitness": [
-        0,
-        null,
-        null,
-        null,
-        null
+        0
       ],
       "points": 0,
       "playedHome": 0,
@@ -4782,7 +4778,7 @@
       "position": 5,
       "value": 210000,
       "priceIncrement": 0,
-      "status": "unknown",
+      "status": "ok",
       "fitness": [],
       "points": 0,
       "playedHome": 0,
@@ -5050,7 +5046,7 @@
       "position": 3,
       "value": 150000,
       "priceIncrement": 0,
-      "status": "ok",
+      "status": "injured",
       "fitness": [
         3,
         2,
@@ -9384,7 +9380,7 @@
       "position": 4,
       "value": 4720000,
       "priceIncrement": -50000,
-      "status": "injured",
+      "status": "doubt",
       "fitness": [
         "injured",
         "injured",
@@ -10450,7 +10446,7 @@
       "position": 2,
       "value": 550000,
       "priceIncrement": -10000,
-      "status": "injured",
+      "status": "ok",
       "fitness": [
         "injured",
         null,
@@ -12790,7 +12786,7 @@
       "position": 3,
       "value": 2410000,
       "priceIncrement": 110000,
-      "status": "ok",
+      "status": "doubt",
       "fitness": [
         4,
         "sanctioned",
@@ -14775,31 +14771,31 @@
     },
     {
       "id": 897,
-      "price": 7820000,
-      "until": 1798070010,
+      "price": 7946250,
+      "until": 1798094928,
       "seller": "Víctor Peña",
       "clause": 15740000
     },
     {
-      "id": 34557,
-      "price": 11250000,
-      "until": 1798057951,
+      "id": 25769,
+      "price": 14870000,
+      "until": 1798128642,
+      "seller": "Víctor Peña",
+      "clause": 29740000
+    },
+    {
+      "id": 43263,
+      "price": 4720000,
+      "until": 1798097248,
       "seller": "Cristian",
-      "clause": 22260000
+      "clause": 9798000
     },
     {
-      "id": 27996,
-      "price": 2250000,
-      "until": 1798062820,
+      "id": 39792,
+      "price": 2480000,
+      "until": 1798097303,
       "seller": "Victor Ramos",
-      "clause": 4480000
-    },
-    {
-      "id": 35408,
-      "price": 1500000,
-      "until": 1798008599,
-      "seller": "Victor Ramos",
-      "clause": 1852000
+      "clause": 5482000
     }
   ]
 }
