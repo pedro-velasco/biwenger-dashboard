@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-24T07:08:25.542Z",
+  "fetched": "2026-12-25T13:26:04.282Z",
   "rounds_remaining": 20,
   "players": [
     {
@@ -7,8 +7,8 @@
       "name": "David Soria",
       "team": "Getafe",
       "position": 1,
-      "value": 4440000,
-      "priceIncrement": 30000,
+      "value": 4460000,
+      "priceIncrement": 20000,
       "status": "ok",
       "fitness": [
         10,
@@ -32,7 +32,7 @@
       "name": "Eric García",
       "team": "Barcelona",
       "position": 2,
-      "value": 7040000,
+      "value": 7100000,
       "priceIncrement": 60000,
       "status": "ok",
       "fitness": [
@@ -57,8 +57,8 @@
       "name": "Álvaro García",
       "team": "Rayo Vallecano",
       "position": 4,
-      "value": 3540000,
-      "priceIncrement": 10000,
+      "value": 3560000,
+      "priceIncrement": 20000,
       "status": "ok",
       "fitness": [
         5,
@@ -74,7 +74,7 @@
       "pointsAway": 26,
       "pointsLastSeason": 131,
       "owner": "carlos Heredia",
-      "clause": 7080000,
+      "clause": 7120000,
       "history": [
         {
           "season": "2026",
@@ -89,7 +89,7 @@
       "team": "Getafe",
       "position": 4,
       "value": 260000,
-      "priceIncrement": -10000,
+      "priceIncrement": 0,
       "status": "ok",
       "fitness": [
         null,
@@ -113,7 +113,7 @@
       "name": "Brahim",
       "team": "Real Madrid",
       "position": 4,
-      "value": 560000,
+      "value": 550000,
       "priceIncrement": -10000,
       "status": "ok",
       "fitness": [
@@ -138,8 +138,8 @@
       "name": "Guido Rodríguez",
       "team": "Valencia",
       "position": 3,
-      "value": 2720000,
-      "priceIncrement": -40000,
+      "value": 2690000,
+      "priceIncrement": -30000,
       "status": "ok",
       "fitness": [
         3,
@@ -163,8 +163,8 @@
       "name": "Rodri",
       "team": "Barcelona",
       "position": 3,
-      "value": 16440000,
-      "priceIncrement": 160000,
+      "value": 16590000,
+      "priceIncrement": 150000,
       "status": "ok",
       "fitness": [
         15,
@@ -180,7 +180,7 @@
       "pointsAway": 56,
       "pointsLastSeason": null,
       "owner": "Pedro",
-      "clause": 32880000,
+      "clause": 33180000,
       "history": []
     },
     {
@@ -239,7 +239,7 @@
       "team": "Getafe",
       "position": 2,
       "value": 270000,
-      "priceIncrement": -10000,
+      "priceIncrement": 0,
       "status": "doubt",
       "fitness": [
         "doubt",
@@ -263,7 +263,7 @@
       "name": "Berenguer",
       "team": "Athletic",
       "position": 4,
-      "value": 7910000,
+      "value": 7940000,
       "priceIncrement": 30000,
       "status": "ok",
       "fitness": [
@@ -280,7 +280,7 @@
       "pointsAway": 64,
       "pointsLastSeason": 98,
       "owner": "Víctor Peña",
-      "clause": 15820000,
+      "clause": 15880000,
       "history": [
         {
           "season": "2026",
@@ -294,8 +294,8 @@
       "name": "Sergio Canales",
       "team": "Racing",
       "position": 3,
-      "value": 4900000,
-      "priceIncrement": 30000,
+      "value": 4920000,
+      "priceIncrement": 20000,
       "status": "ok",
       "fitness": [
         3,
@@ -319,8 +319,8 @@
       "name": "Yuri",
       "team": "Athletic",
       "position": 2,
-      "value": 2770000,
-      "priceIncrement": 30000,
+      "value": 2810000,
+      "priceIncrement": 40000,
       "status": "ok",
       "fitness": [
         5,
@@ -350,7 +350,7 @@
       "name": "Koke",
       "team": "Atlético",
       "position": 3,
-      "value": 4720000,
+      "value": 4740000,
       "priceIncrement": 20000,
       "status": "ok",
       "fitness": [
@@ -375,8 +375,8 @@
       "name": "Bartra",
       "team": "Betis",
       "position": 2,
-      "value": 5950000,
-      "priceIncrement": 20000,
+      "value": 5960000,
+      "priceIncrement": 10000,
       "status": "ok",
       "fitness": [
         4,
@@ -392,7 +392,7 @@
       "pointsAway": 48,
       "pointsLastSeason": 119,
       "owner": "Victor Sanchez",
-      "clause": 11900000,
+      "clause": 11920000,
       "history": [
         {
           "season": "2026",
@@ -406,8 +406,8 @@
       "name": "Isco",
       "team": "Betis",
       "position": 3,
-      "value": 15570000,
-      "priceIncrement": 90000,
+      "value": 15630000,
+      "priceIncrement": 60000,
       "status": "ok",
       "fitness": [
         2,
@@ -423,7 +423,7 @@
       "pointsAway": 52,
       "pointsLastSeason": 34,
       "owner": "Cristian",
-      "clause": 31140000,
+      "clause": 31260000,
       "history": [
         {
           "season": "2026",
@@ -437,8 +437,8 @@
       "name": "Moi Gómez",
       "team": "Osasuna",
       "position": 3,
-      "value": 2480000,
-      "priceIncrement": -10000,
+      "value": 2460000,
+      "priceIncrement": -20000,
       "status": "ok",
       "fitness": [
         3,
@@ -462,7 +462,7 @@
       "name": "Iago Aspas",
       "team": "Celta",
       "position": 4,
-      "value": 870000,
+      "value": 860000,
       "priceIncrement": -10000,
       "status": "doubt",
       "fitness": [
@@ -487,7 +487,7 @@
       "name": "Jonny",
       "team": "Alavés",
       "position": 2,
-      "value": 1310000,
+      "value": 1320000,
       "priceIncrement": 10000,
       "status": "ok",
       "fitness": [
@@ -512,8 +512,8 @@
       "name": "Rubén García",
       "team": "Osasuna",
       "position": 4,
-      "value": 2580000,
-      "priceIncrement": -20000,
+      "value": 2550000,
+      "priceIncrement": -30000,
       "status": "ok",
       "fitness": [
         3,
@@ -537,7 +537,7 @@
       "name": "Antonio Blanco",
       "team": "Alavés",
       "position": 3,
-      "value": 2570000,
+      "value": 2560000,
       "priceIncrement": -10000,
       "status": "ok",
       "fitness": [
@@ -568,9 +568,9 @@
       "name": "Laporte",
       "team": "Athletic",
       "position": 2,
-      "value": 4610000,
-      "priceIncrement": 60000,
-      "status": "ok",
+      "value": 4650000,
+      "priceIncrement": 40000,
+      "status": "doubt",
       "fitness": [
         4,
         3,
@@ -585,7 +585,7 @@
       "pointsAway": 35,
       "pointsLastSeason": 104,
       "owner": "Jordi",
-      "clause": 9220000,
+      "clause": 9300000,
       "history": [
         {
           "season": "2026",
@@ -599,8 +599,8 @@
       "name": "Giménez",
       "team": "Deportivo",
       "position": 2,
-      "value": 2770000,
-      "priceIncrement": 50000,
+      "value": 2830000,
+      "priceIncrement": 60000,
       "status": "ok",
       "fitness": [
         "sanctioned",
@@ -624,8 +624,8 @@
       "name": "Diego Llorente",
       "team": "Betis",
       "position": 2,
-      "value": 750000,
-      "priceIncrement": -40000,
+      "value": 730000,
+      "priceIncrement": -20000,
       "status": "ok",
       "fitness": [
         null,
@@ -674,7 +674,7 @@
       "name": "Manu Sánchez",
       "team": "Levante",
       "position": 2,
-      "value": 540000,
+      "value": 530000,
       "priceIncrement": -10000,
       "status": "injured",
       "fitness": [
@@ -699,7 +699,7 @@
       "name": "Camavinga",
       "team": "Real Madrid",
       "position": 3,
-      "value": 4650000,
+      "value": 4720000,
       "priceIncrement": 70000,
       "status": "warned",
       "fitness": [
@@ -716,7 +716,7 @@
       "pointsAway": 53,
       "pointsLastSeason": 143,
       "owner": "Victor Sanchez",
-      "clause": 9300000,
+      "clause": 9440000,
       "history": [
         {
           "season": "2026",
@@ -730,8 +730,8 @@
       "name": "Chust",
       "team": "Elche",
       "position": 2,
-      "value": 4570000,
-      "priceIncrement": 20000,
+      "value": 4600000,
+      "priceIncrement": 30000,
       "status": "ok",
       "fitness": [
         3,
@@ -747,7 +747,7 @@
       "pointsAway": 43,
       "pointsLastSeason": 132,
       "owner": "Victor Ramos",
-      "clause": 9140000,
+      "clause": 9200000,
       "history": [
         {
           "season": "2026",
@@ -786,7 +786,7 @@
       "name": "Gayà",
       "team": "Valencia",
       "position": 2,
-      "value": 1490000,
+      "value": 1480000,
       "priceIncrement": -10000,
       "status": "ok",
       "fitness": [
@@ -836,8 +836,8 @@
       "name": "Denis Suárez",
       "team": "Alavés",
       "position": 3,
-      "value": 1240000,
-      "priceIncrement": 0,
+      "value": 1250000,
+      "priceIncrement": 10000,
       "status": "ok",
       "fitness": [
         5,
@@ -867,8 +867,8 @@
       "name": "Oblak",
       "team": "Atlético",
       "position": 1,
-      "value": 3860000,
-      "priceIncrement": 0,
+      "value": 3850000,
+      "priceIncrement": -10000,
       "status": "ok",
       "fitness": [
         8,
@@ -884,7 +884,7 @@
       "pointsAway": 43,
       "pointsLastSeason": 148,
       "owner": "Jordi",
-      "clause": 7720000,
+      "clause": 7700000,
       "history": [
         {
           "season": "2026",
@@ -898,8 +898,8 @@
       "name": "Gerard Moreno",
       "team": "Villarreal",
       "position": 4,
-      "value": 2680000,
-      "priceIncrement": -20000,
+      "value": 2650000,
+      "priceIncrement": -30000,
       "status": "ok",
       "fitness": [
         3,
@@ -929,8 +929,8 @@
       "name": "Cancelo",
       "team": "Barcelona",
       "position": 2,
-      "value": 4280000,
-      "priceIncrement": 50000,
+      "value": 4320000,
+      "priceIncrement": 40000,
       "status": "ok",
       "fitness": [
         13,
@@ -954,7 +954,7 @@
       "name": "Unai López",
       "team": "Rayo Vallecano",
       "position": 3,
-      "value": 3280000,
+      "value": 3300000,
       "priceIncrement": 20000,
       "status": "ok",
       "fitness": [
@@ -971,7 +971,7 @@
       "pointsAway": 33,
       "pointsLastSeason": 105,
       "owner": "Victor Ramos",
-      "clause": 6841000,
+      "clause": 6881000,
       "history": [
         {
           "season": "2026",
@@ -985,8 +985,8 @@
       "name": "Iñaki Williams",
       "team": "Athletic",
       "position": 4,
-      "value": 4440000,
-      "priceIncrement": -240000,
+      "value": 4330000,
+      "priceIncrement": -110000,
       "status": "sanctioned",
       "fitness": [
         -4,
@@ -1001,8 +1001,8 @@
       "pointsHome": 27,
       "pointsAway": 29,
       "pointsLastSeason": 95,
-      "owner": "Victor Sanchez",
-      "clause": 8880000,
+      "owner": null,
+      "clause": null,
       "history": [
         {
           "season": "2026",
@@ -1016,8 +1016,8 @@
       "name": "Ayoze",
       "team": "Villarreal",
       "position": 4,
-      "value": 3110000,
-      "priceIncrement": -60000,
+      "value": 3070000,
+      "priceIncrement": -40000,
       "status": "ok",
       "fitness": [
         1,
@@ -1041,8 +1041,8 @@
       "name": "Borja Iglesias",
       "team": "Celta",
       "position": 4,
-      "value": 1490000,
-      "priceIncrement": -20000,
+      "value": 1480000,
+      "priceIncrement": -10000,
       "status": "doubt",
       "fitness": [
         "doubt",
@@ -1066,8 +1066,8 @@
       "name": "Ceballos",
       "team": "Betis",
       "position": 3,
-      "value": 2010000,
-      "priceIncrement": -20000,
+      "value": 2000000,
+      "priceIncrement": -10000,
       "status": "doubt",
       "fitness": [
         "injured",
@@ -1091,8 +1091,8 @@
       "name": "De Galarreta",
       "team": "Athletic",
       "position": 3,
-      "value": 2930000,
-      "priceIncrement": -230000,
+      "value": 2720000,
+      "priceIncrement": -210000,
       "status": "injured",
       "fitness": [
         -1,
@@ -1172,8 +1172,8 @@
       "name": "Ryan",
       "team": "Levante",
       "position": 1,
-      "value": 2430000,
-      "priceIncrement": -10000,
+      "value": 2410000,
+      "priceIncrement": -20000,
       "status": "ok",
       "fitness": [
         2,
@@ -1203,8 +1203,8 @@
       "name": "Bellerín",
       "team": "Betis",
       "position": 2,
-      "value": 2190000,
-      "priceIncrement": -30000,
+      "value": 2170000,
+      "priceIncrement": -20000,
       "status": "ok",
       "fitness": [
         3,
@@ -1234,8 +1234,8 @@
       "name": "Rüdiger",
       "team": "Real Madrid",
       "position": 2,
-      "value": 3270000,
-      "priceIncrement": 30000,
+      "value": 3310000,
+      "priceIncrement": 40000,
       "status": "ok",
       "fitness": [
         6,
@@ -1284,7 +1284,7 @@
       "name": "Lejeune",
       "team": "Rayo Vallecano",
       "position": 2,
-      "value": 3110000,
+      "value": 3080000,
       "priceIncrement": -30000,
       "status": "doubt",
       "fitness": [
@@ -1340,8 +1340,8 @@
       "name": "Fornals",
       "team": "Betis",
       "position": 3,
-      "value": 5400000,
-      "priceIncrement": -10000,
+      "value": 5380000,
+      "priceIncrement": -20000,
       "status": "doubt",
       "fitness": [
         "injured",
@@ -1365,7 +1365,7 @@
       "name": "Marcos Llorente",
       "team": "Atlético",
       "position": 2,
-      "value": 6160000,
+      "value": 6180000,
       "priceIncrement": 20000,
       "status": "ok",
       "fitness": [
@@ -1390,8 +1390,8 @@
       "name": "Barrenetxea",
       "team": "Real Sociedad",
       "position": 3,
-      "value": 1200000,
-      "priceIncrement": -30000,
+      "value": 1180000,
+      "priceIncrement": -20000,
       "status": "injured",
       "fitness": [
         "injured",
@@ -1421,8 +1421,8 @@
       "name": "Oyarzabal",
       "team": "Real Sociedad",
       "position": 4,
-      "value": 11710000,
-      "priceIncrement": 60000,
+      "value": 11750000,
+      "priceIncrement": 40000,
       "status": "ok",
       "fitness": [
         2,
@@ -1446,8 +1446,8 @@
       "name": "Jutglà",
       "team": "Celta",
       "position": 4,
-      "value": 1640000,
-      "priceIncrement": -20000,
+      "value": 1630000,
+      "priceIncrement": -10000,
       "status": "ok",
       "fitness": [
         3,
@@ -1471,8 +1471,8 @@
       "name": "Miguel Román",
       "team": "Celta",
       "position": 3,
-      "value": 1660000,
-      "priceIncrement": -10000,
+      "value": 1640000,
+      "priceIncrement": -20000,
       "status": "ok",
       "fitness": [
         null,
@@ -1496,7 +1496,7 @@
       "name": "Galilea",
       "team": "Málaga",
       "position": 2,
-      "value": 350000,
+      "value": 340000,
       "priceIncrement": -10000,
       "status": "ok",
       "fitness": [
@@ -1521,8 +1521,8 @@
       "name": "Pablo Martínez",
       "team": "Málaga",
       "position": 3,
-      "value": 740000,
-      "priceIncrement": 10000,
+      "value": 760000,
+      "priceIncrement": 20000,
       "status": "ok",
       "fitness": [
         6,
@@ -1546,8 +1546,8 @@
       "name": "Andrés Martín",
       "team": "Racing",
       "position": 4,
-      "value": 1200000,
-      "priceIncrement": 0,
+      "value": 1190000,
+      "priceIncrement": -10000,
       "status": "doubt",
       "fitness": [
         "doubt",
@@ -1596,8 +1596,8 @@
       "name": "Fran García",
       "team": "Betis",
       "position": 2,
-      "value": 3460000,
-      "priceIncrement": -10000,
+      "value": 3440000,
+      "priceIncrement": -20000,
       "status": "ok",
       "fitness": [
         4,
@@ -1696,8 +1696,8 @@
       "name": "Diego Rico",
       "team": "Osasuna",
       "position": 2,
-      "value": 740000,
-      "priceIncrement": 10000,
+      "value": 760000,
+      "priceIncrement": 20000,
       "status": "ok",
       "fitness": [
         5,
@@ -1721,7 +1721,7 @@
       "name": "Mariano",
       "team": "Alavés",
       "position": 4,
-      "value": 2700000,
+      "value": 2670000,
       "priceIncrement": -30000,
       "status": "ok",
       "fitness": [
@@ -1746,7 +1746,7 @@
       "name": "Yeray",
       "team": "Athletic",
       "position": 2,
-      "value": 430000,
+      "value": 420000,
       "priceIncrement": -10000,
       "status": "doubt",
       "fitness": [
@@ -1777,7 +1777,7 @@
       "name": "Marc Roca",
       "team": "Betis",
       "position": 3,
-      "value": 3500000,
+      "value": 3480000,
       "priceIncrement": -20000,
       "status": "ok",
       "fitness": [
@@ -1852,7 +1852,7 @@
       "name": "Villalibre",
       "team": "Racing",
       "position": 4,
-      "value": 440000,
+      "value": 430000,
       "priceIncrement": -10000,
       "status": "ok",
       "fitness": [
@@ -1877,8 +1877,8 @@
       "name": "Soler",
       "team": "Real Sociedad",
       "position": 3,
-      "value": 4150000,
-      "priceIncrement": -10000,
+      "value": 4120000,
+      "priceIncrement": -30000,
       "status": "ok",
       "fitness": [
         null,
@@ -1928,7 +1928,7 @@
       "team": "Real Sociedad",
       "position": 1,
       "value": 2500000,
-      "priceIncrement": -10000,
+      "priceIncrement": 0,
       "status": "ok",
       "fitness": [
         2,
@@ -1952,7 +1952,7 @@
       "name": "Zubeldia",
       "team": "Real Sociedad",
       "position": 2,
-      "value": 560000,
+      "value": 550000,
       "priceIncrement": -10000,
       "status": "ok",
       "fitness": [
@@ -1968,8 +1968,8 @@
       "pointsHome": 20,
       "pointsAway": 8,
       "pointsLastSeason": 73,
-      "owner": "Pedro",
-      "clause": 2056120,
+      "owner": null,
+      "clause": null,
       "history": [
         {
           "season": "2026",
@@ -1983,7 +1983,7 @@
       "name": "Dani Díaz",
       "team": "Real Sociedad",
       "position": 3,
-      "value": 350000,
+      "value": 340000,
       "priceIncrement": -10000,
       "status": "ok",
       "fitness": [
@@ -2033,8 +2033,8 @@
       "name": "Diomande",
       "team": "Real Madrid",
       "position": 4,
-      "value": 18920000,
-      "priceIncrement": 70000,
+      "value": 19010000,
+      "priceIncrement": 90000,
       "status": "ok",
       "fitness": [
         12,
@@ -2050,7 +2050,7 @@
       "pointsAway": 69,
       "pointsLastSeason": null,
       "owner": "Victor Sanchez",
-      "clause": 37840000,
+      "clause": 38020000,
       "history": []
     },
     {
@@ -2058,7 +2058,7 @@
       "name": "Roro Riquelme",
       "team": "Betis",
       "position": 3,
-      "value": 1730000,
+      "value": 1710000,
       "priceIncrement": -20000,
       "status": "ok",
       "fitness": [
@@ -2108,8 +2108,8 @@
       "name": "Moncayola",
       "team": "Osasuna",
       "position": 3,
-      "value": 1090000,
-      "priceIncrement": -20000,
+      "value": 1080000,
+      "priceIncrement": -10000,
       "status": "sanctioned",
       "fitness": [
         1,
@@ -2139,8 +2139,8 @@
       "name": "Enes Ünal",
       "team": "Getafe",
       "position": 4,
-      "value": 1950000,
-      "priceIncrement": 10000,
+      "value": 1970000,
+      "priceIncrement": 20000,
       "status": "warned",
       "fitness": [
         10,
@@ -2164,7 +2164,7 @@
       "name": "Pere Milla",
       "team": "Espanyol",
       "position": 4,
-      "value": 590000,
+      "value": 580000,
       "priceIncrement": -10000,
       "status": "ok",
       "fitness": [
@@ -2189,7 +2189,7 @@
       "name": "Ximo Navarro",
       "team": "Deportivo",
       "position": 2,
-      "value": 450000,
+      "value": 440000,
       "priceIncrement": -10000,
       "status": "ok",
       "fitness": [
@@ -2214,7 +2214,7 @@
       "name": "Dmitrovic",
       "team": "Espanyol",
       "position": 1,
-      "value": 950000,
+      "value": 930000,
       "priceIncrement": -20000,
       "status": "ok",
       "fitness": [
@@ -2239,8 +2239,8 @@
       "name": "Valverde",
       "team": "Real Madrid",
       "position": 2,
-      "value": 14150000,
-      "priceIncrement": 50000,
+      "value": 14210000,
+      "priceIncrement": 60000,
       "status": "ok",
       "fitness": [
         5,
@@ -2256,7 +2256,7 @@
       "pointsAway": 54,
       "pointsLastSeason": 234,
       "owner": "carlos Heredia",
-      "clause": 28300000,
+      "clause": 28420000,
       "history": [
         {
           "season": "2026",
@@ -2270,8 +2270,8 @@
       "name": "De Tomás",
       "team": "Rayo Vallecano",
       "position": 4,
-      "value": 210000,
-      "priceIncrement": 0,
+      "value": 200000,
+      "priceIncrement": -10000,
       "status": "ok",
       "fitness": [
         null,
@@ -2296,7 +2296,7 @@
       "team": "Villarreal",
       "position": 3,
       "value": 1530000,
-      "priceIncrement": -10000,
+      "priceIncrement": 0,
       "status": "sanctioned",
       "fitness": [
         5,
@@ -2320,8 +2320,8 @@
       "name": "Sivera",
       "team": "Alavés",
       "position": 1,
-      "value": 2660000,
-      "priceIncrement": -20000,
+      "value": 2650000,
+      "priceIncrement": -10000,
       "status": "ok",
       "fitness": [
         "sanctioned",
@@ -2370,7 +2370,7 @@
       "name": "Maffeo",
       "team": "Valencia",
       "position": 2,
-      "value": 670000,
+      "value": 660000,
       "priceIncrement": -10000,
       "status": "warned",
       "fitness": [
@@ -2401,8 +2401,8 @@
       "name": "Balde",
       "team": "Barcelona",
       "position": 2,
-      "value": 720000,
-      "priceIncrement": -20000,
+      "value": 710000,
+      "priceIncrement": -10000,
       "status": "ok",
       "fitness": [
         null,
@@ -2451,7 +2451,7 @@
       "name": "Unai Núñez",
       "team": "Espanyol",
       "position": 2,
-      "value": 540000,
+      "value": 530000,
       "priceIncrement": -10000,
       "status": "ok",
       "fitness": [
@@ -2501,8 +2501,8 @@
       "name": "Guridi",
       "team": "Sevilla",
       "position": 3,
-      "value": 1110000,
-      "priceIncrement": 50000,
+      "value": 1150000,
+      "priceIncrement": 40000,
       "status": "ok",
       "fitness": [
         9,
@@ -2518,7 +2518,7 @@
       "pointsAway": 11,
       "pointsLastSeason": 57,
       "owner": "Cristian",
-      "clause": 2220000,
+      "clause": 2300000,
       "history": [
         {
           "season": "2026",
@@ -2557,7 +2557,7 @@
       "name": "Mojica",
       "team": "Getafe",
       "position": 2,
-      "value": 1320000,
+      "value": 1310000,
       "priceIncrement": -10000,
       "status": "ok",
       "fitness": [
@@ -2582,8 +2582,8 @@
       "name": "Cucho",
       "team": "Betis",
       "position": 4,
-      "value": 5410000,
-      "priceIncrement": -170000,
+      "value": 5270000,
+      "priceIncrement": -140000,
       "status": "ok",
       "fitness": [
         0,
@@ -2613,7 +2613,7 @@
       "name": "Arguibide",
       "team": "Osasuna",
       "position": 2,
-      "value": 550000,
+      "value": 540000,
       "priceIncrement": -10000,
       "status": "ok",
       "fitness": [
@@ -2638,7 +2638,7 @@
       "name": "Carreira",
       "team": "Celta",
       "position": 2,
-      "value": 1530000,
+      "value": 1520000,
       "priceIncrement": -10000,
       "status": "ok",
       "fitness": [
@@ -2694,7 +2694,7 @@
       "name": "Guedes",
       "team": "Real Sociedad",
       "position": 4,
-      "value": 3270000,
+      "value": 3250000,
       "priceIncrement": -20000,
       "status": "ok",
       "fitness": [
@@ -2745,7 +2745,7 @@
       "team": "Málaga",
       "position": 2,
       "value": 290000,
-      "priceIncrement": -10000,
+      "priceIncrement": 0,
       "status": "doubt",
       "fitness": [
         3,
@@ -2769,8 +2769,8 @@
       "name": "Lemar",
       "team": "Elche",
       "position": 3,
-      "value": 2560000,
-      "priceIncrement": 0,
+      "value": 2550000,
+      "priceIncrement": -10000,
       "status": "doubt",
       "fitness": [
         "doubt",
@@ -2800,7 +2800,7 @@
       "name": "Raba",
       "team": "Valencia",
       "position": 4,
-      "value": 500000,
+      "value": 490000,
       "priceIncrement": -10000,
       "status": "ok",
       "fitness": [
@@ -2825,8 +2825,8 @@
       "name": "Dimitrievski",
       "team": "Valencia",
       "position": 1,
-      "value": 3850000,
-      "priceIncrement": 40000,
+      "value": 3870000,
+      "priceIncrement": 20000,
       "status": "ok",
       "fitness": [
         10,
@@ -2842,7 +2842,7 @@
       "pointsAway": 40,
       "pointsLastSeason": 100,
       "owner": "carlos Heredia",
-      "clause": 7700000,
+      "clause": 7740000,
       "history": [
         {
           "season": "2026",
@@ -2856,8 +2856,8 @@
       "name": "Lo Celso",
       "team": "Betis",
       "position": 3,
-      "value": 1080000,
-      "priceIncrement": -20000,
+      "value": 1070000,
+      "priceIncrement": -10000,
       "status": "injured",
       "fitness": [
         "injured",
@@ -2887,8 +2887,8 @@
       "name": "Cabrera",
       "team": "Espanyol",
       "position": 2,
-      "value": 3490000,
-      "priceIncrement": -80000,
+      "value": 3420000,
+      "priceIncrement": -70000,
       "status": "ok",
       "fitness": [
         4,
@@ -2943,7 +2943,7 @@
       "name": "Pepelu",
       "team": "Valencia",
       "position": 3,
-      "value": 3620000,
+      "value": 3580000,
       "priceIncrement": -40000,
       "status": "warned",
       "fitness": [
@@ -2974,8 +2974,8 @@
       "name": "Vivian",
       "team": "Athletic",
       "position": 2,
-      "value": 2960000,
-      "priceIncrement": 110000,
+      "value": 3100000,
+      "priceIncrement": 140000,
       "status": "ok",
       "fitness": [
         6,
@@ -2999,7 +2999,7 @@
       "name": "Iván Martín",
       "team": "Racing",
       "position": 3,
-      "value": 2160000,
+      "value": 2180000,
       "priceIncrement": 20000,
       "status": "ok",
       "fitness": [
@@ -3086,7 +3086,7 @@
       "name": "Boyé",
       "team": "Alavés",
       "position": 4,
-      "value": 4720000,
+      "value": 4780000,
       "priceIncrement": 60000,
       "status": "ok",
       "fitness": [
@@ -3142,7 +3142,7 @@
       "name": "Javi Morcillo",
       "team": "Elche",
       "position": 3,
-      "value": 1720000,
+      "value": 1700000,
       "priceIncrement": -20000,
       "status": "ok",
       "fitness": [
@@ -3204,8 +3204,8 @@
       "name": "Hinojo",
       "team": "Espanyol",
       "position": 2,
-      "value": 1070000,
-      "priceIncrement": 30000,
+      "value": 1090000,
+      "priceIncrement": 20000,
       "status": "ok",
       "fitness": [
         4,
@@ -3260,7 +3260,7 @@
       "name": "Claudio Giráldez",
       "team": "Celta",
       "position": 5,
-      "value": 470000,
+      "value": 460000,
       "priceIncrement": -10000,
       "status": "ok",
       "fitness": [
@@ -3285,8 +3285,8 @@
       "name": "Leo Román",
       "team": "Deportivo",
       "position": 1,
-      "value": 3100000,
-      "priceIncrement": 0,
+      "value": 3110000,
+      "priceIncrement": 10000,
       "status": "ok",
       "fitness": [
         0,
@@ -3302,7 +3302,7 @@
       "pointsAway": 45,
       "pointsLastSeason": 150,
       "owner": "Victor Sanchez",
-      "clause": 6200000,
+      "clause": 6220000,
       "history": [
         {
           "season": "2026",
@@ -3316,7 +3316,7 @@
       "name": "Pablo Ibáñez",
       "team": "Alavés",
       "position": 3,
-      "value": 1650000,
+      "value": 1640000,
       "priceIncrement": -10000,
       "status": "ok",
       "fitness": [
@@ -3372,7 +3372,7 @@
       "name": "Brugué",
       "team": "Levante",
       "position": 4,
-      "value": 3020000,
+      "value": 2980000,
       "priceIncrement": -40000,
       "status": "ok",
       "fitness": [
@@ -3397,8 +3397,8 @@
       "name": "Cucurella",
       "team": "Real Madrid",
       "position": 2,
-      "value": 8240000,
-      "priceIncrement": 60000,
+      "value": 8280000,
+      "priceIncrement": 40000,
       "status": "ok",
       "fitness": [
         8,
@@ -3422,7 +3422,7 @@
       "name": "Joan García",
       "team": "Barcelona",
       "position": 1,
-      "value": 5950000,
+      "value": 5960000,
       "priceIncrement": 10000,
       "status": "ok",
       "fitness": [
@@ -3448,7 +3448,7 @@
       "team": "Espanyol",
       "position": 2,
       "value": 220000,
-      "priceIncrement": -10000,
+      "priceIncrement": 0,
       "status": "ok",
       "fitness": [
         null,
@@ -3473,7 +3473,7 @@
       "team": "Valencia",
       "position": 2,
       "value": 270000,
-      "priceIncrement": -10000,
+      "priceIncrement": 0,
       "status": "ok",
       "fitness": [
         null,
@@ -3497,8 +3497,8 @@
       "name": "Vinícius Jr",
       "team": "Real Madrid",
       "position": 4,
-      "value": 14780000,
-      "priceIncrement": -10000,
+      "value": 14680000,
+      "priceIncrement": -100000,
       "status": "ok",
       "fitness": [
         4,
@@ -3514,7 +3514,7 @@
       "pointsAway": 36,
       "pointsLastSeason": 296,
       "owner": "Jordi",
-      "clause": 29560000,
+      "clause": 29360000,
       "history": [
         {
           "season": "2026",
@@ -3553,7 +3553,7 @@
       "name": "Le Normand",
       "team": "Atlético",
       "position": 2,
-      "value": 810000,
+      "value": 800000,
       "priceIncrement": -10000,
       "status": "ok",
       "fitness": [
@@ -3578,7 +3578,7 @@
       "name": "Cristian Romero",
       "team": "Atlético",
       "position": 2,
-      "value": 6120000,
+      "value": 6170000,
       "priceIncrement": 50000,
       "status": "ok",
       "fitness": [
@@ -3595,7 +3595,7 @@
       "pointsAway": 42,
       "pointsLastSeason": null,
       "owner": "Víctor Peña",
-      "clause": 12240000,
+      "clause": 12340000,
       "history": []
     },
     {
@@ -3603,7 +3603,7 @@
       "name": "Puado",
       "team": "Espanyol",
       "position": 4,
-      "value": 910000,
+      "value": 900000,
       "priceIncrement": -10000,
       "status": "ok",
       "fitness": [
@@ -3628,7 +3628,7 @@
       "name": "Aitor Fernández",
       "team": "Osasuna",
       "position": 1,
-      "value": 540000,
+      "value": 530000,
       "priceIncrement": -10000,
       "status": "doubt",
       "fitness": [
@@ -3653,7 +3653,7 @@
       "name": "Courtois",
       "team": "Real Madrid",
       "position": 1,
-      "value": 6670000,
+      "value": 6680000,
       "priceIncrement": 10000,
       "status": "ok",
       "fitness": [
@@ -3678,8 +3678,8 @@
       "name": "Pedrosa",
       "team": "Rayo Vallecano",
       "position": 2,
-      "value": 2190000,
-      "priceIncrement": 20000,
+      "value": 2200000,
+      "priceIncrement": 10000,
       "status": "ok",
       "fitness": [
         15,
@@ -3703,7 +3703,7 @@
       "name": "Unai Simón",
       "team": "Athletic",
       "position": 1,
-      "value": 3720000,
+      "value": 3730000,
       "priceIncrement": 10000,
       "status": "ok",
       "fitness": [
@@ -3728,7 +3728,7 @@
       "name": "Guruzeta",
       "team": "Athletic",
       "position": 4,
-      "value": 590000,
+      "value": 580000,
       "priceIncrement": -10000,
       "status": "injured",
       "fitness": [
@@ -3753,8 +3753,8 @@
       "name": "Sancet",
       "team": "Athletic",
       "position": 3,
-      "value": 5820000,
-      "priceIncrement": 100000,
+      "value": 5930000,
+      "priceIncrement": 110000,
       "status": "ok",
       "fitness": [
         7,
@@ -3770,7 +3770,7 @@
       "pointsAway": 32,
       "pointsLastSeason": 89,
       "owner": "Victor Sanchez",
-      "clause": 11640000,
+      "clause": 11860000,
       "history": [
         {
           "season": "2026",
@@ -3809,8 +3809,8 @@
       "name": "Pol Lozano",
       "team": "Espanyol",
       "position": 3,
-      "value": 700000,
-      "priceIncrement": 20000,
+      "value": 710000,
+      "priceIncrement": 10000,
       "status": "ok",
       "fitness": [
         8,
@@ -3865,8 +3865,8 @@
       "name": "Yangel Herrera",
       "team": "Real Sociedad",
       "position": 3,
-      "value": 980000,
-      "priceIncrement": 0,
+      "value": 970000,
+      "priceIncrement": -10000,
       "status": "warned",
       "fitness": [
         2,
@@ -3921,7 +3921,7 @@
       "name": "Rioja",
       "team": "Valencia",
       "position": 4,
-      "value": 1230000,
+      "value": 1220000,
       "priceIncrement": -10000,
       "status": "ok",
       "fitness": [
@@ -3983,7 +3983,7 @@
       "name": "Galán",
       "team": "Celta",
       "position": 2,
-      "value": 980000,
+      "value": 970000,
       "priceIncrement": -10000,
       "status": "ok",
       "fitness": [
@@ -4014,8 +4014,8 @@
       "name": "Kang-in Lee",
       "team": "Atlético",
       "position": 3,
-      "value": 7620000,
-      "priceIncrement": 20000,
+      "value": 7630000,
+      "priceIncrement": 10000,
       "status": "ok",
       "fitness": [
         3,
@@ -4039,7 +4039,7 @@
       "name": "Catena",
       "team": "Osasuna",
       "position": 2,
-      "value": 1800000,
+      "value": 1780000,
       "priceIncrement": -20000,
       "status": "ok",
       "fitness": [
@@ -4070,8 +4070,8 @@
       "name": "Camello",
       "team": "Rayo Vallecano",
       "position": 4,
-      "value": 8390000,
-      "priceIncrement": 30000,
+      "value": 8410000,
+      "priceIncrement": 20000,
       "status": "ok",
       "fitness": [
         5,
@@ -4101,7 +4101,7 @@
       "name": "Iván Romero",
       "team": "Levante",
       "position": 4,
-      "value": 4670000,
+      "value": 4690000,
       "priceIncrement": 20000,
       "status": "ok",
       "fitness": [
@@ -4126,7 +4126,7 @@
       "name": "Iker Muñoz",
       "team": "Osasuna",
       "position": 3,
-      "value": 660000,
+      "value": 650000,
       "priceIncrement": -10000,
       "status": "ok",
       "fitness": [
@@ -4151,8 +4151,8 @@
       "name": "Militão",
       "team": "Real Madrid",
       "position": 2,
-      "value": 1630000,
-      "priceIncrement": -30000,
+      "value": 1610000,
+      "priceIncrement": -20000,
       "status": "ok",
       "fitness": [
         null,
@@ -4207,8 +4207,8 @@
       "name": "Rodrygo",
       "team": "Real Madrid",
       "position": 4,
-      "value": 1150000,
-      "priceIncrement": 90000,
+      "value": 1230000,
+      "priceIncrement": 80000,
       "status": "doubt",
       "fitness": [
         "doubt",
@@ -4224,7 +4224,7 @@
       "pointsAway": 0,
       "pointsLastSeason": 89,
       "owner": "Victor Sanchez",
-      "clause": 2300000,
+      "clause": 2460000,
       "history": [
         {
           "season": "2026",
@@ -4238,7 +4238,7 @@
       "name": "Sergio Herrera",
       "team": "Osasuna",
       "position": 1,
-      "value": 1620000,
+      "value": 1600000,
       "priceIncrement": -20000,
       "status": "ok",
       "fitness": [
@@ -4269,8 +4269,8 @@
       "name": "Barja",
       "team": "Osasuna",
       "position": 4,
-      "value": 390000,
-      "priceIncrement": 0,
+      "value": 380000,
+      "priceIncrement": -10000,
       "status": "warned",
       "fitness": [
         4,
@@ -4325,8 +4325,8 @@
       "name": "De Frutos",
       "team": "Rayo Vallecano",
       "position": 4,
-      "value": 6240000,
-      "priceIncrement": 80000,
+      "value": 6330000,
+      "priceIncrement": 90000,
       "status": "ok",
       "fitness": [
         12,
@@ -4342,7 +4342,7 @@
       "pointsAway": 33,
       "pointsLastSeason": 185,
       "owner": "Cristian",
-      "clause": 12480000,
+      "clause": 12660000,
       "history": [
         {
           "season": "2026",
@@ -4356,8 +4356,8 @@
       "name": "Budimir",
       "team": "Osasuna",
       "position": 4,
-      "value": 13290000,
-      "priceIncrement": 40000,
+      "value": 13320000,
+      "priceIncrement": 30000,
       "status": "ok",
       "fitness": [
         3,
@@ -4373,7 +4373,7 @@
       "pointsAway": 53,
       "pointsLastSeason": 192,
       "owner": "Pedro",
-      "clause": 26580000,
+      "clause": 26640000,
       "history": [
         {
           "season": "2026",
@@ -4387,8 +4387,8 @@
       "name": "Iñigo Vicente",
       "team": "Racing",
       "position": 4,
-      "value": 7440000,
-      "priceIncrement": 30000,
+      "value": 7480000,
+      "priceIncrement": 40000,
       "status": "sanctioned",
       "fitness": [
         5,
@@ -4404,7 +4404,7 @@
       "pointsAway": 44,
       "pointsLastSeason": null,
       "owner": "Victor Ramos",
-      "clause": 14880000,
+      "clause": 14960000,
       "history": []
     },
     {
@@ -4412,7 +4412,7 @@
       "name": "Joaquín Muñoz",
       "team": "Málaga",
       "position": 4,
-      "value": 530000,
+      "value": 540000,
       "priceIncrement": 10000,
       "status": "ok",
       "fitness": [
@@ -4437,7 +4437,7 @@
       "name": "Gudelj",
       "team": "Getafe",
       "position": 2,
-      "value": 770000,
+      "value": 780000,
       "priceIncrement": 10000,
       "status": "ok",
       "fitness": [
@@ -4462,8 +4462,8 @@
       "name": "Koundé",
       "team": "Barcelona",
       "position": 2,
-      "value": 4410000,
-      "priceIncrement": 90000,
+      "value": 4490000,
+      "priceIncrement": 80000,
       "status": "ok",
       "fitness": [
         4,
@@ -4479,7 +4479,7 @@
       "pointsAway": 30,
       "pointsLastSeason": 137,
       "owner": "Víctor Peña",
-      "clause": 8820000,
+      "clause": 8980000,
       "history": [
         {
           "season": "2026",
@@ -4493,7 +4493,7 @@
       "name": "Ruibal",
       "team": "Betis",
       "position": 3,
-      "value": 1990000,
+      "value": 2140000,
       "priceIncrement": 150000,
       "status": "ok",
       "fitness": [
@@ -4510,7 +4510,7 @@
       "pointsAway": 14,
       "pointsLastSeason": 122,
       "owner": "Pedro",
-      "clause": 3980000,
+      "clause": 4280000,
       "history": [
         {
           "season": "2026",
@@ -4524,8 +4524,8 @@
       "name": "Agirrezabala",
       "team": "Racing",
       "position": 1,
-      "value": 2810000,
-      "priceIncrement": 20000,
+      "value": 2840000,
+      "priceIncrement": 30000,
       "status": "ok",
       "fitness": [
         5,
@@ -4549,8 +4549,8 @@
       "name": "Hansi Flick",
       "team": "Barcelona",
       "position": 5,
-      "value": 4760000,
-      "priceIncrement": 10000,
+      "value": 4750000,
+      "priceIncrement": -10000,
       "status": "ok",
       "fitness": [
         3,
@@ -4574,7 +4574,7 @@
       "name": "Sergio Gómez",
       "team": "Real Sociedad",
       "position": 2,
-      "value": 1800000,
+      "value": 1780000,
       "priceIncrement": -20000,
       "status": "ok",
       "fitness": [
@@ -4599,7 +4599,7 @@
       "name": "Pedri",
       "team": "Barcelona",
       "position": 3,
-      "value": 16770000,
+      "value": 16860000,
       "priceIncrement": 90000,
       "status": "ok",
       "fitness": [
@@ -4616,7 +4616,7 @@
       "pointsAway": 49,
       "pointsLastSeason": 232,
       "owner": "Victor Ramos",
-      "clause": 33540000,
+      "clause": 33720000,
       "history": [
         {
           "season": "2026",
@@ -4661,8 +4661,8 @@
       "name": "Simeone",
       "team": "Atlético",
       "position": 5,
-      "value": 2900000,
-      "priceIncrement": -20000,
+      "value": 2870000,
+      "priceIncrement": -30000,
       "status": "ok",
       "fitness": [
         3,
@@ -4718,7 +4718,7 @@
       "team": "Osasuna",
       "position": 5,
       "value": 430000,
-      "priceIncrement": -10000,
+      "priceIncrement": 0,
       "status": "ok",
       "fitness": [
         0,
@@ -4769,7 +4769,7 @@
       "name": "Pellegrini",
       "team": "Betis",
       "position": 5,
-      "value": 2230000,
+      "value": 2210000,
       "priceIncrement": -20000,
       "status": "ok",
       "fitness": [
@@ -4813,8 +4813,8 @@
       "name": "Baena",
       "team": "Atlético",
       "position": 3,
-      "value": 11060000,
-      "priceIncrement": -10000,
+      "value": 11030000,
+      "priceIncrement": -30000,
       "status": "injured",
       "fitness": [
         "injured",
@@ -4844,8 +4844,8 @@
       "name": "Mbappé",
       "team": "Real Madrid",
       "position": 4,
-      "value": 27320000,
-      "priceIncrement": 110000,
+      "value": 27400000,
+      "priceIncrement": 80000,
       "status": "warned",
       "fitness": [
         18,
@@ -4869,8 +4869,8 @@
       "name": "Natan",
       "team": "Betis",
       "position": 2,
-      "value": 5120000,
-      "priceIncrement": 20000,
+      "value": 5150000,
+      "priceIncrement": 30000,
       "status": "ok",
       "fitness": [
         7,
@@ -4901,7 +4901,7 @@
       "team": "Osasuna",
       "position": 3,
       "value": 320000,
-      "priceIncrement": -10000,
+      "priceIncrement": 0,
       "status": "ok",
       "fitness": [
         null,
@@ -4925,7 +4925,7 @@
       "name": "Febas",
       "team": "Celta",
       "position": 3,
-      "value": 900000,
+      "value": 890000,
       "priceIncrement": -10000,
       "status": "ok",
       "fitness": [
@@ -4956,8 +4956,8 @@
       "name": "Expósito",
       "team": "Espanyol",
       "position": 3,
-      "value": 4050000,
-      "priceIncrement": -270000,
+      "value": 3890000,
+      "priceIncrement": -160000,
       "status": "injured",
       "fitness": [
         9,
@@ -4981,7 +4981,7 @@
       "name": "Kubo",
       "team": "Real Sociedad",
       "position": 3,
-      "value": 2510000,
+      "value": 2480000,
       "priceIncrement": -30000,
       "status": "ok",
       "fitness": [
@@ -5012,8 +5012,8 @@
       "name": "Germán Valera",
       "team": "Elche",
       "position": 3,
-      "value": 5930000,
-      "priceIncrement": 40000,
+      "value": 5990000,
+      "priceIncrement": 60000,
       "status": "ok",
       "fitness": [
         6,
@@ -5029,7 +5029,7 @@
       "pointsAway": 55,
       "pointsLastSeason": 180,
       "owner": "Jordi",
-      "clause": 11860000,
+      "clause": 11980000,
       "history": [
         {
           "season": "2026",
@@ -5043,8 +5043,8 @@
       "name": "Nico Williams",
       "team": "Athletic",
       "position": 4,
-      "value": 13190000,
-      "priceIncrement": 100000,
+      "value": 13280000,
+      "priceIncrement": 90000,
       "status": "ok",
       "fitness": [
         12,
@@ -5093,7 +5093,7 @@
       "name": "Balliu",
       "team": "Rayo Vallecano",
       "position": 2,
-      "value": 300000,
+      "value": 290000,
       "priceIncrement": -10000,
       "status": "ok",
       "fitness": [
@@ -5118,8 +5118,8 @@
       "name": "Ilaix Moriba",
       "team": "Celta",
       "position": 3,
-      "value": 3330000,
-      "priceIncrement": 30000,
+      "value": 3340000,
+      "priceIncrement": 10000,
       "status": "ok",
       "fitness": [
         3,
@@ -5143,7 +5143,7 @@
       "name": "Fer Niño",
       "team": "Elche",
       "position": 4,
-      "value": 3480000,
+      "value": 3450000,
       "priceIncrement": -30000,
       "status": "ok",
       "fitness": [
@@ -5168,7 +5168,7 @@
       "name": "Luis García",
       "team": "Sevilla",
       "position": 5,
-      "value": 1080000,
+      "value": 1100000,
       "priceIncrement": 20000,
       "status": "ok",
       "fitness": [
@@ -5185,7 +5185,7 @@
       "pointsAway": 12,
       "pointsLastSeason": 12,
       "owner": "Pedro",
-      "clause": 2160000,
+      "clause": 2200000,
       "history": [
         {
           "season": "2026",
@@ -5249,8 +5249,8 @@
       "name": "Urko",
       "team": "Espanyol",
       "position": 3,
-      "value": 570000,
-      "priceIncrement": 0,
+      "value": 560000,
+      "priceIncrement": -10000,
       "status": "ok",
       "fitness": [
         2,
@@ -5274,7 +5274,7 @@
       "name": "Foyth",
       "team": "Villarreal",
       "position": 2,
-      "value": 1770000,
+      "value": 1780000,
       "priceIncrement": 10000,
       "status": "ok",
       "fitness": [
@@ -5299,7 +5299,7 @@
       "name": "Cárdenas",
       "team": "Rayo Vallecano",
       "position": 1,
-      "value": 420000,
+      "value": 410000,
       "priceIncrement": -10000,
       "status": "ok",
       "fitness": [
@@ -5355,7 +5355,7 @@
       "name": "Mayol",
       "team": "Valencia",
       "position": 3,
-      "value": 420000,
+      "value": 410000,
       "priceIncrement": -10000,
       "status": "ok",
       "fitness": [
@@ -5405,8 +5405,8 @@
       "name": "Juan Iglesias",
       "team": "Sevilla",
       "position": 2,
-      "value": 5140000,
-      "priceIncrement": 70000,
+      "value": 5200000,
+      "priceIncrement": 60000,
       "status": "warned",
       "fitness": [
         9,
@@ -5480,7 +5480,7 @@
       "name": "Fariñas",
       "team": "Barcelona",
       "position": 3,
-      "value": 520000,
+      "value": 510000,
       "priceIncrement": -10000,
       "status": "ok",
       "fitness": [
@@ -5505,7 +5505,7 @@
       "name": "Pathé Ciss",
       "team": "Rayo Vallecano",
       "position": 3,
-      "value": 3190000,
+      "value": 3200000,
       "priceIncrement": 10000,
       "status": "ok",
       "fitness": [
@@ -5555,8 +5555,8 @@
       "name": "Robert Navarro",
       "team": "Athletic",
       "position": 4,
-      "value": 3270000,
-      "priceIncrement": 60000,
+      "value": 3310000,
+      "priceIncrement": 40000,
       "status": "ok",
       "fitness": [
         14,
@@ -5580,7 +5580,7 @@
       "name": "Danjuma",
       "team": "Valencia",
       "position": 4,
-      "value": 3480000,
+      "value": 3490000,
       "priceIncrement": 10000,
       "status": "ok",
       "fitness": [
@@ -5597,7 +5597,7 @@
       "pointsAway": 49,
       "pointsLastSeason": 119,
       "owner": "Victor Ramos",
-      "clause": 6960000,
+      "clause": 6980000,
       "history": [
         {
           "season": "2026",
@@ -5611,8 +5611,8 @@
       "name": "Sørloth",
       "team": "Atlético",
       "position": 4,
-      "value": 1240000,
-      "priceIncrement": 0,
+      "value": 1230000,
+      "priceIncrement": -10000,
       "status": "doubt",
       "fitness": [
         "doubt",
@@ -5636,8 +5636,8 @@
       "name": "Gavi",
       "team": "Barcelona",
       "position": 3,
-      "value": 2700000,
-      "priceIncrement": -120000,
+      "value": 2650000,
+      "priceIncrement": -50000,
       "status": "ok",
       "fitness": [
         0,
@@ -5667,8 +5667,8 @@
       "name": "Jesús Vázquez",
       "team": "Valencia",
       "position": 2,
-      "value": 330000,
-      "priceIncrement": -10000,
+      "value": 310000,
+      "priceIncrement": -20000,
       "status": "injured",
       "fitness": [
         3,
@@ -5779,8 +5779,8 @@
       "name": "Ez Abde",
       "team": "Betis",
       "position": 4,
-      "value": 12280000,
-      "priceIncrement": 30000,
+      "value": 12300000,
+      "priceIncrement": 20000,
       "status": "ok",
       "fitness": [
         2,
@@ -5804,8 +5804,8 @@
       "name": "Akhomach",
       "team": "Villarreal",
       "position": 4,
-      "value": 1260000,
-      "priceIncrement": -20000,
+      "value": 1250000,
+      "priceIncrement": -10000,
       "status": "ok",
       "fitness": [
         null,
@@ -5835,8 +5835,8 @@
       "name": "Javi Hernández",
       "team": "Espanyol",
       "position": 3,
-      "value": 3360000,
-      "priceIncrement": 70000,
+      "value": 3420000,
+      "priceIncrement": 60000,
       "status": "warned",
       "fitness": [
         7,
@@ -5885,8 +5885,8 @@
       "name": "Tenaglia",
       "team": "Alavés",
       "position": 2,
-      "value": 3680000,
-      "priceIncrement": -50000,
+      "value": 3620000,
+      "priceIncrement": -60000,
       "status": "warned",
       "fitness": [
         3,
@@ -5935,8 +5935,8 @@
       "name": "Pubill",
       "team": "Atlético",
       "position": 2,
-      "value": 4520000,
-      "priceIncrement": -60000,
+      "value": 4470000,
+      "priceIncrement": -50000,
       "status": "ok",
       "fitness": [
         4,
@@ -5961,7 +5961,7 @@
       "team": "Levante",
       "position": 3,
       "value": 410000,
-      "priceIncrement": -10000,
+      "priceIncrement": 0,
       "status": "ok",
       "fitness": [
         3,
@@ -5985,7 +5985,7 @@
       "name": "Gonzalo Villar",
       "team": "Elche",
       "position": 3,
-      "value": 1450000,
+      "value": 1430000,
       "priceIncrement": -20000,
       "status": "warned",
       "fitness": [
@@ -6010,8 +6010,8 @@
       "name": "Adama Traoré",
       "team": "Deportivo",
       "position": 4,
-      "value": 1110000,
-      "priceIncrement": -20000,
+      "value": 1100000,
+      "priceIncrement": -10000,
       "status": "ok",
       "fitness": [
         2,
@@ -6035,8 +6035,8 @@
       "name": "Aubameyang",
       "team": "Deportivo",
       "position": 4,
-      "value": 14960000,
-      "priceIncrement": 50000,
+      "value": 15030000,
+      "priceIncrement": 70000,
       "status": "ok",
       "fitness": [
         3,
@@ -6052,7 +6052,7 @@
       "pointsAway": 54,
       "pointsLastSeason": null,
       "owner": "Víctor Peña",
-      "clause": 29920000,
+      "clause": 30060000,
       "history": []
     },
     {
@@ -6060,8 +6060,8 @@
       "name": "Luismi Cruz",
       "team": "Deportivo",
       "position": 4,
-      "value": 1510000,
-      "priceIncrement": -20000,
+      "value": 1500000,
+      "priceIncrement": -10000,
       "status": "ok",
       "fitness": [
         4,
@@ -6085,8 +6085,8 @@
       "name": "Nacho Pérez",
       "team": "Levante",
       "position": 2,
-      "value": 960000,
-      "priceIncrement": -30000,
+      "value": 940000,
+      "priceIncrement": -20000,
       "status": "sanctioned",
       "fitness": [
         2,
@@ -6141,8 +6141,8 @@
       "name": "Tchouameni",
       "team": "Real Madrid",
       "position": 3,
-      "value": 5290000,
-      "priceIncrement": 20000,
+      "value": 5300000,
+      "priceIncrement": 10000,
       "status": "ok",
       "fitness": [
         3,
@@ -6172,8 +6172,8 @@
       "name": "Sadiq",
       "team": "Valencia",
       "position": 4,
-      "value": 1490000,
-      "priceIncrement": -20000,
+      "value": 1480000,
+      "priceIncrement": -10000,
       "status": "ok",
       "fitness": [
         2,
@@ -6197,7 +6197,7 @@
       "name": "Terrats",
       "team": "Getafe",
       "position": 3,
-      "value": 1740000,
+      "value": 1720000,
       "priceIncrement": -20000,
       "status": "sanctioned",
       "fitness": [
@@ -6222,8 +6222,8 @@
       "name": "Arnau Martínez",
       "team": "Valencia",
       "position": 2,
-      "value": 1350000,
-      "priceIncrement": -10000,
+      "value": 1320000,
+      "priceIncrement": -30000,
       "status": "ok",
       "fitness": [
         4,
@@ -6247,8 +6247,8 @@
       "name": "Andrés García",
       "team": "Getafe",
       "position": 2,
-      "value": 1890000,
-      "priceIncrement": 10000,
+      "value": 1910000,
+      "priceIncrement": 20000,
       "status": "ok",
       "fitness": [
         6,
@@ -6272,7 +6272,7 @@
       "name": "Yamal",
       "team": "Barcelona",
       "position": 4,
-      "value": 23500000,
+      "value": 23680000,
       "priceIncrement": 180000,
       "status": "doubt",
       "fitness": [
@@ -6303,8 +6303,8 @@
       "name": "Ratiu",
       "team": "Rayo Vallecano",
       "position": 2,
-      "value": 5040000,
-      "priceIncrement": 80000,
+      "value": 5100000,
+      "priceIncrement": 60000,
       "status": "ok",
       "fitness": [
         6,
@@ -6320,7 +6320,7 @@
       "pointsAway": 22,
       "pointsLastSeason": 159,
       "owner": "Pedro",
-      "clause": 10080000,
+      "clause": 10200000,
       "history": [
         {
           "season": "2026",
@@ -6359,8 +6359,8 @@
       "name": "Copete",
       "team": "Valencia",
       "position": 2,
-      "value": 2520000,
-      "priceIncrement": -90000,
+      "value": 2470000,
+      "priceIncrement": -50000,
       "status": "ok",
       "fitness": [
         -1,
@@ -6390,7 +6390,7 @@
       "name": "Dubasin",
       "team": "Osasuna",
       "position": 4,
-      "value": 500000,
+      "value": 490000,
       "priceIncrement": -10000,
       "status": "ok",
       "fitness": [
@@ -6415,8 +6415,8 @@
       "name": "Carlos Romero",
       "team": "Villarreal",
       "position": 2,
-      "value": 3990000,
-      "priceIncrement": 80000,
+      "value": 4060000,
+      "priceIncrement": 70000,
       "status": "ok",
       "fitness": [
         13,
@@ -6446,8 +6446,8 @@
       "name": "Tárrega",
       "team": "Valencia",
       "position": 2,
-      "value": 2780000,
-      "priceIncrement": -60000,
+      "value": 2740000,
+      "priceIncrement": -40000,
       "status": "ok",
       "fitness": [
         1,
@@ -6463,7 +6463,7 @@
       "pointsAway": 28,
       "pointsLastSeason": 96,
       "owner": "Victor Sanchez",
-      "clause": 5560000,
+      "clause": 5480000,
       "history": [
         {
           "season": "2026",
@@ -6502,7 +6502,7 @@
       "name": "Christensen",
       "team": "Barcelona",
       "position": 2,
-      "value": 670000,
+      "value": 660000,
       "priceIncrement": -10000,
       "status": "doubt",
       "fitness": [
@@ -6533,8 +6533,8 @@
       "name": "Íñigo Pérez",
       "team": "Villarreal",
       "position": 5,
-      "value": 1310000,
-      "priceIncrement": 10000,
+      "value": 1340000,
+      "priceIncrement": 30000,
       "status": "ok",
       "fitness": [
         3,
@@ -6589,8 +6589,8 @@
       "name": "Swedberg",
       "team": "Celta",
       "position": 3,
-      "value": 1800000,
-      "priceIncrement": -60000,
+      "value": 1760000,
+      "priceIncrement": -40000,
       "status": "ok",
       "fitness": [
         3,
@@ -6620,8 +6620,8 @@
       "name": "Raphinha",
       "team": "Barcelona",
       "position": 4,
-      "value": 26890000,
-      "priceIncrement": 120000,
+      "value": 27060000,
+      "priceIncrement": 170000,
       "status": "ok",
       "fitness": [
         19,
@@ -6652,7 +6652,7 @@
       "team": "Real Madrid",
       "position": 3,
       "value": 330000,
-      "priceIncrement": -10000,
+      "priceIncrement": 0,
       "status": "ok",
       "fitness": [
         null,
@@ -6707,8 +6707,8 @@
       "name": "Aimar",
       "team": "Osasuna",
       "position": 3,
-      "value": 3800000,
-      "priceIncrement": 70000,
+      "value": 3850000,
+      "priceIncrement": 50000,
       "status": "ok",
       "fitness": [
         11,
@@ -6724,7 +6724,7 @@
       "pointsAway": 5,
       "pointsLastSeason": 117,
       "owner": "Víctor Peña",
-      "clause": 7600000,
+      "clause": 7700000,
       "history": [
         {
           "season": "2026",
@@ -6738,7 +6738,7 @@
       "name": "Almeida",
       "team": "Racing",
       "position": 3,
-      "value": 960000,
+      "value": 980000,
       "priceIncrement": 20000,
       "status": "ok",
       "fitness": [
@@ -6756,14 +6756,20 @@
       "pointsLastSeason": 90,
       "owner": null,
       "clause": null,
-      "history": []
+      "history": [
+        {
+          "season": "2026",
+          "games": 22,
+          "points": 90
+        }
+      ]
     },
     {
       "id": 27960,
       "name": "Carmona",
       "team": "Sevilla",
       "position": 2,
-      "value": 290000,
+      "value": 280000,
       "priceIncrement": -10000,
       "status": "injured",
       "fitness": [
@@ -6844,8 +6850,8 @@
       "name": "Paredes",
       "team": "Athletic",
       "position": 2,
-      "value": 2080000,
-      "priceIncrement": -80000,
+      "value": 2030000,
+      "priceIncrement": -50000,
       "status": "ok",
       "fitness": [
         null,
@@ -6875,7 +6881,7 @@
       "name": "Marcos Alonso",
       "team": "Celta",
       "position": 2,
-      "value": 2100000,
+      "value": 2080000,
       "priceIncrement": -20000,
       "status": "warned",
       "fitness": [
@@ -6900,7 +6906,7 @@
       "name": "El Hilali",
       "team": "Espanyol",
       "position": 2,
-      "value": 3730000,
+      "value": 3740000,
       "priceIncrement": 10000,
       "status": "ok",
       "fitness": [
@@ -6918,15 +6924,21 @@
       "pointsLastSeason": 120,
       "owner": null,
       "clause": null,
-      "history": []
+      "history": [
+        {
+          "season": "2026",
+          "games": 36,
+          "points": 120
+        }
+      ]
     },
     {
       "id": 28115,
       "name": "Kike Salas",
       "team": "Sevilla",
       "position": 2,
-      "value": 7300000,
-      "priceIncrement": 100000,
+      "value": 7370000,
+      "priceIncrement": 70000,
       "status": "ok",
       "fitness": [
         9,
@@ -6942,7 +6954,7 @@
       "pointsAway": 39,
       "pointsLastSeason": 134,
       "owner": "Victor Ramos",
-      "clause": 14600000,
+      "clause": 14740000,
       "history": [
         {
           "season": "2026",
@@ -6956,7 +6968,7 @@
       "name": "Juan Cruz",
       "team": "Málaga",
       "position": 4,
-      "value": 410000,
+      "value": 400000,
       "priceIncrement": -10000,
       "status": "ok",
       "fitness": [
@@ -7006,7 +7018,7 @@
       "name": "Barrios",
       "team": "Atlético",
       "position": 3,
-      "value": 8110000,
+      "value": 8140000,
       "priceIncrement": 30000,
       "status": "ok",
       "fitness": [
@@ -7037,7 +7049,7 @@
       "name": "Pablo Durán",
       "team": "Celta",
       "position": 4,
-      "value": 1230000,
+      "value": 1210000,
       "priceIncrement": -20000,
       "status": "ok",
       "fitness": [
@@ -7087,8 +7099,8 @@
       "name": "Olasagasti",
       "team": "Levante",
       "position": 3,
-      "value": 3460000,
-      "priceIncrement": -10000,
+      "value": 3440000,
+      "priceIncrement": -20000,
       "status": "ok",
       "fitness": [
         5,
@@ -7118,8 +7130,8 @@
       "name": "Pape Gueye",
       "team": "Villarreal",
       "position": 3,
-      "value": 9260000,
-      "priceIncrement": 120000,
+      "value": 9400000,
+      "priceIncrement": 140000,
       "status": "ok",
       "fitness": [
         9,
@@ -7135,7 +7147,7 @@
       "pointsAway": 69,
       "pointsLastSeason": 175,
       "owner": "Cristian",
-      "clause": 18520000,
+      "clause": 18800000,
       "history": [
         {
           "season": "2026",
@@ -7149,8 +7161,8 @@
       "name": "Javi Guerra",
       "team": "Valencia",
       "position": 3,
-      "value": 3370000,
-      "priceIncrement": -10000,
+      "value": 3350000,
+      "priceIncrement": -20000,
       "status": "warned",
       "fitness": [
         6,
@@ -7199,8 +7211,8 @@
       "name": "Jauregizar",
       "team": "Athletic",
       "position": 3,
-      "value": 670000,
-      "priceIncrement": 10000,
+      "value": 690000,
+      "priceIncrement": 20000,
       "status": "ok",
       "fitness": [
         3,
@@ -7224,7 +7236,7 @@
       "name": "Fortuño",
       "team": "Espanyol",
       "position": 1,
-      "value": 6670000,
+      "value": 6730000,
       "priceIncrement": 60000,
       "status": "ok",
       "fitness": [
@@ -7249,8 +7261,8 @@
       "name": "Bellingham",
       "team": "Real Madrid",
       "position": 3,
-      "value": 22370000,
-      "priceIncrement": 100000,
+      "value": 22460000,
+      "priceIncrement": 90000,
       "status": "ok",
       "fitness": [
         15,
@@ -7274,8 +7286,8 @@
       "name": "Álvaro Valles",
       "team": "Betis",
       "position": 1,
-      "value": 5290000,
-      "priceIncrement": -30000,
+      "value": 5250000,
+      "priceIncrement": -40000,
       "status": "ok",
       "fitness": [
         2,
@@ -7299,7 +7311,7 @@
       "name": "Sergi Cardona",
       "team": "Villarreal",
       "position": 2,
-      "value": 1210000,
+      "value": 1230000,
       "priceIncrement": 20000,
       "status": "ok",
       "fitness": [
@@ -7324,8 +7336,8 @@
       "name": "Moleiro",
       "team": "Villarreal",
       "position": 3,
-      "value": 8050000,
-      "priceIncrement": 50000,
+      "value": 8110000,
+      "priceIncrement": 60000,
       "status": "ok",
       "fitness": [
         2,
@@ -7349,7 +7361,7 @@
       "name": "Bryan Zaragoza",
       "team": "Espanyol",
       "position": 4,
-      "value": 2060000,
+      "value": 2200000,
       "priceIncrement": 140000,
       "status": "ok",
       "fitness": [
@@ -7374,7 +7386,7 @@
       "name": "Abqar",
       "team": "Getafe",
       "position": 2,
-      "value": 280000,
+      "value": 270000,
       "priceIncrement": -10000,
       "status": "ok",
       "fitness": [
@@ -7430,7 +7442,7 @@
       "name": "Abde Rebbach",
       "team": "Alavés",
       "position": 2,
-      "value": 1140000,
+      "value": 1130000,
       "priceIncrement": -10000,
       "status": "sanctioned",
       "fitness": [
@@ -7455,8 +7467,8 @@
       "name": "Giuliano Simeone",
       "team": "Atlético",
       "position": 3,
-      "value": 10300000,
-      "priceIncrement": 10000,
+      "value": 10330000,
+      "priceIncrement": 30000,
       "status": "ok",
       "fitness": [
         4,
@@ -7480,7 +7492,7 @@
       "name": "Arnau Ortiz",
       "team": "Atlético",
       "position": 4,
-      "value": 620000,
+      "value": 660000,
       "priceIncrement": 40000,
       "status": "ok",
       "fitness": [
@@ -7505,8 +7517,8 @@
       "name": "Santiago Mouriño",
       "team": "Villarreal",
       "position": 2,
-      "value": 2680000,
-      "priceIncrement": 30000,
+      "value": 2700000,
+      "priceIncrement": 20000,
       "status": "ok",
       "fitness": [
         5,
@@ -7536,8 +7548,8 @@
       "name": "Arda Güler",
       "team": "Real Madrid",
       "position": 3,
-      "value": 21070000,
-      "priceIncrement": 100000,
+      "value": 21210000,
+      "priceIncrement": 140000,
       "status": "ok",
       "fitness": [
         14,
@@ -7553,7 +7565,7 @@
       "pointsAway": 101,
       "pointsLastSeason": 210,
       "owner": "Victor Ramos",
-      "clause": 42140000,
+      "clause": 42420000,
       "history": [
         {
           "season": "2026",
@@ -7567,8 +7579,8 @@
       "name": "Mikel Rodriguez",
       "team": "Alavés",
       "position": 3,
-      "value": 430000,
-      "priceIncrement": -30000,
+      "value": 410000,
+      "priceIncrement": -20000,
       "status": "injured",
       "fitness": [
         "injured",
@@ -7592,7 +7604,7 @@
       "name": "Dotor",
       "team": "Málaga",
       "position": 3,
-      "value": 1010000,
+      "value": 1000000,
       "priceIncrement": -10000,
       "status": "doubt",
       "fitness": [
@@ -7642,8 +7654,8 @@
       "name": "Fermín",
       "team": "Barcelona",
       "position": 3,
-      "value": 18030000,
-      "priceIncrement": 110000,
+      "value": 18170000,
+      "priceIncrement": 140000,
       "status": "warned",
       "fitness": [
         6,
@@ -7692,7 +7704,7 @@
       "name": "Starfelt",
       "team": "Celta",
       "position": 2,
-      "value": 480000,
+      "value": 470000,
       "priceIncrement": -10000,
       "status": "doubt",
       "fitness": [
@@ -7717,7 +7729,7 @@
       "name": "Hugo González",
       "team": "Celta",
       "position": 4,
-      "value": 620000,
+      "value": 610000,
       "priceIncrement": -10000,
       "status": "ok",
       "fitness": [
@@ -7798,7 +7810,7 @@
       "name": "Álvaro Carreras",
       "team": "Real Madrid",
       "position": 2,
-      "value": 530000,
+      "value": 520000,
       "priceIncrement": -10000,
       "status": "ok",
       "fitness": [
@@ -7823,8 +7835,8 @@
       "name": "Adrià Altimira",
       "team": "Deportivo",
       "position": 2,
-      "value": 1440000,
-      "priceIncrement": -20000,
+      "value": 1430000,
+      "priceIncrement": -10000,
       "status": "ok",
       "fitness": [
         2,
@@ -7840,7 +7852,7 @@
       "pointsAway": 33,
       "pointsLastSeason": 5,
       "owner": "Jordi",
-      "clause": 2880000,
+      "clause": 2860000,
       "history": [
         {
           "season": "2026",
@@ -7854,8 +7866,8 @@
       "name": "Aramburu",
       "team": "Real Sociedad",
       "position": 2,
-      "value": 1430000,
-      "priceIncrement": -20000,
+      "value": 1420000,
+      "priceIncrement": -10000,
       "status": "ok",
       "fitness": [
         0,
@@ -7879,8 +7891,8 @@
       "name": "Johnny",
       "team": "Atlético",
       "position": 3,
-      "value": 2280000,
-      "priceIncrement": -40000,
+      "value": 2250000,
+      "priceIncrement": -30000,
       "status": "warned",
       "fitness": [
         3,
@@ -7904,7 +7916,7 @@
       "name": "Batalla",
       "team": "Rayo Vallecano",
       "position": 1,
-      "value": 700000,
+      "value": 730000,
       "priceIncrement": 30000,
       "status": "doubt",
       "fitness": [
@@ -7930,7 +7942,7 @@
       "team": "Celta",
       "position": 3,
       "value": 1050000,
-      "priceIncrement": -10000,
+      "priceIncrement": 0,
       "status": "ok",
       "fitness": [
         3,
@@ -7954,8 +7966,8 @@
       "name": "Agoumé",
       "team": "Sevilla",
       "position": 3,
-      "value": 4620000,
-      "priceIncrement": 10000,
+      "value": 4650000,
+      "priceIncrement": 30000,
       "status": "sanctioned",
       "fitness": [
         8,
@@ -7971,7 +7983,7 @@
       "pointsAway": 42,
       "pointsLastSeason": 135,
       "owner": "Victor Ramos",
-      "clause": 9240000,
+      "clause": 9300000,
       "history": [
         {
           "season": "2026",
@@ -7985,7 +7997,7 @@
       "name": "Isaac Romero",
       "team": "Sevilla",
       "position": 4,
-      "value": 2300000,
+      "value": 2290000,
       "priceIncrement": -10000,
       "status": "warned",
       "fitness": [
@@ -8016,8 +8028,8 @@
       "name": "Etta Eyong",
       "team": "Levante",
       "position": 4,
-      "value": 1200000,
-      "priceIncrement": -30000,
+      "value": 1180000,
+      "priceIncrement": -20000,
       "status": "ok",
       "fitness": [
         3,
@@ -8047,8 +8059,8 @@
       "name": "Cubarsí",
       "team": "Barcelona",
       "position": 2,
-      "value": 8860000,
-      "priceIncrement": 60000,
+      "value": 8910000,
+      "priceIncrement": 50000,
       "status": "ok",
       "fitness": [
         9,
@@ -8065,14 +8077,20 @@
       "pointsLastSeason": 179,
       "owner": null,
       "clause": null,
-      "history": []
+      "history": [
+        {
+          "season": "2026",
+          "games": 31,
+          "points": 179
+        }
+      ]
     },
     {
       "id": 32460,
       "name": "Héctor Fort",
       "team": "Real Sociedad",
       "position": 2,
-      "value": 880000,
+      "value": 870000,
       "priceIncrement": -10000,
       "status": "ok",
       "fitness": [
@@ -8098,7 +8116,7 @@
       "team": "Getafe",
       "position": 2,
       "value": 230000,
-      "priceIncrement": -10000,
+      "priceIncrement": 0,
       "status": "ok",
       "fitness": [
         null,
@@ -8122,8 +8140,8 @@
       "name": "Marc Casadó",
       "team": "Deportivo",
       "position": 3,
-      "value": 2520000,
-      "priceIncrement": -50000,
+      "value": 2490000,
+      "priceIncrement": -30000,
       "status": "ok",
       "fitness": [
         4,
@@ -8172,7 +8190,7 @@
       "name": "Jon Martín",
       "team": "Real Sociedad",
       "position": 2,
-      "value": 2710000,
+      "value": 2690000,
       "priceIncrement": -20000,
       "status": "warned",
       "fitness": [
@@ -8203,7 +8221,7 @@
       "name": "Rueda",
       "team": "Celta",
       "position": 2,
-      "value": 1170000,
+      "value": 1160000,
       "priceIncrement": -10000,
       "status": "warned",
       "fitness": [
@@ -8228,7 +8246,7 @@
       "name": "Lago",
       "team": "Celta",
       "position": 2,
-      "value": 1470000,
+      "value": 1460000,
       "priceIncrement": -10000,
       "status": "ok",
       "fitness": [
@@ -8253,8 +8271,8 @@
       "name": "Uche",
       "team": "Getafe",
       "position": 4,
-      "value": 530000,
-      "priceIncrement": -20000,
+      "value": 520000,
+      "priceIncrement": -10000,
       "status": "injured",
       "fitness": [
         "injured",
@@ -8278,7 +8296,7 @@
       "name": "Ejuke",
       "team": "Sevilla",
       "position": 4,
-      "value": 2610000,
+      "value": 2580000,
       "priceIncrement": -30000,
       "status": "ok",
       "fitness": [
@@ -8328,8 +8346,8 @@
       "name": "Boyomo",
       "team": "Osasuna",
       "position": 2,
-      "value": 1110000,
-      "priceIncrement": -30000,
+      "value": 1090000,
+      "priceIncrement": -20000,
       "status": "sanctioned",
       "fitness": [
         -4,
@@ -8353,8 +8371,8 @@
       "name": "Raúl Moro",
       "team": "Osasuna",
       "position": 4,
-      "value": 1080000,
-      "priceIncrement": -20000,
+      "value": 1070000,
+      "priceIncrement": -10000,
       "status": "ok",
       "fitness": [
         2,
@@ -8378,7 +8396,7 @@
       "name": "Endrick",
       "team": "Real Madrid",
       "position": 4,
-      "value": 700000,
+      "value": 690000,
       "priceIncrement": -10000,
       "status": "ok",
       "fitness": [
@@ -8428,7 +8446,7 @@
       "name": "Javi Rodríguez",
       "team": "Celta",
       "position": 2,
-      "value": 1490000,
+      "value": 1470000,
       "priceIncrement": -20000,
       "status": "ok",
       "fitness": [
@@ -8459,7 +8477,7 @@
       "name": "Pedro Felipe",
       "team": "Racing",
       "position": 2,
-      "value": 820000,
+      "value": 810000,
       "priceIncrement": -10000,
       "status": "ok",
       "fitness": [
@@ -8509,8 +8527,8 @@
       "name": "Rosier",
       "team": "Osasuna",
       "position": 2,
-      "value": 1860000,
-      "priceIncrement": -30000,
+      "value": 1840000,
+      "priceIncrement": -20000,
       "status": "warned",
       "fitness": [
         4,
@@ -8534,8 +8552,8 @@
       "name": "Bretones",
       "team": "Osasuna",
       "position": 2,
-      "value": 570000,
-      "priceIncrement": 0,
+      "value": 560000,
+      "priceIncrement": -10000,
       "status": "ok",
       "fitness": [
         null,
@@ -8559,7 +8577,7 @@
       "name": "Marc Bernal",
       "team": "Barcelona",
       "position": 3,
-      "value": 2000000,
+      "value": 1970000,
       "priceIncrement": -30000,
       "status": "ok",
       "fitness": [
@@ -8585,7 +8603,7 @@
       "team": "Rayo Vallecano",
       "position": 2,
       "value": 200000,
-      "priceIncrement": -10000,
+      "priceIncrement": 0,
       "status": "ok",
       "fitness": [
         0,
@@ -8609,8 +8627,8 @@
       "name": "Gerard Martín",
       "team": "Barcelona",
       "position": 2,
-      "value": 6370000,
-      "priceIncrement": -50000,
+      "value": 6350000,
+      "priceIncrement": -20000,
       "status": "sanctioned",
       "fitness": [
         -2,
@@ -8634,7 +8652,7 @@
       "name": "Peque",
       "team": "Sevilla",
       "position": 3,
-      "value": 390000,
+      "value": 380000,
       "priceIncrement": -10000,
       "status": "injured",
       "fitness": [
@@ -8709,7 +8727,7 @@
       "name": "Novoa",
       "team": "Alavés",
       "position": 2,
-      "value": 360000,
+      "value": 350000,
       "priceIncrement": -10000,
       "status": "injured",
       "fitness": [
@@ -8734,7 +8752,7 @@
       "name": "Luka Sucic",
       "team": "Real Sociedad",
       "position": 3,
-      "value": 8650000,
+      "value": 8690000,
       "priceIncrement": 40000,
       "status": "warned",
       "fitness": [
@@ -8751,7 +8769,7 @@
       "pointsAway": 71,
       "pointsLastSeason": 91,
       "owner": "carlos Heredia",
-      "clause": 17300000,
+      "clause": 17380000,
       "history": [
         {
           "season": "2026",
@@ -8765,8 +8783,8 @@
       "name": "Pépé",
       "team": "Villarreal",
       "position": 4,
-      "value": 4900000,
-      "priceIncrement": 140000,
+      "value": 5050000,
+      "priceIncrement": 150000,
       "status": "ok",
       "fitness": [
         6,
@@ -8815,8 +8833,8 @@
       "name": "Dani Olmo",
       "team": "Barcelona",
       "position": 3,
-      "value": 13710000,
-      "priceIncrement": 160000,
+      "value": 13860000,
+      "priceIncrement": 150000,
       "status": "ok",
       "fitness": [
         6,
@@ -8846,8 +8864,8 @@
       "name": "Julián Alvarez",
       "team": "Atlético",
       "position": 4,
-      "value": 11000000,
-      "priceIncrement": -30000,
+      "value": 10960000,
+      "priceIncrement": -40000,
       "status": "ok",
       "fitness": [
         "injured",
@@ -8863,7 +8881,7 @@
       "pointsAway": 54,
       "pointsLastSeason": 152,
       "owner": "Cristian",
-      "clause": 22000000,
+      "clause": 21920000,
       "history": [
         {
           "season": "2026",
@@ -8877,8 +8895,8 @@
       "name": "David Otorbi",
       "team": "Valencia",
       "position": 4,
-      "value": 1140000,
-      "priceIncrement": -20000,
+      "value": 1130000,
+      "priceIncrement": -10000,
       "status": "ok",
       "fitness": [
         1,
@@ -8903,7 +8921,7 @@
       "team": "Barcelona",
       "position": 1,
       "value": 280000,
-      "priceIncrement": -10000,
+      "priceIncrement": 0,
       "status": "ok",
       "fitness": [
         null,
@@ -8927,8 +8945,8 @@
       "name": "Luiz Júnior",
       "team": "Villarreal",
       "position": 1,
-      "value": 1220000,
-      "priceIncrement": 30000,
+      "value": 1240000,
+      "priceIncrement": 20000,
       "status": "ok",
       "fitness": [
         6,
@@ -8952,7 +8970,7 @@
       "name": "Logan Costa",
       "team": "Villarreal",
       "position": 2,
-      "value": 3200000,
+      "value": 3240000,
       "priceIncrement": 40000,
       "status": "ok",
       "fitness": [
@@ -8977,8 +8995,8 @@
       "name": "Toni Martínez",
       "team": "Alavés",
       "position": 4,
-      "value": 5010000,
-      "priceIncrement": 200000,
+      "value": 5200000,
+      "priceIncrement": 190000,
       "status": "ok",
       "fitness": [
         11,
@@ -9027,7 +9045,7 @@
       "name": "Óskarsson",
       "team": "Real Sociedad",
       "position": 4,
-      "value": 2880000,
+      "value": 2850000,
       "priceIncrement": -30000,
       "status": "ok",
       "fitness": [
@@ -9077,7 +9095,7 @@
       "name": "Pau Navarro",
       "team": "Villarreal",
       "position": 2,
-      "value": 480000,
+      "value": 470000,
       "priceIncrement": -10000,
       "status": "ok",
       "fitness": [
@@ -9102,7 +9120,7 @@
       "name": "Peio Canales",
       "team": "Athletic",
       "position": 3,
-      "value": 1690000,
+      "value": 1680000,
       "priceIncrement": -10000,
       "status": "ok",
       "fitness": [
@@ -9128,7 +9146,7 @@
       "team": "Real Madrid",
       "position": 2,
       "value": 230000,
-      "priceIncrement": -10000,
+      "priceIncrement": 0,
       "status": "injured",
       "fitness": [
         "injured",
@@ -9202,7 +9220,7 @@
       "name": "Pablo Ramón",
       "team": "Racing",
       "position": 2,
-      "value": 840000,
+      "value": 830000,
       "priceIncrement": -10000,
       "status": "doubt",
       "fitness": [
@@ -9277,8 +9295,8 @@
       "name": "Rubén Vargas",
       "team": "Sevilla",
       "position": 4,
-      "value": 4410000,
-      "priceIncrement": 130000,
+      "value": 4580000,
+      "priceIncrement": 170000,
       "status": "ok",
       "fitness": [
         10,
@@ -9302,8 +9320,8 @@
       "name": "Roberto Fernández",
       "team": "Espanyol",
       "position": 4,
-      "value": 8590000,
-      "priceIncrement": 150000,
+      "value": 8730000,
+      "priceIncrement": 140000,
       "status": "ok",
       "fitness": [
         10,
@@ -9319,7 +9337,7 @@
       "pointsAway": 71,
       "pointsLastSeason": 130,
       "owner": "Jordi",
-      "clause": 17180000,
+      "clause": 17460000,
       "history": [
         {
           "season": "2026",
@@ -9333,8 +9351,8 @@
       "name": "Adrián Niño",
       "team": "Málaga",
       "position": 4,
-      "value": 5620000,
-      "priceIncrement": 60000,
+      "value": 5690000,
+      "priceIncrement": 70000,
       "status": "ok",
       "fitness": [
         18,
@@ -9358,7 +9376,7 @@
       "name": "Pablo García",
       "team": "Racing",
       "position": 4,
-      "value": 2320000,
+      "value": 2340000,
       "priceIncrement": 20000,
       "status": "doubt",
       "fitness": [
@@ -9408,8 +9426,8 @@
       "name": "Antony",
       "team": "Betis",
       "position": 4,
-      "value": 4740000,
-      "priceIncrement": 20000,
+      "value": 4770000,
+      "priceIncrement": 30000,
       "status": "doubt",
       "fitness": [
         "injured",
@@ -9433,7 +9451,7 @@
       "name": "Aznou",
       "team": "Málaga",
       "position": 2,
-      "value": 160000,
+      "value": 150000,
       "priceIncrement": -10000,
       "status": "ok",
       "fitness": [
@@ -9459,7 +9477,7 @@
       "team": "Real Sociedad",
       "position": 2,
       "value": 190000,
-      "priceIncrement": -10000,
+      "priceIncrement": 0,
       "status": "ok",
       "fitness": [
         null,
@@ -9514,8 +9532,8 @@
       "name": "Deossa",
       "team": "Betis",
       "position": 3,
-      "value": 3200000,
-      "priceIncrement": 60000,
+      "value": 3270000,
+      "priceIncrement": 70000,
       "status": "ok",
       "fitness": [
         12,
@@ -9564,7 +9582,7 @@
       "name": "Requena",
       "team": "Levante",
       "position": 3,
-      "value": 2140000,
+      "value": 2130000,
       "priceIncrement": -10000,
       "status": "ok",
       "fitness": [
@@ -9589,8 +9607,8 @@
       "name": "Huijsen",
       "team": "Real Madrid",
       "position": 2,
-      "value": 8340000,
-      "priceIncrement": 50000,
+      "value": 8380000,
+      "priceIncrement": 40000,
       "status": "doubt",
       "fitness": [
         "doubt",
@@ -9620,7 +9638,7 @@
       "name": "Trent",
       "team": "Real Madrid",
       "position": 2,
-      "value": 790000,
+      "value": 780000,
       "priceIncrement": -10000,
       "status": "ok",
       "fitness": [
@@ -9645,7 +9663,7 @@
       "name": "Yusi",
       "team": "Alavés",
       "position": 2,
-      "value": 420000,
+      "value": 410000,
       "priceIncrement": -10000,
       "status": "ok",
       "fitness": [
@@ -9701,7 +9719,7 @@
       "name": "Radu",
       "team": "Celta",
       "position": 1,
-      "value": 2990000,
+      "value": 2980000,
       "priceIncrement": -10000,
       "status": "ok",
       "fitness": [
@@ -9732,7 +9750,7 @@
       "name": "Marcos Fernández",
       "team": "Espanyol",
       "position": 4,
-      "value": 670000,
+      "value": 660000,
       "priceIncrement": -10000,
       "status": "ok",
       "fitness": [
@@ -9782,8 +9800,8 @@
       "name": "Espí",
       "team": "Real Madrid",
       "position": 4,
-      "value": 1590000,
-      "priceIncrement": -30000,
+      "value": 1570000,
+      "priceIncrement": -20000,
       "status": "ok",
       "fitness": [
         null,
@@ -9857,8 +9875,8 @@
       "name": "Marc Aguado",
       "team": "Elche",
       "position": 3,
-      "value": 790000,
-      "priceIncrement": -20000,
+      "value": 780000,
+      "priceIncrement": -10000,
       "status": "ok",
       "fitness": [
         3,
@@ -9889,7 +9907,7 @@
       "team": "Celta",
       "position": 2,
       "value": 360000,
-      "priceIncrement": -10000,
+      "priceIncrement": 0,
       "status": "doubt",
       "fitness": [
         "doubt",
@@ -9970,7 +9988,7 @@
       "team": "Atlético",
       "position": 3,
       "value": 310000,
-      "priceIncrement": -10000,
+      "priceIncrement": 0,
       "status": "ok",
       "fitness": [
         null,
@@ -10025,8 +10043,8 @@
       "name": "Kochorashvili",
       "team": "Sevilla",
       "position": 3,
-      "value": 1880000,
-      "priceIncrement": 120000,
+      "value": 1990000,
+      "priceIncrement": 110000,
       "status": "ok",
       "fitness": [
         14,
@@ -10050,8 +10068,8 @@
       "name": "De la Fuente",
       "team": "Levante",
       "position": 2,
-      "value": 4420000,
-      "priceIncrement": 30000,
+      "value": 4460000,
+      "priceIncrement": 40000,
       "status": "warned",
       "fitness": [
         4,
@@ -10067,7 +10085,7 @@
       "pointsAway": 47,
       "pointsLastSeason": 163,
       "owner": "Pedro",
-      "clause": 8840000,
+      "clause": 8920000,
       "history": [
         {
           "season": "2026",
@@ -10107,7 +10125,7 @@
       "team": "Levante",
       "position": 4,
       "value": 210000,
-      "priceIncrement": -10000,
+      "priceIncrement": 0,
       "status": "ok",
       "fitness": [
         0,
@@ -10131,7 +10149,7 @@
       "name": "Pablo Campos",
       "team": "Levante",
       "position": 1,
-      "value": 380000,
+      "value": 370000,
       "priceIncrement": -10000,
       "status": "ok",
       "fitness": [
@@ -10162,7 +10180,7 @@
       "name": "Gorrotxategi",
       "team": "Real Sociedad",
       "position": 3,
-      "value": 1120000,
+      "value": 1110000,
       "priceIncrement": -10000,
       "status": "doubt",
       "fitness": [
@@ -10193,7 +10211,7 @@
       "name": "Rincón",
       "team": "Athletic",
       "position": 2,
-      "value": 1010000,
+      "value": 1000000,
       "priceIncrement": -10000,
       "status": "ok",
       "fitness": [
@@ -10218,7 +10236,7 @@
       "name": "Faye",
       "team": "Celta",
       "position": 2,
-      "value": 220000,
+      "value": 210000,
       "priceIncrement": -10000,
       "status": "ok",
       "fitness": [
@@ -10243,8 +10261,8 @@
       "name": "Castrín",
       "team": "Sevilla",
       "position": 2,
-      "value": 2880000,
-      "priceIncrement": 120000,
+      "value": 3020000,
+      "priceIncrement": 140000,
       "status": "ok",
       "fitness": [
         6,
@@ -10343,8 +10361,8 @@
       "name": "Suazo",
       "team": "Sevilla",
       "position": 2,
-      "value": 4360000,
-      "priceIncrement": 80000,
+      "value": 4420000,
+      "priceIncrement": 60000,
       "status": "warned",
       "fitness": [
         9,
@@ -10360,7 +10378,7 @@
       "pointsAway": 35,
       "pointsLastSeason": 97,
       "owner": "Víctor Peña",
-      "clause": 8720000,
+      "clause": 8840000,
       "history": [
         {
           "season": "2026",
@@ -10374,7 +10392,7 @@
       "name": "Roony",
       "team": "Barcelona",
       "position": 4,
-      "value": 280000,
+      "value": 270000,
       "priceIncrement": -10000,
       "status": "injured",
       "fitness": [
@@ -10430,7 +10448,7 @@
       "name": "Hancko",
       "team": "Atlético",
       "position": 2,
-      "value": 5280000,
+      "value": 5300000,
       "priceIncrement": 20000,
       "status": "ok",
       "fitness": [
@@ -10455,7 +10473,7 @@
       "name": "Dolan",
       "team": "Espanyol",
       "position": 2,
-      "value": 990000,
+      "value": 970000,
       "priceIncrement": -20000,
       "status": "ok",
       "fitness": [
@@ -10480,7 +10498,7 @@
       "name": "Valentín Gómez",
       "team": "Betis",
       "position": 2,
-      "value": 530000,
+      "value": 520000,
       "priceIncrement": -10000,
       "status": "ok",
       "fitness": [
@@ -10586,8 +10604,8 @@
       "name": "Odysseas",
       "team": "Sevilla",
       "position": 1,
-      "value": 2030000,
-      "priceIncrement": 10000,
+      "value": 2050000,
+      "priceIncrement": 20000,
       "status": "ok",
       "fitness": [
         7,
@@ -10611,7 +10629,7 @@
       "name": "Redondo",
       "team": "Elche",
       "position": 3,
-      "value": 1090000,
+      "value": 1080000,
       "priceIncrement": -10000,
       "status": "ok",
       "fitness": [
@@ -10642,7 +10660,7 @@
       "name": "Gulácsi",
       "team": "Villarreal",
       "position": 1,
-      "value": 1160000,
+      "value": 1130000,
       "priceIncrement": -30000,
       "status": "ok",
       "fitness": [
@@ -10693,7 +10711,7 @@
       "team": "Elche",
       "position": 3,
       "value": 260000,
-      "priceIncrement": -10000,
+      "priceIncrement": 0,
       "status": "ok",
       "fitness": [
         null,
@@ -10717,8 +10735,8 @@
       "name": "Veiga",
       "team": "Villarreal",
       "position": 2,
-      "value": 2280000,
-      "priceIncrement": -20000,
+      "value": 2250000,
+      "priceIncrement": -30000,
       "status": "doubt",
       "fitness": [
         "doubt",
@@ -10748,7 +10766,7 @@
       "name": "Riedel",
       "team": "Espanyol",
       "position": 2,
-      "value": 1490000,
+      "value": 1500000,
       "priceIncrement": 10000,
       "status": "ok",
       "fitness": [
@@ -10773,8 +10791,8 @@
       "name": "Oluwaseyi",
       "team": "Villarreal",
       "position": 4,
-      "value": 950000,
-      "priceIncrement": -30000,
+      "value": 930000,
+      "priceIncrement": -20000,
       "status": "ok",
       "fitness": [
         null,
@@ -10848,8 +10866,8 @@
       "name": "Mikautadze",
       "team": "Villarreal",
       "position": 4,
-      "value": 8780000,
-      "priceIncrement": 180000,
+      "value": 8940000,
+      "priceIncrement": 160000,
       "status": "ok",
       "fitness": [
         17,
@@ -10929,7 +10947,7 @@
       "name": "Sierra",
       "team": "Sevilla",
       "position": 4,
-      "value": 1920000,
+      "value": 2000000,
       "priceIncrement": 80000,
       "status": "doubt",
       "fitness": [
@@ -10960,7 +10978,7 @@
       "name": "Maciá",
       "team": "Villarreal",
       "position": 3,
-      "value": 1060000,
+      "value": 1050000,
       "priceIncrement": -10000,
       "status": "ok",
       "fitness": [
@@ -10977,7 +10995,7 @@
       "pointsAway": 24,
       "pointsLastSeason": 11,
       "owner": "carlos Heredia",
-      "clause": 2120000,
+      "clause": 2100000,
       "history": [
         {
           "season": "2026",
@@ -11078,7 +11096,7 @@
       "name": "Thiago Fernández",
       "team": "Levante",
       "position": 4,
-      "value": 1160000,
+      "value": 1150000,
       "priceIncrement": -10000,
       "status": "ok",
       "fitness": [
@@ -11109,7 +11127,7 @@
       "name": "Julio Díaz",
       "team": "Sevilla",
       "position": 2,
-      "value": 290000,
+      "value": 280000,
       "priceIncrement": -10000,
       "status": "ok",
       "fitness": [
@@ -11165,7 +11183,7 @@
       "name": "Satriano",
       "team": "Getafe",
       "position": 4,
-      "value": 2410000,
+      "value": 2380000,
       "priceIncrement": -30000,
       "status": "ok",
       "fitness": [
@@ -11196,7 +11214,7 @@
       "name": "Boselli",
       "team": "Getafe",
       "position": 2,
-      "value": 590000,
+      "value": 580000,
       "priceIncrement": -10000,
       "status": "ok",
       "fitness": [
@@ -11221,7 +11239,7 @@
       "name": "Zaid Romero",
       "team": "Getafe",
       "position": 2,
-      "value": 1390000,
+      "value": 1400000,
       "priceIncrement": 10000,
       "status": "ok",
       "fitness": [
@@ -11246,7 +11264,7 @@
       "name": "Hugo Burcio",
       "team": "Celta",
       "position": 3,
-      "value": 480000,
+      "value": 490000,
       "priceIncrement": 10000,
       "status": "ok",
       "fitness": [
@@ -11271,7 +11289,7 @@
       "name": "Cepeda",
       "team": "Elche",
       "position": 4,
-      "value": 1070000,
+      "value": 1050000,
       "priceIncrement": -20000,
       "status": "ok",
       "fitness": [
@@ -11302,7 +11320,7 @@
       "name": "Ángel Pérez",
       "team": "Alavés",
       "position": 2,
-      "value": 5930000,
+      "value": 6050000,
       "priceIncrement": 120000,
       "status": "warned",
       "fitness": [
@@ -11319,7 +11337,7 @@
       "pointsAway": 33,
       "pointsLastSeason": 60,
       "owner": "Pedro",
-      "clause": 11860000,
+      "clause": 12100000,
       "history": [
         {
           "season": "2026",
@@ -11333,7 +11351,7 @@
       "name": "Freeman",
       "team": "Villarreal",
       "position": 2,
-      "value": 3240000,
+      "value": 3260000,
       "priceIncrement": 20000,
       "status": "ok",
       "fitness": [
@@ -11364,8 +11382,8 @@
       "name": "Koski",
       "team": "Alavés",
       "position": 2,
-      "value": 1860000,
-      "priceIncrement": 20000,
+      "value": 1870000,
+      "priceIncrement": 10000,
       "status": "ok",
       "fitness": [
         6,
@@ -11389,7 +11407,7 @@
       "name": "Lookman",
       "team": "Atlético",
       "position": 4,
-      "value": 1520000,
+      "value": 1550000,
       "priceIncrement": 30000,
       "status": "doubt",
       "fitness": [
@@ -11436,8 +11454,8 @@
       "pointsHome": 11,
       "pointsAway": 5,
       "pointsLastSeason": 36,
-      "owner": null,
-      "clause": null,
+      "owner": "Víctor Peña",
+      "clause": 600000,
       "history": [
         {
           "season": "2026",
@@ -11476,7 +11494,7 @@
       "name": "Sangaré",
       "team": "Elche",
       "position": 2,
-      "value": 1710000,
+      "value": 1690000,
       "priceIncrement": -20000,
       "status": "ok",
       "fitness": [
@@ -11502,7 +11520,7 @@
       "team": "Real Sociedad",
       "position": 4,
       "value": 350000,
-      "priceIncrement": -10000,
+      "priceIncrement": 0,
       "status": "doubt",
       "fitness": [
         "doubt",
@@ -11526,7 +11544,7 @@
       "name": "Espart",
       "team": "Barcelona",
       "position": 2,
-      "value": 3430000,
+      "value": 3500000,
       "priceIncrement": 70000,
       "status": "ok",
       "fitness": [
@@ -11551,8 +11569,8 @@
       "name": "Iker Luque",
       "team": "Racing",
       "position": 4,
-      "value": 2730000,
-      "priceIncrement": -100000,
+      "value": 2640000,
+      "priceIncrement": -90000,
       "status": "ok",
       "fitness": [
         1,
@@ -11576,7 +11594,7 @@
       "name": "Sangante",
       "team": "Sevilla",
       "position": 2,
-      "value": 350000,
+      "value": 340000,
       "priceIncrement": -10000,
       "status": "ok",
       "fitness": [
@@ -11601,7 +11619,7 @@
       "name": "Nsongo",
       "team": "Deportivo",
       "position": 4,
-      "value": 3890000,
+      "value": 3910000,
       "priceIncrement": 20000,
       "status": "ok",
       "fitness": [
@@ -11651,8 +11669,8 @@
       "name": "Quagliata",
       "team": "Deportivo",
       "position": 2,
-      "value": 1970000,
-      "priceIncrement": 30000,
+      "value": 1990000,
+      "priceIncrement": 20000,
       "status": "warned",
       "fitness": [
         2,
@@ -11668,7 +11686,7 @@
       "pointsAway": 25,
       "pointsLastSeason": null,
       "owner": "carlos Heredia",
-      "clause": 3940000,
+      "clause": 3980000,
       "history": []
     },
     {
@@ -11701,8 +11719,8 @@
       "name": "Loureiro",
       "team": "Deportivo",
       "position": 2,
-      "value": 2200000,
-      "priceIncrement": 50000,
+      "value": 2240000,
+      "priceIncrement": 40000,
       "status": "ok",
       "fitness": [
         4,
@@ -11726,7 +11744,7 @@
       "name": "Mario Soriano",
       "team": "Deportivo",
       "position": 3,
-      "value": 5250000,
+      "value": 5190000,
       "priceIncrement": -60000,
       "status": "ok",
       "fitness": [
@@ -11743,7 +11761,7 @@
       "pointsAway": 44,
       "pointsLastSeason": null,
       "owner": "Víctor Peña",
-      "clause": 10500000,
+      "clause": 10380000,
       "history": []
     },
     {
@@ -11801,7 +11819,7 @@
       "name": "David Mella",
       "team": "Deportivo",
       "position": 4,
-      "value": 1610000,
+      "value": 1670000,
       "priceIncrement": 60000,
       "status": "ok",
       "fitness": [
@@ -11876,8 +11894,8 @@
       "name": "Yeremay",
       "team": "Deportivo",
       "position": 4,
-      "value": 4330000,
-      "priceIncrement": -100000,
+      "value": 4250000,
+      "priceIncrement": -80000,
       "status": "ok",
       "fitness": [
         2,
@@ -11901,7 +11919,7 @@
       "name": "Noubi",
       "team": "Deportivo",
       "position": 2,
-      "value": 570000,
+      "value": 560000,
       "priceIncrement": -10000,
       "status": "ok",
       "fitness": [
@@ -11926,8 +11944,8 @@
       "name": "Bernardo Silva",
       "team": "Real Madrid",
       "position": 3,
-      "value": 4430000,
-      "priceIncrement": 20000,
+      "value": 4440000,
+      "priceIncrement": 10000,
       "status": "ok",
       "fitness": [
         3,
@@ -11951,7 +11969,7 @@
       "name": "Konaté",
       "team": "Real Madrid",
       "position": 2,
-      "value": 5510000,
+      "value": 5540000,
       "priceIncrement": 30000,
       "status": "warned",
       "fitness": [
@@ -12051,8 +12069,8 @@
       "name": "Rafita",
       "team": "Málaga",
       "position": 2,
-      "value": 850000,
-      "priceIncrement": -20000,
+      "value": 840000,
+      "priceIncrement": -10000,
       "status": "injured",
       "fitness": [
         "injured",
@@ -12126,7 +12144,7 @@
       "name": "Izan Merino",
       "team": "Málaga",
       "position": 3,
-      "value": 510000,
+      "value": 500000,
       "priceIncrement": -10000,
       "status": "ok",
       "fitness": [
@@ -12176,7 +12194,7 @@
       "name": "Alfonso Herrero",
       "team": "Málaga",
       "position": 1,
-      "value": 1570000,
+      "value": 1550000,
       "priceIncrement": -20000,
       "status": "ok",
       "fitness": [
@@ -12226,7 +12244,7 @@
       "name": "Diatta",
       "team": "Villarreal",
       "position": 3,
-      "value": 170000,
+      "value": 160000,
       "priceIncrement": -10000,
       "status": "injured",
       "fitness": [
@@ -12251,8 +12269,8 @@
       "name": "Gordon",
       "team": "Barcelona",
       "position": 4,
-      "value": 13570000,
-      "priceIncrement": 40000,
+      "value": 13620000,
+      "priceIncrement": 50000,
       "status": "ok",
       "fitness": [
         5,
@@ -12268,7 +12286,7 @@
       "pointsAway": 36,
       "pointsLastSeason": null,
       "owner": "Víctor Peña",
-      "clause": 27140000,
+      "clause": 27240000,
       "history": []
     },
     {
@@ -12276,7 +12294,7 @@
       "name": "Sergio Martínez",
       "team": "Real Madrid",
       "position": 3,
-      "value": 480000,
+      "value": 470000,
       "priceIncrement": -10000,
       "status": "ok",
       "fitness": [
@@ -12326,7 +12344,7 @@
       "name": "Arana",
       "team": "Racing",
       "position": 4,
-      "value": 230000,
+      "value": 220000,
       "priceIncrement": -10000,
       "status": "ok",
       "fitness": [
@@ -12351,7 +12369,7 @@
       "name": "Hernando",
       "team": "Racing",
       "position": 2,
-      "value": 420000,
+      "value": 410000,
       "priceIncrement": -10000,
       "status": "ok",
       "fitness": [
@@ -12376,7 +12394,7 @@
       "name": "Mantilla",
       "team": "Racing",
       "position": 2,
-      "value": 400000,
+      "value": 390000,
       "priceIncrement": -10000,
       "status": "injured",
       "fitness": [
@@ -12426,7 +12444,7 @@
       "name": "Maguette Gueye",
       "team": "Racing",
       "position": 3,
-      "value": 490000,
+      "value": 480000,
       "priceIncrement": -10000,
       "status": "doubt",
       "fitness": [
@@ -12451,7 +12469,7 @@
       "name": "Eriksson",
       "team": "Racing",
       "position": 1,
-      "value": 490000,
+      "value": 480000,
       "priceIncrement": -10000,
       "status": "ok",
       "fitness": [
@@ -12476,7 +12494,7 @@
       "name": "Jorge Salinas",
       "team": "Racing",
       "position": 2,
-      "value": 1340000,
+      "value": 1330000,
       "priceIncrement": -10000,
       "status": "ok",
       "fitness": [
@@ -12501,7 +12519,7 @@
       "name": "Facundo González",
       "team": "Racing",
       "position": 2,
-      "value": 420000,
+      "value": 410000,
       "priceIncrement": -10000,
       "status": "ok",
       "fitness": [
@@ -12527,7 +12545,7 @@
       "team": "Levante",
       "position": 3,
       "value": 650000,
-      "priceIncrement": -10000,
+      "priceIncrement": 0,
       "status": "ok",
       "fitness": [
         4,
@@ -12551,8 +12569,8 @@
       "name": "Mourinho",
       "team": "Real Madrid",
       "position": 5,
-      "value": 4290000,
-      "priceIncrement": 0,
+      "value": 4280000,
+      "priceIncrement": -10000,
       "status": "ok",
       "fitness": [
         3,
@@ -12576,7 +12594,7 @@
       "name": "Ramón Enríquez",
       "team": "Málaga",
       "position": 3,
-      "value": 340000,
+      "value": 330000,
       "priceIncrement": -10000,
       "status": "ok",
       "fitness": [
@@ -12601,7 +12619,7 @@
       "name": "Larrubia",
       "team": "Málaga",
       "position": 4,
-      "value": 1830000,
+      "value": 1810000,
       "priceIncrement": -20000,
       "status": "warned",
       "fitness": [
@@ -12651,7 +12669,7 @@
       "name": "Puga",
       "team": "Málaga",
       "position": 2,
-      "value": 790000,
+      "value": 780000,
       "priceIncrement": -10000,
       "status": "ok",
       "fitness": [
@@ -12676,7 +12694,7 @@
       "name": "Dani Lorenzo",
       "team": "Málaga",
       "position": 3,
-      "value": 1020000,
+      "value": 1000000,
       "priceIncrement": -20000,
       "status": "injured",
       "fitness": [
@@ -12726,7 +12744,7 @@
       "name": "Chupe",
       "team": "Málaga",
       "position": 4,
-      "value": 1100000,
+      "value": 1090000,
       "priceIncrement": -10000,
       "status": "warned",
       "fitness": [
@@ -12826,8 +12844,8 @@
       "name": "Gerenabarrena",
       "team": "Athletic",
       "position": 3,
-      "value": 2360000,
-      "priceIncrement": -80000,
+      "value": 2200000,
+      "priceIncrement": -160000,
       "status": "injured",
       "fitness": [
         4,
@@ -12876,7 +12894,7 @@
       "name": "Angeliño",
       "team": "Deportivo",
       "position": 2,
-      "value": 370000,
+      "value": 360000,
       "priceIncrement": -10000,
       "status": "ok",
       "fitness": [
@@ -12901,7 +12919,7 @@
       "name": "Guillén",
       "team": "Sevilla",
       "position": 3,
-      "value": 240000,
+      "value": 230000,
       "priceIncrement": -10000,
       "status": "ok",
       "fitness": [
@@ -12926,7 +12944,7 @@
       "name": "Bayindir",
       "team": "Celta",
       "position": 1,
-      "value": 320000,
+      "value": 310000,
       "priceIncrement": -10000,
       "status": "ok",
       "fitness": [
@@ -12951,7 +12969,7 @@
       "name": "Mangala",
       "team": "Getafe",
       "position": 3,
-      "value": 660000,
+      "value": 650000,
       "priceIncrement": -10000,
       "status": "doubt",
       "fitness": [
@@ -12976,7 +12994,7 @@
       "name": "Buonanotte",
       "team": "Elche",
       "position": 3,
-      "value": 350000,
+      "value": 340000,
       "priceIncrement": -10000,
       "status": "ok",
       "fitness": [
@@ -13001,7 +13019,7 @@
       "name": "Valentini",
       "team": "Alavés",
       "position": 2,
-      "value": 390000,
+      "value": 380000,
       "priceIncrement": -10000,
       "status": "ok",
       "fitness": [
@@ -13026,8 +13044,8 @@
       "name": "Grimaldo",
       "team": "Atlético",
       "position": 2,
-      "value": 13980000,
-      "priceIncrement": 90000,
+      "value": 14080000,
+      "priceIncrement": 100000,
       "status": "ok",
       "fitness": [
         4,
@@ -13043,7 +13061,7 @@
       "pointsAway": 78,
       "pointsLastSeason": null,
       "owner": "Víctor Peña",
-      "clause": 27960000,
+      "clause": 28160000,
       "history": []
     },
     {
@@ -13076,8 +13094,8 @@
       "name": "Robbie Ure",
       "team": "Sevilla",
       "position": 4,
-      "value": 1210000,
-      "priceIncrement": 20000,
+      "value": 1220000,
+      "priceIncrement": 10000,
       "status": "ok",
       "fitness": [
         6,
@@ -13102,7 +13120,7 @@
       "team": "Osasuna",
       "position": 2,
       "value": 170000,
-      "priceIncrement": -10000,
+      "priceIncrement": 0,
       "status": "ok",
       "fitness": [
         null,
@@ -13126,7 +13144,7 @@
       "name": "Tsitaishvili",
       "team": "Rayo Vallecano",
       "position": 4,
-      "value": 1110000,
+      "value": 1100000,
       "priceIncrement": -10000,
       "status": "ok",
       "fitness": [
@@ -13176,7 +13194,7 @@
       "name": "Drkusic",
       "team": "Espanyol",
       "position": 2,
-      "value": 1440000,
+      "value": 1490000,
       "priceIncrement": 50000,
       "status": "ok",
       "fitness": [
@@ -13201,7 +13219,7 @@
       "name": "Del Castillo",
       "team": "Osasuna",
       "position": 4,
-      "value": 300000,
+      "value": 290000,
       "priceIncrement": -10000,
       "status": "ok",
       "fitness": [
@@ -13252,7 +13270,7 @@
       "team": "Atlético",
       "position": 2,
       "value": 170000,
-      "priceIncrement": -10000,
+      "priceIncrement": 0,
       "status": "ok",
       "fitness": [
         null,
@@ -13276,7 +13294,7 @@
       "name": "De Haas",
       "team": "Valencia",
       "position": 2,
-      "value": 620000,
+      "value": 610000,
       "priceIncrement": -10000,
       "status": "ok",
       "fitness": [
@@ -13301,7 +13319,7 @@
       "name": "Marc Santos",
       "team": "Levante",
       "position": 2,
-      "value": 730000,
+      "value": 720000,
       "priceIncrement": -10000,
       "status": "ok",
       "fitness": [
@@ -13326,7 +13344,7 @@
       "name": "Calatrava",
       "team": "Espanyol",
       "position": 3,
-      "value": 900000,
+      "value": 880000,
       "priceIncrement": -20000,
       "status": "injured",
       "fitness": [
@@ -13376,7 +13394,7 @@
       "name": "Dumfries",
       "team": "Real Madrid",
       "position": 2,
-      "value": 1040000,
+      "value": 1020000,
       "priceIncrement": -20000,
       "status": "ok",
       "fitness": [
@@ -13401,7 +13419,7 @@
       "name": "Facundo Bernal",
       "team": "Betis",
       "position": 3,
-      "value": 650000,
+      "value": 640000,
       "priceIncrement": -10000,
       "status": "ok",
       "fitness": [
@@ -13426,7 +13444,7 @@
       "name": "Sato",
       "team": "Valencia",
       "position": 4,
-      "value": 570000,
+      "value": 560000,
       "priceIncrement": -10000,
       "status": "ok",
       "fitness": [
@@ -13451,7 +13469,7 @@
       "name": "Hartman",
       "team": "Espanyol",
       "position": 2,
-      "value": 1250000,
+      "value": 1260000,
       "priceIncrement": 10000,
       "status": "ok",
       "fitness": [
@@ -13502,7 +13520,7 @@
       "team": "Deportivo",
       "position": 2,
       "value": 330000,
-      "priceIncrement": -10000,
+      "priceIncrement": 0,
       "status": "doubt",
       "fitness": [
         "doubt",
@@ -13526,7 +13544,7 @@
       "name": "Dieng",
       "team": "Valencia",
       "position": 3,
-      "value": 330000,
+      "value": 320000,
       "priceIncrement": -10000,
       "status": "injured",
       "fitness": [
@@ -13552,7 +13570,7 @@
       "team": "Espanyol",
       "position": 3,
       "value": 240000,
-      "priceIncrement": -10000,
+      "priceIncrement": 0,
       "status": "injured",
       "fitness": [
         "injured",
@@ -13576,7 +13594,7 @@
       "name": "Amatucci",
       "team": "Deportivo",
       "position": 3,
-      "value": 3270000,
+      "value": 3280000,
       "priceIncrement": 10000,
       "status": "warned",
       "fitness": [
@@ -13593,7 +13611,7 @@
       "pointsAway": 34,
       "pointsLastSeason": null,
       "owner": "carlos Heredia",
-      "clause": 6540000,
+      "clause": 6560000,
       "history": []
     },
     {
@@ -13601,8 +13619,8 @@
       "name": "Hjulmand",
       "team": "Atlético",
       "position": 3,
-      "value": 1330000,
-      "priceIncrement": -40000,
+      "value": 1300000,
+      "priceIncrement": -30000,
       "status": "injured",
       "fitness": [
         "injured",
@@ -13626,7 +13644,7 @@
       "name": "Jensen",
       "team": "Deportivo",
       "position": 3,
-      "value": 360000,
+      "value": 350000,
       "priceIncrement": -10000,
       "status": "ok",
       "fitness": [
@@ -13651,7 +13669,7 @@
       "name": "Gabriel Jesus",
       "team": "Barcelona",
       "position": 4,
-      "value": 3300000,
+      "value": 3310000,
       "priceIncrement": 10000,
       "status": "ok",
       "fitness": [
@@ -13676,8 +13694,8 @@
       "name": "Adeyemi",
       "team": "Barcelona",
       "position": 4,
-      "value": 8170000,
-      "priceIncrement": 60000,
+      "value": 8220000,
+      "priceIncrement": 50000,
       "status": "ok",
       "fitness": [
         1,
@@ -13747,31 +13765,6 @@
       "history": []
     },
     {
-      "id": 42571,
-      "name": "Funes",
-      "team": null,
-      "position": 5,
-      "value": 250000,
-      "priceIncrement": 0,
-      "status": "ok",
-      "fitness": [
-        0,
-        0,
-        0,
-        0,
-        0
-      ],
-      "points": 5,
-      "playedHome": 7,
-      "playedAway": 8,
-      "pointsHome": 3,
-      "pointsAway": 2,
-      "pointsLastSeason": null,
-      "owner": null,
-      "clause": null,
-      "history": []
-    },
-    {
       "id": 42572,
       "name": "Terzić",
       "team": "Athletic",
@@ -13826,7 +13819,7 @@
       "name": "Zabiri",
       "team": "Racing",
       "position": 4,
-      "value": 13930000,
+      "value": 14040000,
       "priceIncrement": 110000,
       "status": "warned",
       "fitness": [
@@ -13843,7 +13836,7 @@
       "pointsAway": 47,
       "pointsLastSeason": null,
       "owner": "carlos Heredia",
-      "clause": 28860000,
+      "clause": 29080000,
       "history": []
     },
     {
@@ -13926,8 +13919,8 @@
       "name": "Parrott",
       "team": "Betis",
       "position": 4,
-      "value": 1440000,
-      "priceIncrement": -30000,
+      "value": 1420000,
+      "priceIncrement": -20000,
       "status": "ok",
       "fitness": [
         1,
@@ -13951,8 +13944,8 @@
       "name": "Ndukwe",
       "team": "Levante",
       "position": 2,
-      "value": 560000,
-      "priceIncrement": -20000,
+      "value": 550000,
+      "priceIncrement": -10000,
       "status": "ok",
       "fitness": [
         null,
@@ -14001,8 +13994,8 @@
       "name": "Saliba",
       "team": "Villarreal",
       "position": 3,
-      "value": 590000,
-      "priceIncrement": -30000,
+      "value": 570000,
+      "priceIncrement": -20000,
       "status": "injured",
       "fitness": [
         "injured",
@@ -14027,7 +14020,7 @@
       "team": "Celta",
       "position": 4,
       "value": 210000,
-      "priceIncrement": -10000,
+      "priceIncrement": 0,
       "status": "ok",
       "fitness": [
         null,
@@ -14051,7 +14044,7 @@
       "name": "Prati",
       "team": "Racing",
       "position": 3,
-      "value": 680000,
+      "value": 670000,
       "priceIncrement": -10000,
       "status": "ok",
       "fitness": [
@@ -14076,7 +14069,7 @@
       "name": "Johaneko",
       "team": "Athletic",
       "position": 2,
-      "value": 310000,
+      "value": 300000,
       "priceIncrement": -10000,
       "status": "ok",
       "fitness": [
@@ -14102,7 +14095,7 @@
       "team": "Rayo Vallecano",
       "position": 3,
       "value": 770000,
-      "priceIncrement": -10000,
+      "priceIncrement": 0,
       "status": "ok",
       "fitness": [
         4,
@@ -14126,7 +14119,7 @@
       "name": "Mamadou Sarr",
       "team": "Real Sociedad",
       "position": 2,
-      "value": 1890000,
+      "value": 1870000,
       "priceIncrement": -20000,
       "status": "warned",
       "fitness": [
@@ -14176,8 +14169,8 @@
       "name": "Belocian",
       "team": "Racing",
       "position": 2,
-      "value": 2010000,
-      "priceIncrement": -50000,
+      "value": 1980000,
+      "priceIncrement": -30000,
       "status": "ok",
       "fitness": [
         2,
@@ -14201,7 +14194,7 @@
       "name": "Elliott",
       "team": "Valencia",
       "position": 3,
-      "value": 400000,
+      "value": 390000,
       "priceIncrement": -10000,
       "status": "ok",
       "fitness": [
@@ -14226,7 +14219,7 @@
       "name": "Azón",
       "team": "Getafe",
       "position": 4,
-      "value": 720000,
+      "value": 710000,
       "priceIncrement": -10000,
       "status": "ok",
       "fitness": [
@@ -14251,8 +14244,8 @@
       "name": "Félix Correia",
       "team": "Sevilla",
       "position": 4,
-      "value": 5450000,
-      "priceIncrement": 20000,
+      "value": 5480000,
+      "priceIncrement": 30000,
       "status": "ok",
       "fitness": [
         9,
@@ -14276,8 +14269,8 @@
       "name": "Jonathan David",
       "team": "Atlético",
       "position": 4,
-      "value": 4770000,
-      "priceIncrement": 30000,
+      "value": 4790000,
+      "priceIncrement": 20000,
       "status": "ok",
       "fitness": [
         7,
@@ -14301,8 +14294,8 @@
       "name": "Stassin",
       "team": "Sevilla",
       "position": 4,
-      "value": 970000,
-      "priceIncrement": -20000,
+      "value": 960000,
+      "priceIncrement": -10000,
       "status": "ok",
       "fitness": [
         null,
@@ -14351,7 +14344,7 @@
       "name": "Revivo",
       "team": "Elche",
       "position": 2,
-      "value": 2390000,
+      "value": 2360000,
       "priceIncrement": -30000,
       "status": "ok",
       "fitness": [
@@ -14376,7 +14369,7 @@
       "name": "Cáceres",
       "team": "Celta",
       "position": 2,
-      "value": 310000,
+      "value": 300000,
       "priceIncrement": -10000,
       "status": "doubt",
       "fitness": [
@@ -14401,8 +14394,8 @@
       "name": "Ratkov",
       "team": "Levante",
       "position": 4,
-      "value": 1720000,
-      "priceIncrement": 20000,
+      "value": 1730000,
+      "priceIncrement": 10000,
       "status": "ok",
       "fitness": [
         2,
@@ -14426,8 +14419,8 @@
       "name": "Cajuste",
       "team": "Málaga",
       "position": 3,
-      "value": 540000,
-      "priceIncrement": -20000,
+      "value": 530000,
+      "priceIncrement": -10000,
       "status": "ok",
       "fitness": [
         0,
@@ -14451,8 +14444,8 @@
       "name": "Fofana",
       "team": "Sevilla",
       "position": 3,
-      "value": 7040000,
-      "priceIncrement": 100000,
+      "value": 7150000,
+      "priceIncrement": 110000,
       "status": "ok",
       "fitness": [
         10,
@@ -14468,7 +14461,7 @@
       "pointsAway": 35,
       "pointsLastSeason": null,
       "owner": "Victor Sanchez",
-      "clause": 14080000,
+      "clause": 14300000,
       "history": []
     },
     {
@@ -14501,7 +14494,7 @@
       "name": "Audero",
       "team": "Rayo Vallecano",
       "position": 1,
-      "value": 1530000,
+      "value": 1510000,
       "priceIncrement": -20000,
       "status": "ok",
       "fitness": [
@@ -14601,8 +14594,8 @@
       "name": "Alejandro Santiago",
       "team": "Espanyol",
       "position": 2,
-      "value": 1860000,
-      "priceIncrement": -60000,
+      "value": 1810000,
+      "priceIncrement": -50000,
       "status": "ok",
       "fitness": [
         2,
@@ -14737,8 +14730,8 @@
       "name": "Ángel Arcos",
       "team": "Celta",
       "position": 4,
-      "value": 1000000,
-      "priceIncrement": 20000,
+      "value": 1010000,
+      "priceIncrement": 10000,
       "status": "ok",
       "fitness": [
         4
@@ -14756,88 +14749,60 @@
   ],
   "market": [
     {
-      "id": 8517,
+      "id": 10182,
+      "price": 270000,
+      "until": 1798264800,
+      "seller": null,
+      "clause": null
+    },
+    {
+      "id": 15642,
       "price": 150000,
-      "until": 1798178400,
+      "until": 1798264800,
       "seller": null,
       "clause": null
     },
     {
-      "id": 20102,
-      "price": 2510000,
-      "until": 1798178400,
+      "id": 26344,
+      "price": 2470000,
+      "until": 1798264800,
       "seller": null,
       "clause": null
     },
     {
-      "id": 25677,
-      "price": 1110000,
-      "until": 1798178400,
+      "id": 27929,
+      "price": 980000,
+      "until": 1798264800,
       "seller": null,
       "clause": null
     },
     {
-      "id": 39966,
-      "price": 300000,
-      "until": 1798178400,
+      "id": 28103,
+      "price": 3740000,
+      "until": 1798264800,
       "seller": null,
       "clause": null
     },
     {
-      "id": 41095,
-      "price": 150000,
-      "until": 1798178400,
+      "id": 32440,
+      "price": 8910000,
+      "until": 1798264800,
       "seller": null,
       "clause": null
     },
     {
-      "id": 42412,
-      "price": 240000,
-      "until": 1798178400,
+      "id": 41262,
+      "price": 220000,
+      "until": 1798264800,
       "seller": null,
       "clause": null
     },
     {
-      "id": 42813,
-      "price": 210000,
-      "until": 1798178400,
+      "id": 42390,
+      "price": 1260000,
+      "until": 1798264800,
       "seller": null,
       "clause": null
-    },
-    {
-      "id": 43483,
-      "price": 150000,
-      "until": 1798178400,
-      "seller": null,
-      "clause": null
-    },
-    {
-      "id": 897,
-      "price": 7946250,
-      "until": 1798184708,
-      "seller": "Víctor Peña",
-      "clause": 15820000
-    },
-    {
-      "id": 25769,
-      "price": 23651490,
-      "until": 1798184725,
-      "seller": "Víctor Peña",
-      "clause": 29920000
-    },
-    {
-      "id": 41072,
-      "price": 5310000,
-      "until": 1798184677,
-      "seller": "Víctor Peña",
-      "clause": 10500000
-    },
-    {
-      "id": 1995,
-      "price": 6680000,
-      "until": 1798182450,
-      "seller": "Victor Sanchez",
-      "clause": 8880000
     },
     {
       "id": 43263,
@@ -14845,20 +14810,6 @@
       "until": 1798268321,
       "seller": "Cristian",
       "clause": 9798000
-    },
-    {
-      "id": 8376,
-      "price": 570000,
-      "until": 1798192032,
-      "seller": "Pedro",
-      "clause": 2056120
-    },
-    {
-      "id": 19441,
-      "price": 18680000,
-      "until": 1798180903,
-      "seller": "Victor Ramos",
-      "clause": 33540000
     }
   ]
 }
